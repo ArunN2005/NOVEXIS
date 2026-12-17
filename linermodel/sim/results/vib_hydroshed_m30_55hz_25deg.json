@@ -1,0 +1,12 @@
+{
+  "surface": "hydroshed",
+  "moisture": "m30",
+  "freq_hz": 55,
+  "accel_g": 3.0,
+  "theta": 25.0,
+  "duration_s": 4.0,
+  "retained_before_shake": 0.8319,
+  "retained_end": 0.0,
+  "released_by_shake": 0.8319,
+  "wall_seconds": 128.9
+}

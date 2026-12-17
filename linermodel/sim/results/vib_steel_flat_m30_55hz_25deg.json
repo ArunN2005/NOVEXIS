@@ -1,0 +1,12 @@
+{
+  "surface": "steel_flat",
+  "moisture": "m30",
+  "freq_hz": 55,
+  "accel_g": 3.0,
+  "theta": 25.0,
+  "duration_s": 4.0,
+  "retained_before_shake": 0.9435,
+  "retained_end": 0.0005,
+  "released_by_shake": 0.9429,
+  "wall_seconds": 187.7
+}

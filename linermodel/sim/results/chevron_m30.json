@@ -1,0 +1,11 @@
+{
+  "surface": "chevron",
+  "moisture": "m30",
+  "n": 17510,
+  "start_fraction": 1.0,
+  "angle_10pct_released": 34.7064,
+  "angle_50pct_released": 45.48480000000001,
+  "angle_90pct_released": 49.67640000000001,
+  "carryback_fraction_end": 0.0,
+  "wall_seconds": 109.6
+}

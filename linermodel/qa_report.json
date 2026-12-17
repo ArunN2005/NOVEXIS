@@ -1,0 +1,7470 @@
+{
+ "generated": "2026-12-15 21:16:54",
+ "analytic": {
+  "meta": {
+   "spec": "liner/spec.py",
+   "features_loaded": true,
+   "suture_loaded": true,
+   "units": "mm, deg",
+   "seconds": 7.42
+  },
+  "errors": {},
+  "warnings": [],
+  "info": [],
+  "feature_fidelity": {
+   "floor_disp_vs_spec_formula_max_abs_mm": 0.0,
+   "wall_disp_vs_spec_formula_max_abs_mm": 0.0,
+   "head_disp_vs_spec_formula_max_abs_mm": 0.0,
+   "main_disp_dispatch_max_abs_mm": 0.0,
+   "note": "spec formulas re-implemented independently in qa.py; ~1e-12 means features == spec"
+  },
+  "channels": {
+   "y_fade_end": {
+    "y": 350.0,
+    "width_fn_mm": 50.7339,
+    "width_measured_mm_min": 50.73,
+    "width_measured_mm_max": 50.73,
+    "depth_mm_min": 10.0,
+    "depth_mm_max": 10.0,
+    "wall_max_slope_deg": 31.767,
+    "wall_max_slope_deg_analytic": 31.767,
+    "centre_offset_mm_max": 0.0
+   },
+   "y_tailgate": {
+    "y": 5600.0,
+    "width_fn_mm": 70.0,
+    "width_measured_mm_min": 69.99,
+    "width_measured_mm_max": 69.99,
+    "depth_mm_min": 10.0,
+    "depth_mm_max": 10.0,
+    "wall_max_slope_deg": 24.17,
+    "wall_max_slope_deg_analytic": 24.17,
+    "centre_offset_mm_max": 0.0
+   },
+   "width_front_mm": 50.0,
+   "width_rear_mm": 70.0,
+   "taper_ratio": 1.4,
+   "taper_ratio_measured": 1.3999,
+   "wall_draft_deg_each_side": 0.1051,
+   "width_monotonic_increasing": true,
+   "width_vs_spec_linear_max_abs_mm": 0.0,
+   "open_area_fraction_footprint": 0.6,
+   "open_area_fraction_numeric_D<-0.01mm": 0.5865,
+   "parallel_to_flow": {
+    "centre_drift_mm_max": 0.0,
+    "centre_drift_angle_deg": 0.0,
+    "floor_depth_variation_along_y_mm": 0.0
+   },
+   "tailgate_runout": {
+    "depth_at_y=L_min_mm": 10.0,
+    "depth_at_y=L_max_mm": 10.0,
+    "open": true
+   },
+   "no_upward_shoulder": {
+    "channel_max_rise_per_mm_along_+y": 0.0,
+    "land_max_rise_per_mm_along_+y_beyond_fade_in": 0.0,
+    "crown_fade_in_max_slope_deg": 1.125,
+    "ok": true,
+    "domes_removed_with": "features.dome_add",
+    "note": "only rise: crowns ramping in over the first FLOOR_FADE_IN mm (gentle, outside the channels)"
+   }
+  },
+  "crowns": {
+   "y_fade_end": {
+    "y": 350.0,
+    "land_width_mm": 49.2661,
+    "crown_height_mm_min": 2.5,
+    "crown_height_mm_max": 2.5,
+    "crown_max_slope_deg": 9.058,
+    "crown_max_slope_deg_analytic": 9.058,
+    "non_monotonic_samples": 0,
+    "outer_strip_max_abs_D_mm": 0.0
+   },
+   "y_tailgate": {
+    "y": 5600.0,
+    "land_width_mm": 30.0,
+    "crown_height_mm_min": 2.5,
+    "crown_height_mm_max": 2.5,
+    "crown_max_slope_deg": 14.671,
+    "crown_max_slope_deg_analytic": 14.671,
+    "non_monotonic_samples": 0,
+    "outer_strip_max_abs_D_mm": 0.0
+   },
+   "crowned_ok": true,
+   "crown_max_slope_deg": 14.671
+  },
+  "domes": {
+   "count": 964,
+   "lattice_sites_spec_rules": 1054,
+   "floor_plug_sites": 90,
+   "domes_plus_plugs_vs_lattice_max_mismatch_mm": 0.0,
+   "domes_plus_plugs_equal_lattice": true,
+   "plug_site_to_nearest_dome_centre_mm_min": 80.0,
+   "centre_off_land_crown_mm_max": 0.0,
+   "lands_with_domes": 18,
+   "skipped_lands": [
+    9
+   ],
+   "y_range": [
+    400.0,
+    5520.0
+   ],
+   "seam_y_clearance_of_centres_min_mm": 100.0,
+   "dome_term_source": "features.dome_add",
+   "dome_add_vs_spec_formula_max_abs_mm": 0.0,
+   "dome_area_mm2": 867118.0,
+   "dome_area_analytic_r2<1_mm2": 908548.6,
+   "inner_land_area_mm2": 4142000.0,
+   "floor_area_mm2": 10900000.0,
+   "coverage_pct_of_inner_land": 20.935,
+   "coverage_pct_of_floor": 7.955,
+   "coverage_grid_mm": 0.5,
+   "peak_dome_term_mm": 4.993362,
+   "coverage_pct_local_dome_lands_y=1600..2800": 24.323,
+   "coverage_pct_local": 24.323,
+   "measured_width_mm": 19.995,
+   "measured_height_mm": 5.0,
+   "measured_length_mm": 59.995,
+   "width_height_ratio": 3.999,
+   "width_height_ratio_spec": 4.0,
+   "nose_tail": [
+    20.0,
+    40.0
+   ],
+   "footprint_clearance_to_channel_edge_mm_min": 5.147,
+   "domes_straddling_longitudinal_seams": {
+    "-1000.0": 0,
+    "0.0": 0,
+    "1000.0": 0
+   },
+   "footprint_clearance_to_suture_edge_mm_min": 19.405
+  },
+  "thickness": {
+   "floor_min_D_mm": -10.0,
+   "floor_max_D_mm": 7.5,
+   "per_row": {
+    "row1": {
+     "y_range": [
+      150.0,
+      1575.0
+     ],
+     "row_offset_mm": -1.0,
+     "uhmwpe_min_under_channels_mm": 14.0,
+     "uhmwpe_min_under_wall_grooves_mm": 18.0
+    },
+    "row2": {
+     "y_range": [
+      1425.0,
+      2975.0
+     ],
+     "row_offset_mm": -2.0,
+     "uhmwpe_min_under_channels_mm": 13.0,
+     "uhmwpe_min_under_wall_grooves_mm": 17.0
+    },
+    "row3": {
+     "y_range": [
+      2825.0,
+      4375.0
+     ],
+     "row_offset_mm": -3.0,
+     "uhmwpe_min_under_channels_mm": 12.0,
+     "uhmwpe_min_under_wall_grooves_mm": 16.0
+    },
+    "row4": {
+     "y_range": [
+      4225.0,
+      5600.0
+     ],
+     "row_offset_mm": -4.0,
+     "uhmwpe_min_under_channels_mm": 11.0,
+     "uhmwpe_min_under_wall_grooves_mm": 15.0
+    }
+   },
+   "uhmwpe_min_under_channels_mm": 11.0,
+   "uhmwpe_min_under_channels_spec_mm": 11.0,
+   "uhmwpe_min_under_wall_grooves_mm": 15.0,
+   "uhmwpe_min_under_wall_grooves_spec_mm": 15.0,
+   "head_min_D_mm": -8.0,
+   "uhmwpe_min_under_headboard_grooves_mm": 17.0,
+   "uhmwpe_min_under_headboard_grooves_spec_mm": 17.0,
+   "uhmwpe_min_overall_mm": 11.0,
+   "seam_step_mm": 1.0,
+   "steel_carrier_floor_mm": 0.0,
+   "max_feature_height_floor_mm": 7.5,
+   "note": "thickness = T_FACE + D - SEAM_STEP*r (back face fixed on the tray, working face stepped down per row)"
+  },
+  "wall_grooves": {
+   "groove_spacing_along_z_mm": 122.6811,
+   "groove_pitch_perpendicular_mm": 120.0002,
+   "track_y_range": [
+    1000.0,
+    1800.0
+   ],
+   "dz_dy": -0.212557,
+   "descent_angle_deg": 12.0,
+   "descends_toward_tailgate": true,
+   "spec_angle_deg": 12.0,
+   "fit_residual_mm_max": 0.00073,
+   "depth_mm": 6.0,
+   "width_perpendicular_mm": 37.884
+  },
+  "headboard": {
+   "channel_count_at_z500": 20,
+   "max_offset_to_floor_channel_centres_mm": 0.001528,
+   "width_measured_mm": 49.995,
+   "depth_mm": 8.0,
+   "floor_channel_width_at_head_mm": 50.0,
+   "D_at_z=R_max_abs_mm": 0.0
+  },
+  "continuity": {
+   "floor_y=L": {
+    "max_slope_jump_rad": 0.000548,
+    "min_radius_of_curvature_mm": 18.238
+   },
+   "floor_y_fade_end": {
+    "max_slope_jump_rad": 0.000767,
+    "min_radius_of_curvature_mm": 13.04
+   },
+   "dome_cross": {
+    "max_slope_jump_rad": 0.003929,
+    "min_radius_of_curvature_mm": 2.545
+   },
+   "channel_fade_in_along_y": {
+    "max_slope_jump_rad": 1.2e-05
+   },
+   "wall_z_line": {
+    "max_slope_jump_rad": 0.000708,
+    "min_radius_of_curvature_mm": 14.12
+   },
+   "head_x_line": {
+    "max_slope_jump_rad": 0.000632,
+    "min_radius_of_curvature_mm": 15.831
+   },
+   "head_z_line": {
+    "max_slope_jump_rad": 6.2e-05
+   },
+   "worst_slope_jump_rad": 0.003929,
+   "min_radius_of_curvature_mm": 2.545,
+   "coves": {
+    "main_cove_band_max_abs_D_mm": 0.0,
+    "floor_edge_|s|=X_FLAT_max_abs_D_mm": 0.0,
+    "wall_bottom_z=R_max_abs_D_mm": 0.0,
+    "floor_front_y=Y_FLOOR0_max_abs_D_mm": 0.0,
+    "roll_max_abs_D_mm": 0.0,
+    "head_bottom_z=R_max_abs_D_mm": 0.0
+   },
+   "cove_radius_mm": 150.0,
+   "cove_arc_length_check": 0.0
+  },
+  "mass_estimate": {
+   "uhmwpe_volume_m3": 0.48083,
+   "steel_volume_m3": 0.0,
+   "sealant_volume_m3": 0.00994,
+   "feature_volume_m3": {
+    "floor": -0.025624,
+    "walls": -0.005267,
+    "head": -0.00206,
+    "row_steps": -0.0511,
+    "seam_gaps": -0.009936
+   },
+   "seam_length_mm": {
+    "transverse_suture": 26257.2,
+    "longitudinal": 16350.0,
+    "front_y=Y_FLOOR0": 3771.2,
+    "headboard": 3300.0
+   },
+   "uhmwpe_kg": 452.0,
+   "steel_kg": 0.0,
+   "sealant_pu_kg": 11.4,
+   "total_kg": 463.4,
+   "rho_pu": 1150.0,
+   "carrier_saving_vs_6mm_AR_floor_kg": 513.4,
+   "carryback_t_per_cycle": 0.4,
+   "liner_mass_over_carryback_per_cycle": 1.159,
+   "note": "shell volumes exact for the U-section/roll/headboard; seam gaps as gap*T_FACE*length; plug recesses ignored"
+  },
+  "seams": {
+   "per_seam": {
+    "1500.0": {
+     "n_up": 5954,
+     "n_down": 5954,
+     "n_centerline": 5954,
+     "min_gap_mm": 7.9951,
+     "max_gap_mm": 8.0,
+     "edge_to_centerline_mm": [
+      3.9975,
+      4.0
+     ],
+     "s_range": [
+      -1885.619,
+      1885.619
+     ],
+     "y_range": [
+      1429.0,
+      1571.0
+     ],
+     "max_segment_mm": 1.9931,
+     "up_edge_on_small_y_side": true
+    },
+    "2900.0": {
+     "n_up": 5954,
+     "n_down": 5954,
+     "n_centerline": 5954,
+     "min_gap_mm": 7.9951,
+     "max_gap_mm": 8.0,
+     "edge_to_centerline_mm": [
+      3.9975,
+      4.0
+     ],
+     "s_range": [
+      -1885.619,
+      1885.619
+     ],
+     "y_range": [
+      2829.0,
+      2971.0
+     ],
+     "max_segment_mm": 1.9931,
+     "up_edge_on_small_y_side": true
+    },
+    "4300.0": {
+     "n_up": 5954,
+     "n_down": 5954,
+     "n_centerline": 5954,
+     "min_gap_mm": 7.9951,
+     "max_gap_mm": 8.0,
+     "edge_to_centerline_mm": [
+      3.9975,
+      4.0
+     ],
+     "s_range": [
+      -1885.619,
+      1885.619
+     ],
+     "y_range": [
+      4229.0,
+      4371.0
+     ],
+     "max_segment_mm": 1.9931,
+     "up_edge_on_small_y_side": true
+    }
+   },
+   "min_gap_mm": 7.9951,
+   "max_gap_mm": 8.0,
+   "spec_gap_mm": 8.0,
+   "interlock_metrics": {
+    "theta0_deg": 26.522947505846666,
+    "theta0_definition": "Malik et al. 2017: angle by which the circular head arc extends below its equator (line through the head centre normal to the pull-out direction y) on each side (head arc = 180 + 2*theta0 deg) = inclination of the contact flank vs. the pull-out axis at the head/neck junction; offset-invariant.",
+    "theta0_target_deg": 25.0,
+    "neck_style": "dovetail",
+    "flank_lean_deg": 26.522947505846666,
+    "flank_len": 17.91647286716892,
+    "theta0_straight_neck_deg": 39.96621304379996,
+    "theta0_dovetail_deg": 26.522947505846666,
+    "amplitude_for_theta0_30_dovetail": 42.966679003209194,
+    "amplitude_for_theta0_25_dovetail": 46.158480226546416,
+    "amplitude_for_theta0_30_straight": 56.78460969082654,
+    "n_tabs_full_seam": 36,
+    "n_tabs_floor": 20,
+    "n_tabs_per_side_strip": 8,
+    "n_tabs_per_floor_panel": 10,
+    "tab_centres_range": [
+     -1750.0,
+     1750.0
+    ],
+    "head_r": 26.0,
+    "neck_half": 14.0,
+    "amplitude": 45.0,
+    "base_fillet_r": 12.0,
+    "neck_blend_r": 12.0,
+    "head_sweep_deg": 233.04589501169335,
+    "undercut_per_side": 12.0,
+    "engagement_per_side": 4.0,
+    "male_head_width": 44.0,
+    "female_throat_width": 36.0,
+    "male_throat_width": 20.0,
+    "tab_height": 71.0,
+    "tab_reach_with_gap": 75.0,
+    "tab_envelope_half": 30.0,
+    "straight_clearance_at_clip_lines": 20.0,
+    "min_radius_mm": 12.0,
+    "min_radius_centerline": 12.0,
+    "min_radius_down": 8.0,
+    "min_radius_up": 8.0,
+    "min_radius_polyline_centerline": 11.99999999993463,
+    "min_radius_polyline_down": 7.999999999939088,
+    "min_radius_polyline_up": 7.999999999939088,
+    "gap_nominal": 8.0,
+    "gap_analytic": 8.0,
+    "gap_measured_polyline": 7.995082581552406,
+    "centerline_length_full_seam": 8753.453009531384,
+    "tortuosity": 2.3211080618849973,
+    "sealant_area_per_seam_mm2": 70027.62407625107,
+    "sealant_volume_per_seam_l": 1.7506906019062767,
+    "max_segment_centerline": 1.9930808912588418,
+    "max_segment_edges": 1.9930808912588418,
+    "n_points_edge_full_seam": 5954
+   },
+   "undercut_head_r_gt_neck_half": true,
+   "interlock_condition": {
+    "male_head_width_mm": 44.0,
+    "female_throat_width_mm": 36.0,
+    "margin_mm": 8.0,
+    "ok": true,
+    "rule": "2*(SUT_HEAD_R - SEAM_GAP/2) > 2*(SUT_NECK_HALF + SEAM_GAP/2)"
+   },
+   "radii": {
+    "values_mm": {
+     "min_radius_centerline": 12.0,
+     "min_radius_up": 8.0,
+     "min_radius_down": 8.0,
+     "min_radius_polyline_centerline": 11.99999999993463,
+     "min_radius_polyline_up": 7.999999999939088,
+     "min_radius_polyline_down": 7.999999999939088
+    },
+    "rule": "centreline >= SUT_FILLET_R, edges >= SUT_FILLET_R - SEAM_GAP/2",
+    "ok": true
+   },
+   "theta0_deg": 26.523,
+   "theta0_in_15_30": true
+  },
+  "fasteners": {
+   "count_main": 90,
+   "count_head": 14,
+   "count_total": 104,
+   "count_floor": 90,
+   "count_wall": 0,
+   "count_cove": 0,
+   "floor_off_land_crown_mm_max": 0.0,
+   "floor_lands_used": [
+    1,
+    4,
+    7,
+    11,
+    14,
+    17
+   ],
+   "floor_D_at_plug_centre_mm": [
+    2.5,
+    2.5
+   ],
+   "floor_D_under_plug_rim_mm": [
+    0.2569,
+    2.5
+   ],
+   "floor_y_pitch_median_mm": 400.0,
+   "head_off_land_centre_mm_max": 0.0,
+   "head_D_under_plug_rim_mm": [
+    0.0,
+    0.0
+   ],
+   "spec_rules": {
+    "centre_to_Y_SEAMS_min_mm": 100.0,
+    "FAST_SEAM_CLEAR": 70.0,
+    "centre_to_floor_ends_min_mm": 80.0,
+    "FAST_END_CLEAR": 40.0,
+    "centre_to_s_seams_min_mm": 200.0,
+    "FAST_S_CLEAR": 15.0,
+    "head_z_values": [
+     400.0,
+     650.0
+    ],
+    "FAST_HEAD_Z": [
+     400.0,
+     650.0
+    ],
+    "ok": true
+   },
+   "floor_plugs_per_row": {
+    "row1": 18,
+    "row2": 24,
+    "row3": 24,
+    "row4": 24
+   },
+   "clearance_min": {
+    "channel_edge_mm": 3.147,
+    "dome_footprint_mm": 28.0,
+    "longitudinal_seam_mm": 184.0,
+    "front_seam_mm": 234.0,
+    "tailgate_edge_mm": 68.0,
+    "suture_seam_mm": 32.336,
+    "head_channel_edge_mm": 13.0,
+    "head_side_edge_mm": 84.0,
+    "head_bottom_seam_mm": 234.0,
+    "head_top_edge_mm": 138.0
+   },
+   "min_clearance_mm": 3.147,
+   "all_clear": true
+  },
+  "checklist": [
+   {
+    "id": 1,
+    "intent": "Channels parallel to flow (never across it)",
+    "status": "PASS",
+    "evidence": "channel-centre drift 0.0000 mm over y=350..5600 (0.00000 deg); channel-floor depth varies 0.00e+00 mm along y"
+   },
+   {
+    "id": 2,
+    "intent": "Channels widen toward the tailgate (50 -> 70 mm); no upward-facing shoulder along a channel",
+    "status": "PASS",
+    "evidence": "w 50.0 -> 70.0 mm (ratio 1.400; measured 50.73 mm at y=350, 69.99 mm at y=L; 0.105 deg/side); channel floors/walls never rise along +y (max dD/dy 0.0e+00; lands beyond fade-in 0.0e+00)"
+   },
+   {
+    "id": 3,
+    "intent": "cos^2 profiles everywhere: no sharp internal corners",
+    "status": "PASS",
+    "evidence": "max slope jump between 0.01 mm samples 3.93e-03 rad (C1 everywhere); min radius of curvature 2.5 mm (dome_cross)"
+   },
+   {
+    "id": 4,
+    "intent": "Lands crowned so water sheds into the channels",
+    "status": "PASS",
+    "evidence": "crown height 2.500 mm on all 19 inner lands, monotonic fall to channel edges; max crown slope 14.67 deg"
+   },
+   {
+    "id": 5,
+    "intent": "Streamlined domes on lands (~29 % land between seams, ~23 % whole floor, W/H = 4)",
+    "status": "PASS",
+    "evidence": "964 domes; coverage 24.3 % of land between seams, 20.9 % of all inner land, 7.96 % of floor; W/H = 20.00/5.000 = 3.999; footprint >= 5.1 mm from channel edges, >= 19.405 mm from suture edges"
+   },
+   {
+    "id": 6,
+    "intent": "UHMWPE 25 mm working face bolted straight onto the existing AR tray (no carrier)",
+    "status": "PASS",
+    "evidence": "UHMWPE 25 mm, no carrier (T_BACK floor/side/front = 0/0/0); min UHMWPE 11.0 mm under channels (row 4), 15.0 under wall grooves, 17.0 under headboard channels; saves 513 kg vs a 6 mm AR carrier"
+   },
+   {
+    "id": 7,
+    "intent": "R150 coves on every internal edge/corner",
+    "status": "PASS",
+    "evidence": "R = 150 mm on floor/wall, floor/headboard and 3-D corner (roll); max |D| on coves and cove borders 0.0e+00 mm"
+   },
+   {
+    "id": 8,
+    "intent": "Wall grooves descend to tailgate; headboard channels feed floor channel heads",
+    "status": "PASS",
+    "evidence": "groove descent 12.000 deg toward +y (fit residual 0.001 mm); 20 headboard channels, max offset to floor channel centres 0.0015 mm, width 49.99 <= 50.00 mm"
+   },
+   {
+    "id": 9,
+    "intent": "Modular panels (< 1.5 m), bone-suture seams, 8 mm PU-sealed gap, each row SEAM_STEP lower",
+    "status": "PASS",
+    "evidence": "gap 7.995..8.000 mm on 3 suture seams; interlock 2(Rh-g/2)=44 > 2(n+g/2)=36 mm; theta0 26.523 deg; min radius centreline/edges 12.0/8.0 mm; rows 1350/1400/1400/1300 mm long (nominal), panel width <= 1000 mm; row step 1.00 mm down per row"
+   },
+   {
+    "id": 10,
+    "intent": "Fasteners only on land crowns under flush plugs (plug replaces a dome); channels open at tailgate",
+    "status": "PASS",
+    "evidence": "104 plugs (90 floor, 0 wall, 14 head); min plug-edge clearance 3.1 mm (channels/domes/seams/edges); on crown within 0.000 mm; domes+plugs = dome lattice: True; channel depth at y=L 10.000 mm (open)"
+   }
+  ]
+ },
+ "mesh": {
+  "collection": "NOVEXIS_Liner",
+  "objects": {
+   "FLOOR_R1_L": {
+    "verts": 121713,
+    "edges": 361665,
+    "faces": 239954,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 2.86178,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 0.0294197,
+    "volume_m3_bmesh_signed": 0.0294197,
+    "materials": {
+     "M_UHMWPE": {
+      "kind": "uhmwpe",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 0.0294197,
+      "mass_kg": 27.655,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_UHMWPE",
+     "M_AR_STEEL"
+    ],
+    "evaluated_modifiers": false,
+    "role": "panel",
+    "ok": true
+   },
+   "FLOOR_R1_R": {
+    "verts": 121706,
+    "edges": 361644,
+    "faces": 239940,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 2.86178,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 0.0294197,
+    "volume_m3_bmesh_signed": 0.0294197,
+    "materials": {
+     "M_UHMWPE": {
+      "kind": "uhmwpe",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 0.0294197,
+      "mass_kg": 27.655,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_UHMWPE",
+     "M_AR_STEEL"
+    ],
+    "evaluated_modifiers": false,
+    "role": "panel",
+    "ok": true
+   },
+   "FLOOR_R2_L": {
+    "verts": 136257,
+    "edges": 404117,
+    "faces": 267862,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 2.97791,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 0.028429,
+    "volume_m3_bmesh_signed": 0.028429,
+    "materials": {
+     "M_UHMWPE": {
+      "kind": "uhmwpe",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 0.028429,
+      "mass_kg": 26.723,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_UHMWPE",
+     "M_AR_STEEL"
+    ],
+    "evaluated_modifiers": false,
+    "role": "panel",
+    "ok": true
+   },
+   "FLOOR_R2_R": {
+    "verts": 136260,
+    "edges": 404126,
+    "faces": 267868,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 2.97791,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 0.028429,
+    "volume_m3_bmesh_signed": 0.028429,
+    "materials": {
+     "M_UHMWPE": {
+      "kind": "uhmwpe",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 0.028429,
+      "mass_kg": 26.723,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_UHMWPE",
+     "M_AR_STEEL"
+    ],
+    "evaluated_modifiers": false,
+    "role": "panel",
+    "ok": true
+   },
+   "FLOOR_R3_L": {
+    "verts": 136078,
+    "edges": 403580,
+    "faces": 267504,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 2.96534,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 0.0266176,
+    "volume_m3_bmesh_signed": 0.0266176,
+    "materials": {
+     "M_UHMWPE": {
+      "kind": "uhmwpe",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 0.0266176,
+      "mass_kg": 25.021,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_UHMWPE",
+     "M_AR_STEEL"
+    ],
+    "evaluated_modifiers": false,
+    "role": "panel",
+    "ok": true
+   },
+   "FLOOR_R3_R": {
+    "verts": 136081,
+    "edges": 403589,
+    "faces": 267510,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 2.96534,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 0.0266176,
+    "volume_m3_bmesh_signed": 0.0266176,
+    "materials": {
+     "M_UHMWPE": {
+      "kind": "uhmwpe",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 0.0266176,
+      "mass_kg": 25.021,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_UHMWPE",
+     "M_AR_STEEL"
+    ],
+    "evaluated_modifiers": false,
+    "role": "panel",
+    "ok": true
+   },
+   "FLOOR_R4_L": {
+    "verts": 120753,
+    "edges": 358831,
+    "faces": 238080,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 2.7424,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 0.023194,
+    "volume_m3_bmesh_signed": 0.023194,
+    "materials": {
+     "M_UHMWPE": {
+      "kind": "uhmwpe",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 0.023194,
+      "mass_kg": 21.802,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_UHMWPE",
+     "M_AR_STEEL"
+    ],
+    "evaluated_modifiers": false,
+    "role": "panel",
+    "ok": true
+   },
+   "FLOOR_R4_R": {
+    "verts": 120753,
+    "edges": 358831,
+    "faces": 238080,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 2.7424,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 0.023194,
+    "volume_m3_bmesh_signed": 0.023194,
+    "materials": {
+     "M_UHMWPE": {
+      "kind": "uhmwpe",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 0.023194,
+      "mass_kg": 21.802,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_UHMWPE",
+     "M_AR_STEEL"
+    ],
+    "evaluated_modifiers": false,
+    "role": "panel",
+    "ok": true
+   },
+   "FRONT_COVE": {
+    "verts": 20898,
+    "edges": 58900,
+    "faces": 38004,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 1.97956,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 0.0222429,
+    "volume_m3_bmesh_signed": 0.0222429,
+    "materials": {
+     "M_UHMWPE": {
+      "kind": "uhmwpe",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 0.0222429,
+      "mass_kg": 20.908,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_UHMWPE",
+     "M_AR_STEEL"
+    ],
+    "evaluated_modifiers": false,
+    "role": "panel",
+    "ok": true
+   },
+   "FRONT_HEAD": {
+    "verts": 89466,
+    "edges": 265750,
+    "faces": 176286,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 2.73474,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 0.0301108,
+    "volume_m3_bmesh_signed": 0.0301108,
+    "materials": {
+     "M_UHMWPE": {
+      "kind": "uhmwpe",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 0.0301108,
+      "mass_kg": 28.304,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_UHMWPE",
+     "M_AR_STEEL"
+    ],
+    "evaluated_modifiers": false,
+    "role": "panel",
+    "ok": true
+   },
+   "PLUG_FLOOR_R1_L_001": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.0012,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 1.9e-06,
+    "volume_m3_bmesh_signed": 1.9e-06,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 1.9e-06,
+      "mass_kg": 0.002,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FLOOR_R1_L_002": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.0012,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 1.9e-06,
+    "volume_m3_bmesh_signed": 1.9e-06,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 1.9e-06,
+      "mass_kg": 0.002,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FLOOR_R1_L_003": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.00119,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 1.9e-06,
+    "volume_m3_bmesh_signed": 1.9e-06,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 1.9e-06,
+      "mass_kg": 0.002,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FLOOR_R1_L_016": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.0012,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 1.9e-06,
+    "volume_m3_bmesh_signed": 1.9e-06,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 1.9e-06,
+      "mass_kg": 0.002,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FLOOR_R1_L_017": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.0012,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 1.9e-06,
+    "volume_m3_bmesh_signed": 1.9e-06,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 1.9e-06,
+      "mass_kg": 0.002,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FLOOR_R1_L_018": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.00119,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 1.9e-06,
+    "volume_m3_bmesh_signed": 1.9e-06,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 1.9e-06,
+      "mass_kg": 0.002,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FLOOR_R1_L_031": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.0012,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 1.9e-06,
+    "volume_m3_bmesh_signed": 1.9e-06,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 1.9e-06,
+      "mass_kg": 0.002,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FLOOR_R1_L_032": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.0012,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 1.9e-06,
+    "volume_m3_bmesh_signed": 1.9e-06,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 1.9e-06,
+      "mass_kg": 0.002,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FLOOR_R1_L_033": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.00119,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 1.9e-06,
+    "volume_m3_bmesh_signed": 1.9e-06,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 1.9e-06,
+      "mass_kg": 0.002,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FLOOR_R1_R_046": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.0012,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 1.9e-06,
+    "volume_m3_bmesh_signed": 1.9e-06,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 1.9e-06,
+      "mass_kg": 0.002,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FLOOR_R1_R_047": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.0012,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 1.9e-06,
+    "volume_m3_bmesh_signed": 1.9e-06,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 1.9e-06,
+      "mass_kg": 0.002,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FLOOR_R1_R_048": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.00119,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 1.9e-06,
+    "volume_m3_bmesh_signed": 1.9e-06,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 1.9e-06,
+      "mass_kg": 0.002,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FLOOR_R1_R_061": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.0012,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 1.9e-06,
+    "volume_m3_bmesh_signed": 1.9e-06,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 1.9e-06,
+      "mass_kg": 0.002,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FLOOR_R1_R_062": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.0012,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 1.9e-06,
+    "volume_m3_bmesh_signed": 1.9e-06,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 1.9e-06,
+      "mass_kg": 0.002,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FLOOR_R1_R_063": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.00119,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 1.9e-06,
+    "volume_m3_bmesh_signed": 1.9e-06,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 1.9e-06,
+      "mass_kg": 0.002,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FLOOR_R1_R_076": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.0012,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 1.9e-06,
+    "volume_m3_bmesh_signed": 1.9e-06,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 1.9e-06,
+      "mass_kg": 0.002,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FLOOR_R1_R_077": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.0012,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 1.9e-06,
+    "volume_m3_bmesh_signed": 1.9e-06,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 1.9e-06,
+      "mass_kg": 0.002,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FLOOR_R1_R_078": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.00119,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 1.9e-06,
+    "volume_m3_bmesh_signed": 1.9e-06,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 1.9e-06,
+      "mass_kg": 0.002,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FLOOR_R2_L_004": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.00119,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 1.9e-06,
+    "volume_m3_bmesh_signed": 1.9e-06,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 1.9e-06,
+      "mass_kg": 0.002,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FLOOR_R2_L_005": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.00119,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 1.9e-06,
+    "volume_m3_bmesh_signed": 1.9e-06,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 1.9e-06,
+      "mass_kg": 0.002,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FLOOR_R2_L_006": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.00119,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 1.9e-06,
+    "volume_m3_bmesh_signed": 1.9e-06,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 1.9e-06,
+      "mass_kg": 0.002,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FLOOR_R2_L_007": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.00118,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 1.8e-06,
+    "volume_m3_bmesh_signed": 1.8e-06,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 1.8e-06,
+      "mass_kg": 0.002,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FLOOR_R2_L_019": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.00119,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 1.9e-06,
+    "volume_m3_bmesh_signed": 1.9e-06,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 1.9e-06,
+      "mass_kg": 0.002,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FLOOR_R2_L_020": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.00119,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 1.9e-06,
+    "volume_m3_bmesh_signed": 1.9e-06,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 1.9e-06,
+      "mass_kg": 0.002,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FLOOR_R2_L_021": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.00119,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 1.9e-06,
+    "volume_m3_bmesh_signed": 1.9e-06,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 1.9e-06,
+      "mass_kg": 0.002,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FLOOR_R2_L_022": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.00118,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 1.8e-06,
+    "volume_m3_bmesh_signed": 1.8e-06,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 1.8e-06,
+      "mass_kg": 0.002,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FLOOR_R2_L_034": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.00119,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 1.9e-06,
+    "volume_m3_bmesh_signed": 1.9e-06,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 1.9e-06,
+      "mass_kg": 0.002,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FLOOR_R2_L_035": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.00119,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 1.9e-06,
+    "volume_m3_bmesh_signed": 1.9e-06,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 1.9e-06,
+      "mass_kg": 0.002,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FLOOR_R2_L_036": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.00119,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 1.9e-06,
+    "volume_m3_bmesh_signed": 1.9e-06,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 1.9e-06,
+      "mass_kg": 0.002,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FLOOR_R2_L_037": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.00118,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 1.8e-06,
+    "volume_m3_bmesh_signed": 1.8e-06,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 1.8e-06,
+      "mass_kg": 0.002,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FLOOR_R2_R_049": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.00119,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 1.9e-06,
+    "volume_m3_bmesh_signed": 1.9e-06,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 1.9e-06,
+      "mass_kg": 0.002,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FLOOR_R2_R_050": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.00119,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 1.9e-06,
+    "volume_m3_bmesh_signed": 1.9e-06,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 1.9e-06,
+      "mass_kg": 0.002,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FLOOR_R2_R_051": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.00119,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 1.9e-06,
+    "volume_m3_bmesh_signed": 1.9e-06,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 1.9e-06,
+      "mass_kg": 0.002,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FLOOR_R2_R_052": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.00118,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 1.8e-06,
+    "volume_m3_bmesh_signed": 1.8e-06,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 1.8e-06,
+      "mass_kg": 0.002,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FLOOR_R2_R_064": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.00119,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 1.9e-06,
+    "volume_m3_bmesh_signed": 1.9e-06,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 1.9e-06,
+      "mass_kg": 0.002,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FLOOR_R2_R_065": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.00119,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 1.9e-06,
+    "volume_m3_bmesh_signed": 1.9e-06,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 1.9e-06,
+      "mass_kg": 0.002,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FLOOR_R2_R_066": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.00119,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 1.9e-06,
+    "volume_m3_bmesh_signed": 1.9e-06,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 1.9e-06,
+      "mass_kg": 0.002,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FLOOR_R2_R_067": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.00118,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 1.8e-06,
+    "volume_m3_bmesh_signed": 1.8e-06,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 1.8e-06,
+      "mass_kg": 0.002,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FLOOR_R2_R_079": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.00119,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 1.9e-06,
+    "volume_m3_bmesh_signed": 1.9e-06,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 1.9e-06,
+      "mass_kg": 0.002,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FLOOR_R2_R_080": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.00119,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 1.9e-06,
+    "volume_m3_bmesh_signed": 1.9e-06,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 1.9e-06,
+      "mass_kg": 0.002,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FLOOR_R2_R_081": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.00119,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 1.9e-06,
+    "volume_m3_bmesh_signed": 1.9e-06,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 1.9e-06,
+      "mass_kg": 0.002,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FLOOR_R2_R_082": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.00118,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 1.8e-06,
+    "volume_m3_bmesh_signed": 1.8e-06,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 1.8e-06,
+      "mass_kg": 0.002,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FLOOR_R3_L_008": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.00118,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 1.8e-06,
+    "volume_m3_bmesh_signed": 1.8e-06,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 1.8e-06,
+      "mass_kg": 0.002,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FLOOR_R3_L_009": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.00118,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 1.8e-06,
+    "volume_m3_bmesh_signed": 1.8e-06,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 1.8e-06,
+      "mass_kg": 0.002,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FLOOR_R3_L_010": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.00117,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 1.8e-06,
+    "volume_m3_bmesh_signed": 1.8e-06,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 1.8e-06,
+      "mass_kg": 0.002,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FLOOR_R3_L_011": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.00117,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 1.8e-06,
+    "volume_m3_bmesh_signed": 1.8e-06,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 1.8e-06,
+      "mass_kg": 0.002,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FLOOR_R3_L_023": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.00118,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 1.8e-06,
+    "volume_m3_bmesh_signed": 1.8e-06,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 1.8e-06,
+      "mass_kg": 0.002,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FLOOR_R3_L_024": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.00118,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 1.8e-06,
+    "volume_m3_bmesh_signed": 1.8e-06,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 1.8e-06,
+      "mass_kg": 0.002,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FLOOR_R3_L_025": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.00117,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 1.8e-06,
+    "volume_m3_bmesh_signed": 1.8e-06,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 1.8e-06,
+      "mass_kg": 0.002,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FLOOR_R3_L_026": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.00117,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 1.8e-06,
+    "volume_m3_bmesh_signed": 1.8e-06,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 1.8e-06,
+      "mass_kg": 0.002,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FLOOR_R3_L_038": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.00118,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 1.8e-06,
+    "volume_m3_bmesh_signed": 1.8e-06,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 1.8e-06,
+      "mass_kg": 0.002,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FLOOR_R3_L_039": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.00118,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 1.8e-06,
+    "volume_m3_bmesh_signed": 1.8e-06,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 1.8e-06,
+      "mass_kg": 0.002,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FLOOR_R3_L_040": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.00117,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 1.8e-06,
+    "volume_m3_bmesh_signed": 1.8e-06,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 1.8e-06,
+      "mass_kg": 0.002,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FLOOR_R3_L_041": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.00117,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 1.8e-06,
+    "volume_m3_bmesh_signed": 1.8e-06,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 1.8e-06,
+      "mass_kg": 0.002,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FLOOR_R3_R_053": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.00118,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 1.8e-06,
+    "volume_m3_bmesh_signed": 1.8e-06,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 1.8e-06,
+      "mass_kg": 0.002,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FLOOR_R3_R_054": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.00118,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 1.8e-06,
+    "volume_m3_bmesh_signed": 1.8e-06,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 1.8e-06,
+      "mass_kg": 0.002,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FLOOR_R3_R_055": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.00117,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 1.8e-06,
+    "volume_m3_bmesh_signed": 1.8e-06,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 1.8e-06,
+      "mass_kg": 0.002,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FLOOR_R3_R_056": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.00117,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 1.8e-06,
+    "volume_m3_bmesh_signed": 1.8e-06,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 1.8e-06,
+      "mass_kg": 0.002,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FLOOR_R3_R_068": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.00118,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 1.8e-06,
+    "volume_m3_bmesh_signed": 1.8e-06,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 1.8e-06,
+      "mass_kg": 0.002,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FLOOR_R3_R_069": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.00118,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 1.8e-06,
+    "volume_m3_bmesh_signed": 1.8e-06,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 1.8e-06,
+      "mass_kg": 0.002,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FLOOR_R3_R_070": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.00117,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 1.8e-06,
+    "volume_m3_bmesh_signed": 1.8e-06,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 1.8e-06,
+      "mass_kg": 0.002,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FLOOR_R3_R_071": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.00117,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 1.8e-06,
+    "volume_m3_bmesh_signed": 1.8e-06,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 1.8e-06,
+      "mass_kg": 0.002,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FLOOR_R3_R_083": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.00118,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 1.8e-06,
+    "volume_m3_bmesh_signed": 1.8e-06,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 1.8e-06,
+      "mass_kg": 0.002,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FLOOR_R3_R_084": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.00118,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 1.8e-06,
+    "volume_m3_bmesh_signed": 1.8e-06,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 1.8e-06,
+      "mass_kg": 0.002,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FLOOR_R3_R_085": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.00117,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 1.8e-06,
+    "volume_m3_bmesh_signed": 1.8e-06,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 1.8e-06,
+      "mass_kg": 0.002,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FLOOR_R3_R_086": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.00117,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 1.8e-06,
+    "volume_m3_bmesh_signed": 1.8e-06,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 1.8e-06,
+      "mass_kg": 0.002,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FLOOR_R4_L_012": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.00117,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 1.8e-06,
+    "volume_m3_bmesh_signed": 1.8e-06,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 1.8e-06,
+      "mass_kg": 0.002,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FLOOR_R4_L_013": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.00116,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 1.8e-06,
+    "volume_m3_bmesh_signed": 1.8e-06,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 1.8e-06,
+      "mass_kg": 0.002,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FLOOR_R4_L_014": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.00116,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 1.7e-06,
+    "volume_m3_bmesh_signed": 1.7e-06,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 1.7e-06,
+      "mass_kg": 0.002,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FLOOR_R4_L_015": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.00116,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 1.7e-06,
+    "volume_m3_bmesh_signed": 1.7e-06,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 1.7e-06,
+      "mass_kg": 0.002,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FLOOR_R4_L_027": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.00117,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 1.8e-06,
+    "volume_m3_bmesh_signed": 1.8e-06,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 1.8e-06,
+      "mass_kg": 0.002,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FLOOR_R4_L_028": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.00116,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 1.8e-06,
+    "volume_m3_bmesh_signed": 1.8e-06,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 1.8e-06,
+      "mass_kg": 0.002,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FLOOR_R4_L_029": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.00116,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 1.7e-06,
+    "volume_m3_bmesh_signed": 1.7e-06,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 1.7e-06,
+      "mass_kg": 0.002,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FLOOR_R4_L_030": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.00116,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 1.7e-06,
+    "volume_m3_bmesh_signed": 1.7e-06,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 1.7e-06,
+      "mass_kg": 0.002,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FLOOR_R4_L_042": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.00117,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 1.8e-06,
+    "volume_m3_bmesh_signed": 1.8e-06,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 1.8e-06,
+      "mass_kg": 0.002,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FLOOR_R4_L_043": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.00116,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 1.8e-06,
+    "volume_m3_bmesh_signed": 1.8e-06,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 1.8e-06,
+      "mass_kg": 0.002,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FLOOR_R4_L_044": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.00116,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 1.7e-06,
+    "volume_m3_bmesh_signed": 1.7e-06,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 1.7e-06,
+      "mass_kg": 0.002,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FLOOR_R4_L_045": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.00116,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 1.7e-06,
+    "volume_m3_bmesh_signed": 1.7e-06,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 1.7e-06,
+      "mass_kg": 0.002,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FLOOR_R4_R_057": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.00117,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 1.8e-06,
+    "volume_m3_bmesh_signed": 1.8e-06,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 1.8e-06,
+      "mass_kg": 0.002,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FLOOR_R4_R_058": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.00116,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 1.8e-06,
+    "volume_m3_bmesh_signed": 1.8e-06,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 1.8e-06,
+      "mass_kg": 0.002,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FLOOR_R4_R_059": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.00116,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 1.7e-06,
+    "volume_m3_bmesh_signed": 1.7e-06,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 1.7e-06,
+      "mass_kg": 0.002,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FLOOR_R4_R_060": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.00116,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 1.7e-06,
+    "volume_m3_bmesh_signed": 1.7e-06,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 1.7e-06,
+      "mass_kg": 0.002,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FLOOR_R4_R_072": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.00117,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 1.8e-06,
+    "volume_m3_bmesh_signed": 1.8e-06,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 1.8e-06,
+      "mass_kg": 0.002,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FLOOR_R4_R_073": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.00116,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 1.8e-06,
+    "volume_m3_bmesh_signed": 1.8e-06,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 1.8e-06,
+      "mass_kg": 0.002,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FLOOR_R4_R_074": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.00116,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 1.7e-06,
+    "volume_m3_bmesh_signed": 1.7e-06,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 1.7e-06,
+      "mass_kg": 0.002,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FLOOR_R4_R_075": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.00116,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 1.7e-06,
+    "volume_m3_bmesh_signed": 1.7e-06,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 1.7e-06,
+      "mass_kg": 0.002,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FLOOR_R4_R_087": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.00117,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 1.8e-06,
+    "volume_m3_bmesh_signed": 1.8e-06,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 1.8e-06,
+      "mass_kg": 0.002,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FLOOR_R4_R_088": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.00116,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 1.8e-06,
+    "volume_m3_bmesh_signed": 1.8e-06,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 1.8e-06,
+      "mass_kg": 0.002,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FLOOR_R4_R_089": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.00116,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 1.7e-06,
+    "volume_m3_bmesh_signed": 1.7e-06,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 1.7e-06,
+      "mass_kg": 0.002,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FLOOR_R4_R_090": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.00116,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 1.7e-06,
+    "volume_m3_bmesh_signed": 1.7e-06,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 1.7e-06,
+      "mass_kg": 0.002,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FRONT_HEAD_091": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.00106,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 9e-07,
+    "volume_m3_bmesh_signed": 9e-07,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 9e-07,
+      "mass_kg": 0.001,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FRONT_HEAD_092": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.00106,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 9e-07,
+    "volume_m3_bmesh_signed": 9e-07,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 9e-07,
+      "mass_kg": 0.001,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FRONT_HEAD_093": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.00106,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 9e-07,
+    "volume_m3_bmesh_signed": 9e-07,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 9e-07,
+      "mass_kg": 0.001,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FRONT_HEAD_094": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.00106,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 9e-07,
+    "volume_m3_bmesh_signed": 9e-07,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 9e-07,
+      "mass_kg": 0.001,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FRONT_HEAD_095": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.00106,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 9e-07,
+    "volume_m3_bmesh_signed": 9e-07,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 9e-07,
+      "mass_kg": 0.001,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FRONT_HEAD_096": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.00106,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 9e-07,
+    "volume_m3_bmesh_signed": 9e-07,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 9e-07,
+      "mass_kg": 0.001,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FRONT_HEAD_097": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.00106,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 9e-07,
+    "volume_m3_bmesh_signed": 9e-07,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 9e-07,
+      "mass_kg": 0.001,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FRONT_HEAD_098": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.00106,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 9e-07,
+    "volume_m3_bmesh_signed": 9e-07,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 9e-07,
+      "mass_kg": 0.001,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FRONT_HEAD_099": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.00106,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 9e-07,
+    "volume_m3_bmesh_signed": 9e-07,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 9e-07,
+      "mass_kg": 0.001,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FRONT_HEAD_100": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.00106,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 9e-07,
+    "volume_m3_bmesh_signed": 9e-07,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 9e-07,
+      "mass_kg": 0.001,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FRONT_HEAD_101": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.00106,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 9e-07,
+    "volume_m3_bmesh_signed": 9e-07,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 9e-07,
+      "mass_kg": 0.001,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FRONT_HEAD_102": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.00106,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 9e-07,
+    "volume_m3_bmesh_signed": 9e-07,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 9e-07,
+      "mass_kg": 0.001,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FRONT_HEAD_103": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.00106,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 9e-07,
+    "volume_m3_bmesh_signed": 9e-07,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 9e-07,
+      "mass_kg": 0.001,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "PLUG_FRONT_HEAD_104": {
+    "verts": 379,
+    "edges": 1080,
+    "faces": 703,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.00106,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 9e-07,
+    "volume_m3_bmesh_signed": 9e-07,
+    "materials": {
+     "M_PLUG": {
+      "kind": "plug",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 9e-07,
+      "mass_kg": 0.001,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_PLUG"
+    ],
+    "evaluated_modifiers": false,
+    "role": "plug",
+    "ok": true
+   },
+   "SEAL_F_MAIN": {
+    "verts": 18873,
+    "edges": 52835,
+    "faces": 33964,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.21743,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 0.0003735,
+    "volume_m3_bmesh_signed": 0.0003735,
+    "materials": {
+     "M_SEAL": {
+      "kind": "seal",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 0.0003735,
+      "mass_kg": 0.43,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_SEAL"
+    ],
+    "evaluated_modifiers": false,
+    "role": "seal",
+    "ok": true
+   },
+   "SEAL_F_ROLL": {
+    "verts": 7556,
+    "edges": 18884,
+    "faces": 11330,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.22007,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 0.0004053,
+    "volume_m3_bmesh_signed": 0.0004053,
+    "materials": {
+     "M_SEAL": {
+      "kind": "seal",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 0.0004053,
+      "mass_kg": 0.466,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_SEAL"
+    ],
+    "evaluated_modifiers": false,
+    "role": "seal",
+    "ok": true
+   },
+   "SEAL_H_BOTTOM": {
+    "verts": 4016,
+    "edges": 10034,
+    "faces": 6020,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.11619,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 0.0002,
+    "volume_m3_bmesh_signed": 0.0002,
+    "materials": {
+     "M_SEAL": {
+      "kind": "seal",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 0.0002,
+      "mass_kg": 0.23,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_SEAL"
+    ],
+    "evaluated_modifiers": false,
+    "role": "seal",
+    "ok": true
+   },
+   "SEAL_H_ROLL": {
+    "verts": 6660,
+    "edges": 16644,
+    "faces": 9986,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.19101,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 0.000318,
+    "volume_m3_bmesh_signed": 0.000318,
+    "materials": {
+     "M_SEAL": {
+      "kind": "seal",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 0.000318,
+      "mass_kg": 0.366,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_SEAL"
+    ],
+    "evaluated_modifiers": false,
+    "role": "seal",
+    "ok": true
+   },
+   "SEAL_H_SIDE_L": {
+    "verts": 1308,
+    "edges": 3264,
+    "faces": 1958,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.03767,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 6.46e-05,
+    "volume_m3_bmesh_signed": 6.46e-05,
+    "materials": {
+     "M_SEAL": {
+      "kind": "seal",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 6.46e-05,
+      "mass_kg": 0.074,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_SEAL"
+    ],
+    "evaluated_modifiers": false,
+    "role": "seal",
+    "ok": true
+   },
+   "SEAL_H_SIDE_R": {
+    "verts": 1308,
+    "edges": 3264,
+    "faces": 1958,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.03767,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 6.46e-05,
+    "volume_m3_bmesh_signed": 6.46e-05,
+    "materials": {
+     "M_SEAL": {
+      "kind": "seal",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 6.46e-05,
+      "mass_kg": 0.074,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_SEAL"
+    ],
+    "evaluated_modifiers": false,
+    "role": "seal",
+    "ok": true
+   },
+   "SEAL_L_C_R1": {
+    "verts": 11114,
+    "edges": 31982,
+    "faces": 20870,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.09075,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 0.0002766,
+    "volume_m3_bmesh_signed": 0.0002766,
+    "materials": {
+     "M_SEAL": {
+      "kind": "seal",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 0.0002766,
+      "mass_kg": 0.318,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_SEAL"
+    ],
+    "evaluated_modifiers": false,
+    "role": "seal",
+    "ok": true
+   },
+   "SEAL_L_C_R2": {
+    "verts": 11526,
+    "edges": 33168,
+    "faces": 21644,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.0917,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 0.0002776,
+    "volume_m3_bmesh_signed": 0.0002776,
+    "materials": {
+     "M_SEAL": {
+      "kind": "seal",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 0.0002776,
+      "mass_kg": 0.319,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_SEAL"
+    ],
+    "evaluated_modifiers": false,
+    "role": "seal",
+    "ok": true
+   },
+   "SEAL_L_C_R3": {
+    "verts": 11526,
+    "edges": 33168,
+    "faces": 21644,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.08874,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 0.0002662,
+    "volume_m3_bmesh_signed": 0.0002662,
+    "materials": {
+     "M_SEAL": {
+      "kind": "seal",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 0.0002662,
+      "mass_kg": 0.306,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_SEAL"
+    ],
+    "evaluated_modifiers": false,
+    "role": "seal",
+    "ok": true
+   },
+   "SEAL_L_C_R4": {
+    "verts": 10734,
+    "edges": 30888,
+    "faces": 20156,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.07984,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 0.0002371,
+    "volume_m3_bmesh_signed": 0.0002371,
+    "materials": {
+     "M_SEAL": {
+      "kind": "seal",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 0.0002371,
+      "mass_kg": 0.273,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_SEAL"
+    ],
+    "evaluated_modifiers": false,
+    "role": "seal",
+    "ok": true
+   },
+   "SEAL_L_SL_R1": {
+    "verts": 11114,
+    "edges": 31982,
+    "faces": 20870,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.08589,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 0.0002632,
+    "volume_m3_bmesh_signed": 0.0002632,
+    "materials": {
+     "M_SEAL": {
+      "kind": "seal",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 0.0002632,
+      "mass_kg": 0.303,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_SEAL"
+    ],
+    "evaluated_modifiers": false,
+    "role": "seal",
+    "ok": true
+   },
+   "SEAL_L_SL_R2": {
+    "verts": 11526,
+    "edges": 33168,
+    "faces": 21644,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.08631,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 0.0002618,
+    "volume_m3_bmesh_signed": 0.0002618,
+    "materials": {
+     "M_SEAL": {
+      "kind": "seal",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 0.0002618,
+      "mass_kg": 0.301,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_SEAL"
+    ],
+    "evaluated_modifiers": false,
+    "role": "seal",
+    "ok": true
+   },
+   "SEAL_L_SL_R3": {
+    "verts": 11526,
+    "edges": 33168,
+    "faces": 21644,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.08355,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 0.0002506,
+    "volume_m3_bmesh_signed": 0.0002506,
+    "materials": {
+     "M_SEAL": {
+      "kind": "seal",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 0.0002506,
+      "mass_kg": 0.288,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_SEAL"
+    ],
+    "evaluated_modifiers": false,
+    "role": "seal",
+    "ok": true
+   },
+   "SEAL_L_SL_R4": {
+    "verts": 10734,
+    "edges": 30888,
+    "faces": 20156,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.07524,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 0.0002228,
+    "volume_m3_bmesh_signed": 0.0002228,
+    "materials": {
+     "M_SEAL": {
+      "kind": "seal",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 0.0002228,
+      "mass_kg": 0.256,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_SEAL"
+    ],
+    "evaluated_modifiers": false,
+    "role": "seal",
+    "ok": true
+   },
+   "SEAL_L_SR_R1": {
+    "verts": 11114,
+    "edges": 31982,
+    "faces": 20870,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.08589,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 0.0002632,
+    "volume_m3_bmesh_signed": 0.0002632,
+    "materials": {
+     "M_SEAL": {
+      "kind": "seal",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 0.0002632,
+      "mass_kg": 0.303,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_SEAL"
+    ],
+    "evaluated_modifiers": false,
+    "role": "seal",
+    "ok": true
+   },
+   "SEAL_L_SR_R2": {
+    "verts": 11526,
+    "edges": 33168,
+    "faces": 21644,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.08631,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 0.0002618,
+    "volume_m3_bmesh_signed": 0.0002618,
+    "materials": {
+     "M_SEAL": {
+      "kind": "seal",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 0.0002618,
+      "mass_kg": 0.301,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_SEAL"
+    ],
+    "evaluated_modifiers": false,
+    "role": "seal",
+    "ok": true
+   },
+   "SEAL_L_SR_R3": {
+    "verts": 11526,
+    "edges": 33168,
+    "faces": 21644,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.08355,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 0.0002506,
+    "volume_m3_bmesh_signed": 0.0002506,
+    "materials": {
+     "M_SEAL": {
+      "kind": "seal",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 0.0002506,
+      "mass_kg": 0.288,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_SEAL"
+    ],
+    "evaluated_modifiers": false,
+    "role": "seal",
+    "ok": true
+   },
+   "SEAL_L_SR_R4": {
+    "verts": 10734,
+    "edges": 30888,
+    "faces": 20156,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.07524,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 0.0002228,
+    "volume_m3_bmesh_signed": 0.0002228,
+    "materials": {
+     "M_SEAL": {
+      "kind": "seal",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 0.0002228,
+      "mass_kg": 0.256,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_SEAL"
+    ],
+    "evaluated_modifiers": false,
+    "role": "seal",
+    "ok": true
+   },
+   "SEAL_T_R1R2": {
+    "verts": 85116,
+    "edges": 243426,
+    "faces": 158312,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.53269,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 0.0015656,
+    "volume_m3_bmesh_signed": 0.0015656,
+    "materials": {
+     "M_SEAL": {
+      "kind": "seal",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 0.0015656,
+      "mass_kg": 1.8,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_SEAL"
+    ],
+    "evaluated_modifiers": false,
+    "role": "seal",
+    "ok": true
+   },
+   "SEAL_T_R2R3": {
+    "verts": 85296,
+    "edges": 243966,
+    "faces": 158672,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.5111,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 0.0014778,
+    "volume_m3_bmesh_signed": 0.0014778,
+    "materials": {
+     "M_SEAL": {
+      "kind": "seal",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 0.0014778,
+      "mass_kg": 1.699,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_SEAL"
+    ],
+    "evaluated_modifiers": false,
+    "role": "seal",
+    "ok": true
+   },
+   "SEAL_T_R3R4": {
+    "verts": 85136,
+    "edges": 243486,
+    "faces": 158352,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 0.48872,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 0.0013867,
+    "volume_m3_bmesh_signed": 0.0013867,
+    "materials": {
+     "M_SEAL": {
+      "kind": "seal",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 0.0013867,
+      "mass_kg": 1.595,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_SEAL"
+    ],
+    "evaluated_modifiers": false,
+    "role": "seal",
+    "ok": true
+   },
+   "SIDE_R1_L": {
+    "verts": 81102,
+    "edges": 240170,
+    "faces": 159070,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 2.55416,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 0.0282622,
+    "volume_m3_bmesh_signed": 0.0282622,
+    "materials": {
+     "M_UHMWPE": {
+      "kind": "uhmwpe",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 0.0282622,
+      "mass_kg": 26.567,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_UHMWPE",
+     "M_AR_STEEL"
+    ],
+    "evaluated_modifiers": false,
+    "role": "panel",
+    "ok": true
+   },
+   "SIDE_R1_R": {
+    "verts": 81064,
+    "edges": 240056,
+    "faces": 158994,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 2.55456,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 0.0282749,
+    "volume_m3_bmesh_signed": 0.0282749,
+    "materials": {
+     "M_UHMWPE": {
+      "kind": "uhmwpe",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 0.0282749,
+      "mass_kg": 26.578,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_UHMWPE",
+     "M_AR_STEEL"
+    ],
+    "evaluated_modifiers": false,
+    "role": "panel",
+    "ok": true
+   },
+   "SIDE_R2_L": {
+    "verts": 89473,
+    "edges": 264329,
+    "faces": 174858,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 2.65963,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 0.027968,
+    "volume_m3_bmesh_signed": 0.027968,
+    "materials": {
+     "M_UHMWPE": {
+      "kind": "uhmwpe",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 0.027968,
+      "mass_kg": 26.29,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_UHMWPE",
+     "M_AR_STEEL"
+    ],
+    "evaluated_modifiers": false,
+    "role": "panel",
+    "ok": true
+   },
+   "SIDE_R2_R": {
+    "verts": 89473,
+    "edges": 264329,
+    "faces": 174858,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 2.65998,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 0.0279485,
+    "volume_m3_bmesh_signed": 0.0279485,
+    "materials": {
+     "M_UHMWPE": {
+      "kind": "uhmwpe",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 0.0279485,
+      "mass_kg": 26.272,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_UHMWPE",
+     "M_AR_STEEL"
+    ],
+    "evaluated_modifiers": false,
+    "role": "panel",
+    "ok": true
+   },
+   "SIDE_R3_L": {
+    "verts": 89473,
+    "edges": 264329,
+    "faces": 174858,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 2.65544,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 0.0267334,
+    "volume_m3_bmesh_signed": 0.0267334,
+    "materials": {
+     "M_UHMWPE": {
+      "kind": "uhmwpe",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 0.0267334,
+      "mass_kg": 25.129,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_UHMWPE",
+     "M_AR_STEEL"
+    ],
+    "evaluated_modifiers": false,
+    "role": "panel",
+    "ok": true
+   },
+   "SIDE_R3_R": {
+    "verts": 89473,
+    "edges": 264329,
+    "faces": 174858,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 2.65486,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 0.0267403,
+    "volume_m3_bmesh_signed": 0.0267403,
+    "materials": {
+     "M_UHMWPE": {
+      "kind": "uhmwpe",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 0.0267403,
+      "mass_kg": 25.136,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_UHMWPE",
+     "M_AR_STEEL"
+    ],
+    "evaluated_modifiers": false,
+    "role": "panel",
+    "ok": true
+   },
+   "SIDE_R4_L": {
+    "verts": 78651,
+    "edges": 232863,
+    "faces": 154214,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 2.45872,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 0.0238325,
+    "volume_m3_bmesh_signed": 0.0238326,
+    "materials": {
+     "M_UHMWPE": {
+      "kind": "uhmwpe",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 0.0238325,
+      "mass_kg": 22.403,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_UHMWPE",
+     "M_AR_STEEL"
+    ],
+    "evaluated_modifiers": false,
+    "role": "panel",
+    "ok": true
+   },
+   "SIDE_R4_R": {
+    "verts": 78688,
+    "edges": 232974,
+    "faces": 154288,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "multi_face_edges": 0,
+    "non_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "loose_verts": 0,
+    "degenerate_faces": 0,
+    "area_m2": 2.45849,
+    "shells": 1,
+    "shells_closed": 1,
+    "volume_m3_signed_sum": 0.0238323,
+    "volume_m3_bmesh_signed": 0.0238324,
+    "materials": {
+     "M_UHMWPE": {
+      "kind": "uhmwpe",
+      "shells": 1,
+      "closed": 1,
+      "volume_m3": 0.0238323,
+      "mass_kg": 22.402,
+      "open_shells": 0
+     }
+    },
+    "slot_materials": [
+     "M_UHMWPE",
+     "M_AR_STEEL"
+    ],
+    "evaluated_modifiers": false,
+    "role": "panel",
+    "ok": true
+   }
+  },
+  "warnings": [],
+  "errors": {},
+  "object_count": 143,
+  "counts_by_role": {
+   "panel": 18,
+   "plug": 104,
+   "seal": 21
+  },
+  "objects_failing": 0,
+  "failing_objects": [],
+  "all_watertight": true,
+  "seal_overlap_note": "SEAL_* strips are checked individually (each must be closed/manifold); their mutual overlap at seam crossings is expected and not flagged; seal mass double-counts it",
+  "panels": {
+   "expected": 18,
+   "found": 18,
+   "missing": [],
+   "slot0_not_uhmwpe": []
+  },
+  "bbox_mm": {
+   "min": [
+    -1175.0,
+    -25.0,
+    -25.0
+   ],
+   "max": [
+    1175.0,
+    5600.0,
+    800.0
+   ],
+   "x_within_+-1175": true,
+   "y_within_[-25,5600]": true,
+   "z_max_<=_800": true,
+   "ok": true
+  },
+  "mass_kg": {
+   "uhmwpe": 452.39,
+   "steel": 0.0,
+   "pu_sealant": 10.247,
+   "total": 462.64,
+   "plugs_excluded": 0.166,
+   "unknown_material_volume_m3": 0.0,
+   "rho_pu": 1150.0,
+   "carryback_t_per_cycle": 0.4,
+   "liner_mass_over_carryback_per_cycle": 1.157,
+   "note": "closed shells only; plugs excluded (embedded in the panel volume)"
+  },
+  "seam_continuity": {
+   "offset_from_edge_mm": 1.0,
+   "spacing_mm": 10.0,
+   "field_corrected": true,
+   "per_seam": [
+    {
+     "seam": "Y1500 FLOOR_L",
+     "a": "FLOOR_R1_L",
+     "b": "FLOOR_R2_L",
+     "samples": 237,
+     "expected_step_down_mm": 1.0,
+     "hits_both": 237,
+     "step_down_mm": [
+      0.9941,
+      1.0,
+      1.0058
+     ],
+     "max_error_mm": 0.0059,
+     "p95_error_mm": 0.0055,
+     "systematic_error_mm": 0.0,
+     "steps_up": 0,
+     "max_dev_from_field_a_mm": 0.0042,
+     "max_dev_from_field_b_mm": 0.0044,
+     "worst_at_xyz_mm": [
+      -664.0,
+      1488.3,
+      0.0
+     ],
+     "status": "PASS"
+    },
+    {
+     "seam": "Y1500 FLOOR_R",
+     "a": "FLOOR_R1_R",
+     "b": "FLOOR_R2_R",
+     "samples": 237,
+     "expected_step_down_mm": 1.0,
+     "hits_both": 237,
+     "step_down_mm": [
+      0.9941,
+      1.0001,
+      1.0058
+     ],
+     "max_error_mm": 0.0059,
+     "p95_error_mm": 0.0055,
+     "systematic_error_mm": 0.0001,
+     "steps_up": 0,
+     "max_dev_from_field_a_mm": 0.0042,
+     "max_dev_from_field_b_mm": 0.0044,
+     "worst_at_xyz_mm": [
+      536.0,
+      1488.3,
+      0.0
+     ],
+     "status": "PASS"
+    },
+    {
+     "seam": "Y1500 SIDE_L",
+     "a": "SIDE_R1_L",
+     "b": "SIDE_R2_L",
+     "samples": 198,
+     "expected_step_down_mm": 1.0,
+     "hits_both": 198,
+     "step_down_mm": [
+      0.9918,
+      1.0,
+      1.0084
+     ],
+     "max_error_mm": 0.0084,
+     "p95_error_mm": 0.0048,
+     "systematic_error_mm": 0.0,
+     "steps_up": 0,
+     "max_dev_from_field_a_mm": 0.0058,
+     "max_dev_from_field_b_mm": 0.0052,
+     "worst_at_xyz_mm": [
+      -1150.0,
+      1489.2,
+      550.3
+     ],
+     "status": "PASS"
+    },
+    {
+     "seam": "Y1500 SIDE_R",
+     "a": "SIDE_R1_R",
+     "b": "SIDE_R2_R",
+     "samples": 198,
+     "expected_step_down_mm": 1.0,
+     "hits_both": 198,
+     "step_down_mm": [
+      0.9921,
+      0.9999,
+      1.0083
+     ],
+     "max_error_mm": 0.0083,
+     "p95_error_mm": 0.006,
+     "systematic_error_mm": 0.0001,
+     "steps_up": 0,
+     "max_dev_from_field_a_mm": 0.0058,
+     "max_dev_from_field_b_mm": 0.0056,
+     "worst_at_xyz_mm": [
+      1150.0,
+      1445.1,
+      440.3
+     ],
+     "status": "PASS"
+    },
+    {
+     "seam": "Y2900 FLOOR_L",
+     "a": "FLOOR_R2_L",
+     "b": "FLOOR_R3_L",
+     "samples": 237,
+     "expected_step_down_mm": 1.0,
+     "hits_both": 237,
+     "step_down_mm": [
+      0.9951,
+      1.0001,
+      1.0049
+     ],
+     "max_error_mm": 0.0049,
+     "p95_error_mm": 0.0048,
+     "systematic_error_mm": 0.0001,
+     "steps_up": 0,
+     "max_dev_from_field_a_mm": 0.005,
+     "max_dev_from_field_b_mm": 0.005,
+     "worst_at_xyz_mm": [
+      -224.0,
+      2855.1,
+      0.0
+     ],
+     "status": "PASS"
+    },
+    {
+     "seam": "Y2900 FLOOR_R",
+     "a": "FLOOR_R2_R",
+     "b": "FLOOR_R3_R",
+     "samples": 237,
+     "expected_step_down_mm": 1.0,
+     "hits_both": 237,
+     "step_down_mm": [
+      0.9951,
+      1.0,
+      1.0049
+     ],
+     "max_error_mm": 0.0049,
+     "p95_error_mm": 0.0048,
+     "systematic_error_mm": 0.0,
+     "steps_up": 0,
+     "max_dev_from_field_a_mm": 0.005,
+     "max_dev_from_field_b_mm": 0.0042,
+     "worst_at_xyz_mm": [
+      376.0,
+      2855.1,
+      0.0
+     ],
+     "status": "PASS"
+    },
+    {
+     "seam": "Y2900 SIDE_L",
+     "a": "SIDE_R2_L",
+     "b": "SIDE_R3_L",
+     "samples": 198,
+     "expected_step_down_mm": 1.0,
+     "hits_both": 198,
+     "step_down_mm": [
+      0.9923,
+      1.0,
+      1.0078
+     ],
+     "max_error_mm": 0.0078,
+     "p95_error_mm": 0.0044,
+     "systematic_error_mm": 0.0,
+     "steps_up": 0,
+     "max_dev_from_field_a_mm": 0.0053,
+     "max_dev_from_field_b_mm": 0.0058,
+     "worst_at_xyz_mm": [
+      -1150.0,
+      2954.9,
+      488.4
+     ],
+     "status": "PASS"
+    },
+    {
+     "seam": "Y2900 SIDE_R",
+     "a": "SIDE_R2_R",
+     "b": "SIDE_R3_R",
+     "samples": 198,
+     "expected_step_down_mm": 1.0,
+     "hits_both": 198,
+     "step_down_mm": [
+      0.9916,
+      1.0001,
+      1.0085
+     ],
+     "max_error_mm": 0.0085,
+     "p95_error_mm": 0.0055,
+     "systematic_error_mm": 0.0001,
+     "steps_up": 0,
+     "max_dev_from_field_a_mm": 0.0057,
+     "max_dev_from_field_b_mm": 0.0055,
+     "worst_at_xyz_mm": [
+      1150.0,
+      2882.6,
+      479.6
+     ],
+     "status": "PASS"
+    },
+    {
+     "seam": "Y4300 FLOOR_L",
+     "a": "FLOOR_R3_L",
+     "b": "FLOOR_R4_L",
+     "samples": 237,
+     "expected_step_down_mm": 1.0,
+     "hits_both": 237,
+     "step_down_mm": [
+      0.9965,
+      1.0,
+      1.0035
+     ],
+     "max_error_mm": 0.0035,
+     "p95_error_mm": 0.0033,
+     "systematic_error_mm": 0.0,
+     "steps_up": 0,
+     "max_dev_from_field_a_mm": 0.0043,
+     "max_dev_from_field_b_mm": 0.0042,
+     "worst_at_xyz_mm": [
+      -664.0,
+      4288.3,
+      0.0
+     ],
+     "status": "PASS"
+    },
+    {
+     "seam": "Y4300 FLOOR_R",
+     "a": "FLOOR_R3_R",
+     "b": "FLOOR_R4_R",
+     "samples": 237,
+     "expected_step_down_mm": 1.0,
+     "hits_both": 237,
+     "step_down_mm": [
+      0.9965,
+      1.0,
+      1.0035
+     ],
+     "max_error_mm": 0.0035,
+     "p95_error_mm": 0.0033,
+     "systematic_error_mm": 0.0,
+     "steps_up": 0,
+     "max_dev_from_field_a_mm": 0.0043,
+     "max_dev_from_field_b_mm": 0.0043,
+     "worst_at_xyz_mm": [
+      536.0,
+      4288.3,
+      0.0
+     ],
+     "status": "PASS"
+    },
+    {
+     "seam": "Y4300 SIDE_L",
+     "a": "SIDE_R3_L",
+     "b": "SIDE_R4_L",
+     "samples": 198,
+     "expected_step_down_mm": 1.0,
+     "hits_both": 198,
+     "step_down_mm": [
+      0.9915,
+      0.9999,
+      1.0055
+     ],
+     "max_error_mm": 0.0085,
+     "p95_error_mm": 0.004,
+     "systematic_error_mm": 0.0001,
+     "steps_up": 0,
+     "max_dev_from_field_a_mm": 0.0055,
+     "max_dev_from_field_b_mm": 0.0052,
+     "worst_at_xyz_mm": [
+      -1150.0,
+      4289.2,
+      550.3
+     ],
+     "status": "PASS"
+    },
+    {
+     "seam": "Y4300 SIDE_R",
+     "a": "SIDE_R3_R",
+     "b": "SIDE_R4_R",
+     "samples": 198,
+     "expected_step_down_mm": 1.0,
+     "hits_both": 198,
+     "step_down_mm": [
+      0.9928,
+      1.0003,
+      1.0084
+     ],
+     "max_error_mm": 0.0084,
+     "p95_error_mm": 0.0049,
+     "systematic_error_mm": 0.0003,
+     "steps_up": 0,
+     "max_dev_from_field_a_mm": 0.0063,
+     "max_dev_from_field_b_mm": 0.0054,
+     "worst_at_xyz_mm": [
+      1150.0,
+      4338.2,
+      539.3
+     ],
+     "status": "PASS"
+    },
+    {
+     "seam": "S0 row1",
+     "a": "FLOOR_R1_L",
+     "b": "FLOOR_R1_R",
+     "samples": 123,
+     "expected_step_down_mm": 0.0,
+     "hits_both": 123,
+     "step_down_mm": [
+      -0.0001,
+      -0.0,
+      0.0
+     ],
+     "max_error_mm": 0.0001,
+     "p95_error_mm": 0.0001,
+     "systematic_error_mm": 0.0,
+     "steps_up": null,
+     "max_dev_from_field_a_mm": 0.0014,
+     "max_dev_from_field_b_mm": 0.0014,
+     "worst_at_xyz_mm": [
+      0.0,
+      270.0,
+      0.0
+     ],
+     "status": "PASS"
+    },
+    {
+     "seam": "S-1000 row1",
+     "a": "SIDE_R1_L",
+     "b": "FLOOR_R1_L",
+     "samples": 123,
+     "expected_step_down_mm": 0.0,
+     "hits_both": 123,
+     "step_down_mm": [
+      0.0005,
+      0.0005,
+      0.0005
+     ],
+     "max_error_mm": 0.0005,
+     "p95_error_mm": 0.0005,
+     "systematic_error_mm": 0.0005,
+     "steps_up": null,
+     "max_dev_from_field_a_mm": 0.0005,
+     "max_dev_from_field_b_mm": 0.0,
+     "worst_at_xyz_mm": [
+      -1000.0,
+      330.0,
+      0.0
+     ],
+     "status": "PASS"
+    },
+    {
+     "seam": "S1000 row1",
+     "a": "FLOOR_R1_R",
+     "b": "SIDE_R1_R",
+     "samples": 123,
+     "expected_step_down_mm": 0.0,
+     "hits_both": 123,
+     "step_down_mm": [
+      -0.0005,
+      -0.0005,
+      -0.0005
+     ],
+     "max_error_mm": 0.0005,
+     "p95_error_mm": 0.0005,
+     "systematic_error_mm": 0.0005,
+     "steps_up": null,
+     "max_dev_from_field_a_mm": 0.0,
+     "max_dev_from_field_b_mm": 0.0005,
+     "worst_at_xyz_mm": [
+      1000.0,
+      360.0,
+      0.0
+     ],
+     "status": "PASS"
+    },
+    {
+     "seam": "S0 row2",
+     "a": "FLOOR_R2_L",
+     "b": "FLOOR_R2_R",
+     "samples": 128,
+     "expected_step_down_mm": 0.0,
+     "hits_both": 128,
+     "step_down_mm": [
+      -0.0,
+      -0.0,
+      0.0
+     ],
+     "max_error_mm": 0.0,
+     "p95_error_mm": 0.0,
+     "systematic_error_mm": 0.0,
+     "steps_up": null,
+     "max_dev_from_field_a_mm": 0.0017,
+     "max_dev_from_field_b_mm": 0.0017,
+     "worst_at_xyz_mm": [
+      0.0,
+      1690.0,
+      0.0
+     ],
+     "status": "PASS"
+    },
+    {
+     "seam": "S-1000 row2",
+     "a": "SIDE_R2_L",
+     "b": "FLOOR_R2_L",
+     "samples": 128,
+     "expected_step_down_mm": 0.0,
+     "hits_both": 128,
+     "step_down_mm": [
+      0.0005,
+      0.0005,
+      0.0005
+     ],
+     "max_error_mm": 0.0005,
+     "p95_error_mm": 0.0005,
+     "systematic_error_mm": 0.0005,
+     "steps_up": null,
+     "max_dev_from_field_a_mm": 0.0005,
+     "max_dev_from_field_b_mm": 0.0,
+     "worst_at_xyz_mm": [
+      -1000.0,
+      1660.0,
+      0.0
+     ],
+     "status": "PASS"
+    },
+    {
+     "seam": "S1000 row2",
+     "a": "FLOOR_R2_R",
+     "b": "SIDE_R2_R",
+     "samples": 128,
+     "expected_step_down_mm": 0.0,
+     "hits_both": 128,
+     "step_down_mm": [
+      -0.0005,
+      -0.0005,
+      -0.0005
+     ],
+     "max_error_mm": 0.0005,
+     "p95_error_mm": 0.0005,
+     "systematic_error_mm": 0.0005,
+     "steps_up": null,
+     "max_dev_from_field_a_mm": 0.0,
+     "max_dev_from_field_b_mm": 0.0005,
+     "worst_at_xyz_mm": [
+      1000.0,
+      1650.0,
+      0.0
+     ],
+     "status": "PASS"
+    },
+    {
+     "seam": "S0 row3",
+     "a": "FLOOR_R3_L",
+     "b": "FLOOR_R3_R",
+     "samples": 128,
+     "expected_step_down_mm": 0.0,
+     "hits_both": 128,
+     "step_down_mm": [
+      -0.0,
+      -0.0,
+      0.0
+     ],
+     "max_error_mm": 0.0,
+     "p95_error_mm": 0.0,
+     "systematic_error_mm": 0.0,
+     "steps_up": null,
+     "max_dev_from_field_a_mm": 0.0019,
+     "max_dev_from_field_b_mm": 0.0019,
+     "worst_at_xyz_mm": [
+      0.0,
+      3980.0,
+      0.0
+     ],
+     "status": "PASS"
+    },
+    {
+     "seam": "S-1000 row3",
+     "a": "SIDE_R3_L",
+     "b": "FLOOR_R3_L",
+     "samples": 128,
+     "expected_step_down_mm": 0.0,
+     "hits_both": 128,
+     "step_down_mm": [
+      0.0005,
+      0.0005,
+      0.0005
+     ],
+     "max_error_mm": 0.0005,
+     "p95_error_mm": 0.0005,
+     "systematic_error_mm": 0.0005,
+     "steps_up": null,
+     "max_dev_from_field_a_mm": 0.0005,
+     "max_dev_from_field_b_mm": 0.0,
+     "worst_at_xyz_mm": [
+      -1000.0,
+      3240.0,
+      0.0
+     ],
+     "status": "PASS"
+    },
+    {
+     "seam": "S1000 row3",
+     "a": "FLOOR_R3_R",
+     "b": "SIDE_R3_R",
+     "samples": 128,
+     "expected_step_down_mm": 0.0,
+     "hits_both": 128,
+     "step_down_mm": [
+      -0.0005,
+      -0.0005,
+      -0.0005
+     ],
+     "max_error_mm": 0.0005,
+     "p95_error_mm": 0.0005,
+     "systematic_error_mm": 0.0005,
+     "steps_up": null,
+     "max_dev_from_field_a_mm": 0.0,
+     "max_dev_from_field_b_mm": 0.0005,
+     "worst_at_xyz_mm": [
+      1000.0,
+      3050.0,
+      0.0
+     ],
+     "status": "PASS"
+    },
+    {
+     "seam": "S0 row4",
+     "a": "FLOOR_R4_L",
+     "b": "FLOOR_R4_R",
+     "samples": 118,
+     "expected_step_down_mm": 0.0,
+     "hits_both": 118,
+     "step_down_mm": [
+      -0.0,
+      -0.0,
+      0.0
+     ],
+     "max_error_mm": 0.0,
+     "p95_error_mm": 0.0,
+     "systematic_error_mm": 0.0,
+     "steps_up": null,
+     "max_dev_from_field_a_mm": 0.002,
+     "max_dev_from_field_b_mm": 0.002,
+     "worst_at_xyz_mm": [
+      0.0,
+      5390.0,
+      0.0
+     ],
+     "status": "PASS"
+    },
+    {
+     "seam": "S-1000 row4",
+     "a": "SIDE_R4_L",
+     "b": "FLOOR_R4_L",
+     "samples": 118,
+     "expected_step_down_mm": 0.0,
+     "hits_both": 118,
+     "step_down_mm": [
+      0.0005,
+      0.0005,
+      0.0006
+     ],
+     "max_error_mm": 0.0006,
+     "p95_error_mm": 0.0006,
+     "systematic_error_mm": 0.0005,
+     "steps_up": null,
+     "max_dev_from_field_a_mm": 0.0006,
+     "max_dev_from_field_b_mm": 0.0,
+     "worst_at_xyz_mm": [
+      -1000.0,
+      4390.0,
+      0.0
+     ],
+     "status": "PASS"
+    },
+    {
+     "seam": "S1000 row4",
+     "a": "FLOOR_R4_R",
+     "b": "SIDE_R4_R",
+     "samples": 118,
+     "expected_step_down_mm": 0.0,
+     "hits_both": 118,
+     "step_down_mm": [
+      -0.0006,
+      -0.0005,
+      -0.0005
+     ],
+     "max_error_mm": 0.0006,
+     "p95_error_mm": 0.0006,
+     "systematic_error_mm": 0.0005,
+     "steps_up": null,
+     "max_dev_from_field_a_mm": 0.0,
+     "max_dev_from_field_b_mm": 0.0006,
+     "worst_at_xyz_mm": [
+      1000.0,
+      4480.0,
+      0.0
+     ],
+     "status": "PASS"
+    },
+    {
+     "seam": "Yfront FLOOR_L",
+     "a": "FRONT_COVE",
+     "b": "FLOOR_R1_L",
+     "samples": 99,
+     "expected_step_down_mm": 1.0,
+     "hits_both": 99,
+     "step_down_mm": [
+      1.0357,
+      1.0357,
+      1.0358
+     ],
+     "max_error_mm": 0.0358,
+     "p95_error_mm": 0.0358,
+     "systematic_error_mm": 0.0357,
+     "steps_up": 0,
+     "max_dev_from_field_a_mm": 0.0357,
+     "max_dev_from_field_b_mm": 0.0001,
+     "worst_at_xyz_mm": [
+      -640.0,
+      150.0,
+      0.0
+     ],
+     "status": "PASS"
+    },
+    {
+     "seam": "Yfront FLOOR_R",
+     "a": "FRONT_COVE",
+     "b": "FLOOR_R1_R",
+     "samples": 99,
+     "expected_step_down_mm": 1.0,
+     "hits_both": 99,
+     "step_down_mm": [
+      1.0357,
+      1.0357,
+      1.0358
+     ],
+     "max_error_mm": 0.0358,
+     "p95_error_mm": 0.0358,
+     "systematic_error_mm": 0.0357,
+     "steps_up": 0,
+     "max_dev_from_field_a_mm": 0.0357,
+     "max_dev_from_field_b_mm": 0.0001,
+     "worst_at_xyz_mm": [
+      860.0,
+      150.0,
+      0.0
+     ],
+     "status": "PASS"
+    },
+    {
+     "seam": "Yfront SIDE_L",
+     "a": "FRONT_COVE",
+     "b": "SIDE_R1_L",
+     "samples": 87,
+     "expected_step_down_mm": 1.0,
+     "hits_both": 87,
+     "step_down_mm": [
+      1.0356,
+      1.0375,
+      1.0427
+     ],
+     "max_error_mm": 0.0427,
+     "p95_error_mm": 0.0426,
+     "systematic_error_mm": 0.0375,
+     "steps_up": 0,
+     "max_dev_from_field_a_mm": 0.0434,
+     "max_dev_from_field_b_mm": 0.0009,
+     "worst_at_xyz_mm": [
+      -1097.1,
+      150.0,
+      35.7
+     ],
+     "status": "PASS"
+    },
+    {
+     "seam": "Yfront SIDE_R",
+     "a": "FRONT_COVE",
+     "b": "SIDE_R1_R",
+     "samples": 87,
+     "expected_step_down_mm": 1.0,
+     "hits_both": 87,
+     "step_down_mm": [
+      1.0356,
+      1.036,
+      1.0369
+     ],
+     "max_error_mm": 0.0369,
+     "p95_error_mm": 0.0368,
+     "systematic_error_mm": 0.036,
+     "steps_up": 0,
+     "max_dev_from_field_a_mm": 0.0371,
+     "max_dev_from_field_b_mm": 0.0004,
+     "worst_at_xyz_mm": [
+      1149.9,
+      150.0,
+      144.4
+     ],
+     "status": "PASS"
+    },
+    {
+     "seam": "Head bottom",
+     "a": "FRONT_HEAD",
+     "b": "FRONT_COVE",
+     "samples": 199,
+     "expected_step_down_mm": 0.0,
+     "hits_both": 199,
+     "step_down_mm": [
+      -0.0381,
+      -0.0363,
+      -0.0356
+     ],
+     "max_error_mm": 0.0381,
+     "p95_error_mm": 0.0381,
+     "systematic_error_mm": 0.0363,
+     "steps_up": null,
+     "max_dev_from_field_a_mm": 0.0024,
+     "max_dev_from_field_b_mm": 0.0357,
+     "worst_at_xyz_mm": [
+      -950.0,
+      0.0,
+      150.0
+     ],
+     "status": "PASS"
+    },
+    {
+     "seam": "Head side L",
+     "a": "FRONT_HEAD",
+     "b": "FRONT_COVE",
+     "samples": 64,
+     "expected_step_down_mm": 0.0,
+     "hits_both": 64,
+     "step_down_mm": [
+      -0.0357,
+      -0.0356,
+      -0.0287
+     ],
+     "max_error_mm": 0.0357,
+     "p95_error_mm": 0.0357,
+     "systematic_error_mm": 0.0356,
+     "steps_up": null,
+     "max_dev_from_field_a_mm": 0.0,
+     "max_dev_from_field_b_mm": 0.0357,
+     "worst_at_xyz_mm": [
+      -1000.0,
+      0.0,
+      290.0
+     ],
+     "status": "PASS"
+    },
+    {
+     "seam": "Head side R",
+     "a": "FRONT_HEAD",
+     "b": "FRONT_COVE",
+     "samples": 64,
+     "expected_step_down_mm": 0.0,
+     "hits_both": 64,
+     "step_down_mm": [
+      -0.0357,
+      -0.0357,
+      -0.0357
+     ],
+     "max_error_mm": 0.0357,
+     "p95_error_mm": 0.0357,
+     "systematic_error_mm": 0.0357,
+     "steps_up": null,
+     "max_dev_from_field_a_mm": 0.0,
+     "max_dev_from_field_b_mm": 0.0357,
+     "worst_at_xyz_mm": [
+      1000.0,
+      0.0,
+      300.0
+     ],
+     "status": "PASS"
+    }
+   ],
+   "suture_curve_used": true,
+   "seam_step_mm": 1.0,
+   "tolerance_mm": 0.2,
+   "seams_tested": 31,
+   "seams_total": 31,
+   "max_error_mm": 0.0427,
+   "pass": true
+  },
+  "seam_continuity_interior": {
+   "offset_from_edge_mm": 4.0,
+   "spacing_mm": 10.0,
+   "field_corrected": true,
+   "per_seam": [
+    {
+     "seam": "Y1500 FLOOR_L",
+     "a": "FLOOR_R1_L",
+     "b": "FLOOR_R2_L",
+     "samples": 237,
+     "expected_step_down_mm": 1.0,
+     "hits_both": 237,
+     "step_down_mm": [
+      0.8676,
+      0.9995,
+      1.1334
+     ],
+     "max_error_mm": 0.1334,
+     "p95_error_mm": 0.1195,
+     "systematic_error_mm": 0.0005,
+     "steps_up": 0,
+     "max_dev_from_field_a_mm": 0.1264,
+     "max_dev_from_field_b_mm": 0.1277,
+     "worst_at_xyz_mm": [
+      -167.0,
+      1520.9,
+      0.0
+     ],
+     "status": "PASS"
+    },
+    {
+     "seam": "Y1500 FLOOR_R",
+     "a": "FLOOR_R1_R",
+     "b": "FLOOR_R2_R",
+     "samples": 237,
+     "expected_step_down_mm": 1.0,
+     "hits_both": 237,
+     "step_down_mm": [
+      0.8676,
+      0.9978,
+      1.126
+     ],
+     "max_error_mm": 0.1324,
+     "p95_error_mm": 0.1144,
+     "systematic_error_mm": 0.0022,
+     "steps_up": 0,
+     "max_dev_from_field_a_mm": 0.1264,
+     "max_dev_from_field_b_mm": 0.0925,
+     "worst_at_xyz_mm": [
+      167.0,
+      1479.1,
+      0.0
+     ],
+     "status": "PASS"
+    },
+    {
+     "seam": "Y1500 SIDE_L",
+     "a": "SIDE_R1_L",
+     "b": "SIDE_R2_L",
+     "samples": 198,
+     "expected_step_down_mm": 1.0,
+     "hits_both": 198,
+     "step_down_mm": [
+      0.8645,
+      1.0012,
+      1.1569
+     ],
+     "max_error_mm": 0.1569,
+     "p95_error_mm": 0.0755,
+     "systematic_error_mm": 0.0012,
+     "steps_up": 0,
+     "max_dev_from_field_a_mm": 0.0894,
+     "max_dev_from_field_b_mm": 0.083,
+     "worst_at_xyz_mm": [
+      -1150.0,
+      1512.5,
+      650.4
+     ],
+     "status": "PASS"
+    },
+    {
+     "seam": "Y1500 SIDE_R",
+     "a": "SIDE_R1_R",
+     "b": "SIDE_R2_R",
+     "samples": 198,
+     "expected_step_down_mm": 1.0,
+     "hits_both": 198,
+     "step_down_mm": [
+      0.8388,
+      0.9971,
+      1.1031
+     ],
+     "max_error_mm": 0.1612,
+     "p95_error_mm": 0.0668,
+     "systematic_error_mm": 0.0029,
+     "steps_up": 0,
+     "max_dev_from_field_a_mm": 0.0717,
+     "max_dev_from_field_b_mm": 0.1048,
+     "worst_at_xyz_mm": [
+      1150.0,
+      1538.2,
+      539.3
+     ],
+     "status": "PASS"
+    },
+    {
+     "seam": "Y2900 FLOOR_L",
+     "a": "FLOOR_R2_L",
+     "b": "FLOOR_R3_L",
+     "samples": 237,
+     "expected_step_down_mm": 1.0,
+     "hits_both": 237,
+     "step_down_mm": [
+      0.8782,
+      1.0002,
+      1.1135
+     ],
+     "max_error_mm": 0.1218,
+     "p95_error_mm": 0.109,
+     "systematic_error_mm": 0.0002,
+     "steps_up": 0,
+     "max_dev_from_field_a_mm": 0.0934,
+     "max_dev_from_field_b_mm": 0.0985,
+     "worst_at_xyz_mm": [
+      -34.0,
+      2894.7,
+      0.0
+     ],
+     "status": "PASS"
+    },
+    {
+     "seam": "Y2900 FLOOR_R",
+     "a": "FLOOR_R2_R",
+     "b": "FLOOR_R3_R",
+     "samples": 237,
+     "expected_step_down_mm": 1.0,
+     "hits_both": 237,
+     "step_down_mm": [
+      0.8782,
+      0.9991,
+      1.1135
+     ],
+     "max_error_mm": 0.1218,
+     "p95_error_mm": 0.1075,
+     "systematic_error_mm": 0.0009,
+     "steps_up": 0,
+     "max_dev_from_field_a_mm": 0.0934,
+     "max_dev_from_field_b_mm": 0.0985,
+     "worst_at_xyz_mm": [
+      566.0,
+      2894.7,
+      0.0
+     ],
+     "status": "PASS"
+    },
+    {
+     "seam": "Y2900 SIDE_L",
+     "a": "SIDE_R2_L",
+     "b": "SIDE_R3_L",
+     "samples": 198,
+     "expected_step_down_mm": 1.0,
+     "hits_both": 198,
+     "step_down_mm": [
+      0.8408,
+      0.9985,
+      1.0819
+     ],
+     "max_error_mm": 0.1592,
+     "p95_error_mm": 0.0549,
+     "systematic_error_mm": 0.0015,
+     "steps_up": 0,
+     "max_dev_from_field_a_mm": 0.0949,
+     "max_dev_from_field_b_mm": 0.081,
+     "worst_at_xyz_mm": [
+      -1150.0,
+      2907.6,
+      479.2
+     ],
+     "status": "PASS"
+    },
+    {
+     "seam": "Y2900 SIDE_R",
+     "a": "SIDE_R2_R",
+     "b": "SIDE_R3_R",
+     "samples": 198,
+     "expected_step_down_mm": 1.0,
+     "hits_both": 198,
+     "step_down_mm": [
+      0.8637,
+      0.9993,
+      1.145
+     ],
+     "max_error_mm": 0.145,
+     "p95_error_mm": 0.0645,
+     "systematic_error_mm": 0.0007,
+     "steps_up": 0,
+     "max_dev_from_field_a_mm": 0.1123,
+     "max_dev_from_field_b_mm": 0.0936,
+     "worst_at_xyz_mm": [
+      1150.0,
+      2853.4,
+      490.3
+     ],
+     "status": "PASS"
+    },
+    {
+     "seam": "Y4300 FLOOR_L",
+     "a": "FLOOR_R3_L",
+     "b": "FLOOR_R4_L",
+     "samples": 237,
+     "expected_step_down_mm": 1.0,
+     "hits_both": 237,
+     "step_down_mm": [
+      0.8666,
+      0.9997,
+      1.1298
+     ],
+     "max_error_mm": 0.1334,
+     "p95_error_mm": 0.1218,
+     "systematic_error_mm": 0.0003,
+     "steps_up": 0,
+     "max_dev_from_field_a_mm": 0.095,
+     "max_dev_from_field_b_mm": 0.0967,
+     "worst_at_xyz_mm": [
+      -34.0,
+      4294.7,
+      0.0
+     ],
+     "status": "PASS"
+    },
+    {
+     "seam": "Y4300 FLOOR_R",
+     "a": "FLOOR_R3_R",
+     "b": "FLOOR_R4_R",
+     "samples": 237,
+     "expected_step_down_mm": 1.0,
+     "hits_both": 237,
+     "step_down_mm": [
+      0.8666,
+      0.9988,
+      1.1298
+     ],
+     "max_error_mm": 0.1334,
+     "p95_error_mm": 0.121,
+     "systematic_error_mm": 0.0012,
+     "steps_up": 0,
+     "max_dev_from_field_a_mm": 0.095,
+     "max_dev_from_field_b_mm": 0.0947,
+     "worst_at_xyz_mm": [
+      566.0,
+      4294.7,
+      0.0
+     ],
+     "status": "PASS"
+    },
+    {
+     "seam": "Y4300 SIDE_L",
+     "a": "SIDE_R3_L",
+     "b": "SIDE_R4_L",
+     "samples": 198,
+     "expected_step_down_mm": 1.0,
+     "hits_both": 198,
+     "step_down_mm": [
+      0.8624,
+      0.9996,
+      1.081
+     ],
+     "max_error_mm": 0.1376,
+     "p95_error_mm": 0.0634,
+     "systematic_error_mm": 0.0004,
+     "steps_up": 0,
+     "max_dev_from_field_a_mm": 0.0849,
+     "max_dev_from_field_b_mm": 0.1153,
+     "worst_at_xyz_mm": [
+      -1150.0,
+      4289.2,
+      550.3
+     ],
+     "status": "PASS"
+    },
+    {
+     "seam": "Y4300 SIDE_R",
+     "a": "SIDE_R3_R",
+     "b": "SIDE_R4_R",
+     "samples": 198,
+     "expected_step_down_mm": 1.0,
+     "hits_both": 198,
+     "step_down_mm": [
+      0.8848,
+      1.0024,
+      1.1543
+     ],
+     "max_error_mm": 0.1543,
+     "p95_error_mm": 0.0697,
+     "systematic_error_mm": 0.0024,
+     "steps_up": 0,
+     "max_dev_from_field_a_mm": 0.0863,
+     "max_dev_from_field_b_mm": 0.0922,
+     "worst_at_xyz_mm": [
+      1150.0,
+      4338.2,
+      539.3
+     ],
+     "status": "PASS"
+    },
+    {
+     "seam": "S0 row1",
+     "a": "FLOOR_R1_L",
+     "b": "FLOOR_R1_R",
+     "samples": 123,
+     "expected_step_down_mm": 0.0,
+     "hits_both": 123,
+     "step_down_mm": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "max_error_mm": 0.0,
+     "p95_error_mm": 0.0,
+     "systematic_error_mm": 0.0,
+     "steps_up": null,
+     "max_dev_from_field_a_mm": 0.01,
+     "max_dev_from_field_b_mm": 0.01,
+     "worst_at_xyz_mm": [
+      0.0,
+      210.0,
+      0.0
+     ],
+     "status": "PASS"
+    },
+    {
+     "seam": "S-1000 row1",
+     "a": "SIDE_R1_L",
+     "b": "FLOOR_R1_L",
+     "samples": 123,
+     "expected_step_down_mm": 0.0,
+     "hits_both": 123,
+     "step_down_mm": [
+      0.0038,
+      0.0147,
+      0.0259
+     ],
+     "max_error_mm": 0.0259,
+     "p95_error_mm": 0.0259,
+     "systematic_error_mm": 0.0147,
+     "steps_up": null,
+     "max_dev_from_field_a_mm": 0.0259,
+     "max_dev_from_field_b_mm": 0.0,
+     "worst_at_xyz_mm": [
+      -1000.0,
+      860.0,
+      0.1
+     ],
+     "status": "PASS"
+    },
+    {
+     "seam": "S1000 row1",
+     "a": "FLOOR_R1_R",
+     "b": "SIDE_R1_R",
+     "samples": 123,
+     "expected_step_down_mm": 0.0,
+     "hits_both": 123,
+     "step_down_mm": [
+      -0.0259,
+      -0.0147,
+      -0.0038
+     ],
+     "max_error_mm": 0.0259,
+     "p95_error_mm": 0.0259,
+     "systematic_error_mm": 0.0147,
+     "steps_up": null,
+     "max_dev_from_field_a_mm": 0.0,
+     "max_dev_from_field_b_mm": 0.0259,
+     "worst_at_xyz_mm": [
+      1000.0,
+      860.0,
+      0.1
+     ],
+     "status": "PASS"
+    },
+    {
+     "seam": "S0 row2",
+     "a": "FLOOR_R2_L",
+     "b": "FLOOR_R2_R",
+     "samples": 128,
+     "expected_step_down_mm": 0.0,
+     "hits_both": 128,
+     "step_down_mm": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "max_error_mm": 0.0,
+     "p95_error_mm": 0.0,
+     "systematic_error_mm": 0.0,
+     "steps_up": null,
+     "max_dev_from_field_a_mm": 0.0096,
+     "max_dev_from_field_b_mm": 0.0096,
+     "worst_at_xyz_mm": [
+      0.0,
+      1560.0,
+      0.0
+     ],
+     "status": "PASS"
+    },
+    {
+     "seam": "S-1000 row2",
+     "a": "SIDE_R2_L",
+     "b": "FLOOR_R2_L",
+     "samples": 128,
+     "expected_step_down_mm": 0.0,
+     "hits_both": 128,
+     "step_down_mm": [
+      0.0038,
+      0.0149,
+      0.0261
+     ],
+     "max_error_mm": 0.0261,
+     "p95_error_mm": 0.026,
+     "systematic_error_mm": 0.0149,
+     "steps_up": null,
+     "max_dev_from_field_a_mm": 0.0261,
+     "max_dev_from_field_b_mm": 0.0,
+     "worst_at_xyz_mm": [
+      -1000.0,
+      2140.0,
+      0.1
+     ],
+     "status": "PASS"
+    },
+    {
+     "seam": "S1000 row2",
+     "a": "FLOOR_R2_R",
+     "b": "SIDE_R2_R",
+     "samples": 128,
+     "expected_step_down_mm": 0.0,
+     "hits_both": 128,
+     "step_down_mm": [
+      -0.0389,
+      -0.015,
+      -0.0038
+     ],
+     "max_error_mm": 0.0389,
+     "p95_error_mm": 0.026,
+     "systematic_error_mm": 0.015,
+     "steps_up": null,
+     "max_dev_from_field_a_mm": 0.0,
+     "max_dev_from_field_b_mm": 0.0389,
+     "worst_at_xyz_mm": [
+      1000.0,
+      1560.0,
+      0.1
+     ],
+     "status": "PASS"
+    },
+    {
+     "seam": "S0 row3",
+     "a": "FLOOR_R3_L",
+     "b": "FLOOR_R3_R",
+     "samples": 128,
+     "expected_step_down_mm": 0.0,
+     "hits_both": 128,
+     "step_down_mm": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "max_error_mm": 0.0,
+     "p95_error_mm": 0.0,
+     "systematic_error_mm": 0.0,
+     "steps_up": null,
+     "max_dev_from_field_a_mm": 0.0078,
+     "max_dev_from_field_b_mm": 0.0078,
+     "worst_at_xyz_mm": [
+      0.0,
+      2960.0,
+      0.0
+     ],
+     "status": "PASS"
+    },
+    {
+     "seam": "S-1000 row3",
+     "a": "SIDE_R3_L",
+     "b": "FLOOR_R3_L",
+     "samples": 128,
+     "expected_step_down_mm": 0.0,
+     "hits_both": 128,
+     "step_down_mm": [
+      0.0038,
+      0.015,
+      0.0262
+     ],
+     "max_error_mm": 0.0262,
+     "p95_error_mm": 0.0262,
+     "systematic_error_mm": 0.015,
+     "steps_up": null,
+     "max_dev_from_field_a_mm": 0.0262,
+     "max_dev_from_field_b_mm": 0.0,
+     "worst_at_xyz_mm": [
+      -1000.0,
+      3480.0,
+      0.1
+     ],
+     "status": "PASS"
+    },
+    {
+     "seam": "S1000 row3",
+     "a": "FLOOR_R3_R",
+     "b": "SIDE_R3_R",
+     "samples": 128,
+     "expected_step_down_mm": 0.0,
+     "hits_both": 128,
+     "step_down_mm": [
+      -0.0392,
+      -0.0151,
+      -0.0038
+     ],
+     "max_error_mm": 0.0392,
+     "p95_error_mm": 0.0262,
+     "systematic_error_mm": 0.0151,
+     "steps_up": null,
+     "max_dev_from_field_a_mm": 0.0,
+     "max_dev_from_field_b_mm": 0.0392,
+     "worst_at_xyz_mm": [
+      1000.0,
+      2960.0,
+      0.1
+     ],
+     "status": "PASS"
+    },
+    {
+     "seam": "S0 row4",
+     "a": "FLOOR_R4_L",
+     "b": "FLOOR_R4_R",
+     "samples": 118,
+     "expected_step_down_mm": 0.0,
+     "hits_both": 118,
+     "step_down_mm": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "max_error_mm": 0.0,
+     "p95_error_mm": 0.0,
+     "systematic_error_mm": 0.0,
+     "steps_up": null,
+     "max_dev_from_field_a_mm": 0.0085,
+     "max_dev_from_field_b_mm": 0.0085,
+     "worst_at_xyz_mm": [
+      0.0,
+      4360.0,
+      0.0
+     ],
+     "status": "PASS"
+    },
+    {
+     "seam": "S-1000 row4",
+     "a": "SIDE_R4_L",
+     "b": "FLOOR_R4_L",
+     "samples": 118,
+     "expected_step_down_mm": 0.0,
+     "hits_both": 118,
+     "step_down_mm": [
+      0.0039,
+      0.0151,
+      0.0264
+     ],
+     "max_error_mm": 0.0264,
+     "p95_error_mm": 0.0264,
+     "systematic_error_mm": 0.0151,
+     "steps_up": null,
+     "max_dev_from_field_a_mm": 0.0264,
+     "max_dev_from_field_b_mm": 0.0,
+     "worst_at_xyz_mm": [
+      -1000.0,
+      4440.0,
+      0.1
+     ],
+     "status": "PASS"
+    },
+    {
+     "seam": "S1000 row4",
+     "a": "FLOOR_R4_R",
+     "b": "SIDE_R4_R",
+     "samples": 118,
+     "expected_step_down_mm": 0.0,
+     "hits_both": 118,
+     "step_down_mm": [
+      -0.0394,
+      -0.0152,
+      -0.0039
+     ],
+     "max_error_mm": 0.0394,
+     "p95_error_mm": 0.0264,
+     "systematic_error_mm": 0.0152,
+     "steps_up": null,
+     "max_dev_from_field_a_mm": 0.0,
+     "max_dev_from_field_b_mm": 0.0394,
+     "worst_at_xyz_mm": [
+      1000.0,
+      4360.0,
+      0.1
+     ],
+     "status": "PASS"
+    },
+    {
+     "seam": "Yfront FLOOR_L",
+     "a": "FRONT_COVE",
+     "b": "FLOOR_R1_L",
+     "samples": 99,
+     "expected_step_down_mm": 1.0,
+     "hits_both": 99,
+     "step_down_mm": [
+      1.1023,
+      1.1027,
+      1.1031
+     ],
+     "max_error_mm": 0.1031,
+     "p95_error_mm": 0.1031,
+     "systematic_error_mm": 0.1027,
+     "steps_up": 0,
+     "max_dev_from_field_a_mm": 0.1028,
+     "max_dev_from_field_b_mm": 0.0004,
+     "worst_at_xyz_mm": [
+      -770.0,
+      150.0,
+      0.1
+     ],
+     "status": "PASS"
+    },
+    {
+     "seam": "Yfront FLOOR_R",
+     "a": "FRONT_COVE",
+     "b": "FLOOR_R1_R",
+     "samples": 99,
+     "expected_step_down_mm": 1.0,
+     "hits_both": 99,
+     "step_down_mm": [
+      1.1023,
+      1.1027,
+      1.1031
+     ],
+     "max_error_mm": 0.1031,
+     "p95_error_mm": 0.1031,
+     "systematic_error_mm": 0.1027,
+     "steps_up": 0,
+     "max_dev_from_field_a_mm": 0.1028,
+     "max_dev_from_field_b_mm": 0.0004,
+     "worst_at_xyz_mm": [
+      570.0,
+      150.0,
+      0.1
+     ],
+     "status": "PASS"
+    },
+    {
+     "seam": "Yfront SIDE_L",
+     "a": "FRONT_COVE",
+     "b": "SIDE_R1_L",
+     "samples": 87,
+     "expected_step_down_mm": 1.0,
+     "hits_both": 87,
+     "step_down_mm": [
+      1.1021,
+      1.1096,
+      1.1304
+     ],
+     "max_error_mm": 0.1304,
+     "p95_error_mm": 0.1301,
+     "systematic_error_mm": 0.1096,
+     "steps_up": 0,
+     "max_dev_from_field_a_mm": 0.1312,
+     "max_dev_from_field_b_mm": 0.0045,
+     "worst_at_xyz_mm": [
+      -1111.4,
+      150.0,
+      49.7
+     ],
+     "status": "PASS"
+    },
+    {
+     "seam": "Yfront SIDE_R",
+     "a": "FRONT_COVE",
+     "b": "SIDE_R1_R",
+     "samples": 87,
+     "expected_step_down_mm": 1.0,
+     "hits_both": 87,
+     "step_down_mm": [
+      1.0827,
+      1.1023,
+      1.1036
+     ],
+     "max_error_mm": 0.1036,
+     "p95_error_mm": 0.1034,
+     "systematic_error_mm": 0.1023,
+     "steps_up": 0,
+     "max_dev_from_field_a_mm": 0.1038,
+     "max_dev_from_field_b_mm": 0.0211,
+     "worst_at_xyz_mm": [
+      1149.9,
+      150.0,
+      474.4
+     ],
+     "status": "PASS"
+    },
+    {
+     "seam": "Head bottom",
+     "a": "FRONT_HEAD",
+     "b": "FRONT_COVE",
+     "samples": 199,
+     "expected_step_down_mm": 0.0,
+     "hits_both": 199,
+     "step_down_mm": [
+      -0.1033,
+      -0.1028,
+      -0.1019
+     ],
+     "max_error_mm": 0.1033,
+     "p95_error_mm": 0.1033,
+     "systematic_error_mm": 0.1028,
+     "steps_up": null,
+     "max_dev_from_field_a_mm": 0.0008,
+     "max_dev_from_field_b_mm": 0.1028,
+     "worst_at_xyz_mm": [
+      -570.0,
+      0.1,
+      150.0
+     ],
+     "status": "PASS"
+    },
+    {
+     "seam": "Head side L",
+     "a": "FRONT_HEAD",
+     "b": "FRONT_COVE",
+     "samples": 64,
+     "expected_step_down_mm": 0.0,
+     "hits_both": 64,
+     "step_down_mm": [
+      -0.1028,
+      -0.1024,
+      -0.0804
+     ],
+     "max_error_mm": 0.1028,
+     "p95_error_mm": 0.1028,
+     "systematic_error_mm": 0.1024,
+     "steps_up": null,
+     "max_dev_from_field_a_mm": 0.0,
+     "max_dev_from_field_b_mm": 0.1028,
+     "worst_at_xyz_mm": [
+      -1000.0,
+      0.1,
+      180.0
+     ],
+     "status": "PASS"
+    },
+    {
+     "seam": "Head side R",
+     "a": "FRONT_HEAD",
+     "b": "FRONT_COVE",
+     "samples": 64,
+     "expected_step_down_mm": 0.0,
+     "hits_both": 64,
+     "step_down_mm": [
+      -0.1028,
+      -0.1028,
+      -0.1028
+     ],
+     "max_error_mm": 0.1028,
+     "p95_error_mm": 0.1028,
+     "systematic_error_mm": 0.1028,
+     "steps_up": null,
+     "max_dev_from_field_a_mm": 0.0,
+     "max_dev_from_field_b_mm": 0.1028,
+     "worst_at_xyz_mm": [
+      1000.0,
+      0.1,
+      300.0
+     ],
+     "status": "PASS"
+    }
+   ],
+   "suture_curve_used": true,
+   "seam_step_mm": 1.0,
+   "tolerance_mm": 0.2,
+   "seams_tested": 31,
+   "seams_total": 31,
+   "max_error_mm": 0.1612,
+   "pass": true
+  },
+  "plugs": {
+   "count": 104,
+   "per_plug": [
+    {
+     "object": "PLUG_FRONT_HEAD_091",
+     "shell": 0,
+     "patch": "head",
+     "top_centre_mm": [
+      -900.0,
+      0.05,
+      400.0
+     ],
+     "nearest_surface_dist_mm": 0.05,
+     "signed_mm": 0.05,
+     "analytic_offset_mm": 0.05
+    },
+    {
+     "object": "PLUG_FRONT_HEAD_092",
+     "shell": 0,
+     "patch": "head",
+     "top_centre_mm": [
+      -900.0,
+      0.05,
+      650.0
+     ],
+     "nearest_surface_dist_mm": 0.05,
+     "signed_mm": 0.05,
+     "analytic_offset_mm": 0.05
+    },
+    {
+     "object": "PLUG_FRONT_HEAD_093",
+     "shell": 0,
+     "patch": "head",
+     "top_centre_mm": [
+      -600.0,
+      0.05,
+      400.0
+     ],
+     "nearest_surface_dist_mm": 0.05,
+     "signed_mm": 0.05,
+     "analytic_offset_mm": 0.05
+    },
+    {
+     "object": "PLUG_FRONT_HEAD_094",
+     "shell": 0,
+     "patch": "head",
+     "top_centre_mm": [
+      -600.0,
+      0.05,
+      650.0
+     ],
+     "nearest_surface_dist_mm": 0.05,
+     "signed_mm": 0.05,
+     "analytic_offset_mm": 0.05
+    },
+    {
+     "object": "PLUG_FRONT_HEAD_095",
+     "shell": 0,
+     "patch": "head",
+     "top_centre_mm": [
+      -300.0,
+      0.05,
+      400.0
+     ],
+     "nearest_surface_dist_mm": 0.05,
+     "signed_mm": 0.05,
+     "analytic_offset_mm": 0.05
+    },
+    {
+     "object": "PLUG_FRONT_HEAD_096",
+     "shell": 0,
+     "patch": "head",
+     "top_centre_mm": [
+      -300.0,
+      0.05,
+      650.0
+     ],
+     "nearest_surface_dist_mm": 0.05,
+     "signed_mm": 0.05,
+     "analytic_offset_mm": 0.05
+    },
+    {
+     "object": "PLUG_FRONT_HEAD_097",
+     "shell": 0,
+     "patch": "head",
+     "top_centre_mm": [
+      0.0,
+      0.05,
+      400.0
+     ],
+     "nearest_surface_dist_mm": 0.05,
+     "signed_mm": 0.05,
+     "analytic_offset_mm": 0.05
+    },
+    {
+     "object": "PLUG_FRONT_HEAD_098",
+     "shell": 0,
+     "patch": "head",
+     "top_centre_mm": [
+      -0.0,
+      0.05,
+      650.0
+     ],
+     "nearest_surface_dist_mm": 0.05,
+     "signed_mm": 0.05,
+     "analytic_offset_mm": 0.05
+    },
+    {
+     "object": "PLUG_FRONT_HEAD_099",
+     "shell": 0,
+     "patch": "head",
+     "top_centre_mm": [
+      300.0,
+      0.05,
+      400.0
+     ],
+     "nearest_surface_dist_mm": 0.05,
+     "signed_mm": 0.05,
+     "analytic_offset_mm": 0.05
+    },
+    {
+     "object": "PLUG_FRONT_HEAD_100",
+     "shell": 0,
+     "patch": "head",
+     "top_centre_mm": [
+      300.0,
+      0.05,
+      650.0
+     ],
+     "nearest_surface_dist_mm": 0.05,
+     "signed_mm": 0.05,
+     "analytic_offset_mm": 0.05
+    },
+    {
+     "object": "PLUG_FRONT_HEAD_101",
+     "shell": 0,
+     "patch": "head",
+     "top_centre_mm": [
+      600.0,
+      0.05,
+      400.0
+     ],
+     "nearest_surface_dist_mm": 0.05,
+     "signed_mm": 0.05,
+     "analytic_offset_mm": 0.05
+    },
+    {
+     "object": "PLUG_FRONT_HEAD_102",
+     "shell": 0,
+     "patch": "head",
+     "top_centre_mm": [
+      600.0,
+      0.05,
+      650.0
+     ],
+     "nearest_surface_dist_mm": 0.05,
+     "signed_mm": 0.05,
+     "analytic_offset_mm": 0.05
+    },
+    {
+     "object": "PLUG_FRONT_HEAD_103",
+     "shell": 0,
+     "patch": "head",
+     "top_centre_mm": [
+      900.0,
+      0.05,
+      400.0
+     ],
+     "nearest_surface_dist_mm": 0.05,
+     "signed_mm": 0.05,
+     "analytic_offset_mm": 0.05
+    },
+    {
+     "object": "PLUG_FRONT_HEAD_104",
+     "shell": 0,
+     "patch": "head",
+     "top_centre_mm": [
+      900.0,
+      0.05,
+      650.0
+     ],
+     "nearest_surface_dist_mm": 0.05,
+     "signed_mm": 0.05,
+     "analytic_offset_mm": 0.05
+    },
+    {
+     "object": "PLUG_FLOOR_R4_L_012",
+     "shell": 0,
+     "patch": "floor",
+     "top_centre_mm": [
+      -800.019,
+      4440.0,
+      -1.465
+     ],
+     "nearest_surface_dist_mm": 0.0358,
+     "signed_mm": 0.0357,
+     "analytic_offset_mm": 0.0346
+    },
+    {
+     "object": "PLUG_FLOOR_R4_L_042",
+     "shell": 0,
+     "patch": "floor",
+     "top_centre_mm": [
+      -200.019,
+      4440.0,
+      -1.465
+     ],
+     "nearest_surface_dist_mm": 0.0358,
+     "signed_mm": 0.0357,
+     "analytic_offset_mm": 0.0346
+    },
+    {
+     "object": "PLUG_FLOOR_R4_R_057",
+     "shell": 0,
+     "patch": "floor",
+     "top_centre_mm": [
+      199.981,
+      4440.0,
+      -1.465
+     ],
+     "nearest_surface_dist_mm": 0.0358,
+     "signed_mm": 0.0357,
+     "analytic_offset_mm": 0.0346
+    },
+    {
+     "object": "PLUG_FLOOR_R4_R_087",
+     "shell": 0,
+     "patch": "floor",
+     "top_centre_mm": [
+      799.981,
+      4440.0,
+      -1.465
+     ],
+     "nearest_surface_dist_mm": 0.0358,
+     "signed_mm": 0.0357,
+     "analytic_offset_mm": 0.0346
+    },
+    {
+     "object": "PLUG_FLOOR_R4_L_013",
+     "shell": 0,
+     "patch": "floor",
+     "top_centre_mm": [
+      -800.019,
+      4760.0,
+      -1.467
+     ],
+     "nearest_surface_dist_mm": 0.0348,
+     "signed_mm": 0.0347,
+     "analytic_offset_mm": 0.0334
+    },
+    {
+     "object": "PLUG_FLOOR_R4_L_043",
+     "shell": 0,
+     "patch": "floor",
+     "top_centre_mm": [
+      -200.019,
+      4760.0,
+      -1.467
+     ],
+     "nearest_surface_dist_mm": 0.0348,
+     "signed_mm": 0.0347,
+     "analytic_offset_mm": 0.0334
+    },
+    {
+     "object": "PLUG_FLOOR_R4_R_058",
+     "shell": 0,
+     "patch": "floor",
+     "top_centre_mm": [
+      199.981,
+      4760.0,
+      -1.467
+     ],
+     "nearest_surface_dist_mm": 0.0348,
+     "signed_mm": 0.0347,
+     "analytic_offset_mm": 0.0334
+    },
+    {
+     "object": "PLUG_FLOOR_R4_R_088",
+     "shell": 0,
+     "patch": "floor",
+     "top_centre_mm": [
+      799.981,
+      4760.0,
+      -1.467
+     ],
+     "nearest_surface_dist_mm": 0.0348,
+     "signed_mm": 0.0347,
+     "analytic_offset_mm": 0.0334
+    },
+    {
+     "object": "PLUG_FLOOR_R4_L_028",
+     "shell": 0,
+     "patch": "floor",
+     "top_centre_mm": [
+      -500.019,
+      4800.0,
+      -1.467
+     ],
+     "nearest_surface_dist_mm": 0.0346,
+     "signed_mm": 0.0345,
+     "analytic_offset_mm": 0.0333
+    },
+    {
+     "object": "PLUG_FLOOR_R4_R_073",
+     "shell": 0,
+     "patch": "floor",
+     "top_centre_mm": [
+      499.981,
+      4800.0,
+      -1.467
+     ],
+     "nearest_surface_dist_mm": 0.0346,
+     "signed_mm": 0.0345,
+     "analytic_offset_mm": 0.0333
+    },
+    {
+     "object": "PLUG_FLOOR_R4_L_029",
+     "shell": 0,
+     "patch": "floor",
+     "top_centre_mm": [
+      -500.019,
+      5120.0,
+      -1.468
+     ],
+     "nearest_surface_dist_mm": 0.0335,
+     "signed_mm": 0.0334,
+     "analytic_offset_mm": 0.032
+    },
+    {
+     "object": "PLUG_FLOOR_R4_R_074",
+     "shell": 0,
+     "patch": "floor",
+     "top_centre_mm": [
+      499.981,
+      5120.0,
+      -1.468
+     ],
+     "nearest_surface_dist_mm": 0.0335,
+     "signed_mm": 0.0334,
+     "analytic_offset_mm": 0.032
+    },
+    {
+     "object": "PLUG_FLOOR_R4_L_014",
+     "shell": 0,
+     "patch": "floor",
+     "top_centre_mm": [
+      -800.019,
+      5160.0,
+      -1.468
+     ],
+     "nearest_surface_dist_mm": 0.0333,
+     "signed_mm": 0.0332,
+     "analytic_offset_mm": 0.0319
+    },
+    {
+     "object": "PLUG_FLOOR_R4_L_044",
+     "shell": 0,
+     "patch": "floor",
+     "top_centre_mm": [
+      -200.019,
+      5160.0,
+      -1.468
+     ],
+     "nearest_surface_dist_mm": 0.0333,
+     "signed_mm": 0.0332,
+     "analytic_offset_mm": 0.0319
+    },
+    {
+     "object": "PLUG_FLOOR_R4_R_059",
+     "shell": 0,
+     "patch": "floor",
+     "top_centre_mm": [
+      199.981,
+      5160.0,
+      -1.468
+     ],
+     "nearest_surface_dist_mm": 0.0333,
+     "signed_mm": 0.0332,
+     "analytic_offset_mm": 0.0319
+    },
+    {
+     "object": "PLUG_FLOOR_R4_R_089",
+     "shell": 0,
+     "patch": "floor",
+     "top_centre_mm": [
+      799.981,
+      5160.0,
+      -1.468
+     ],
+     "nearest_surface_dist_mm": 0.0333,
+     "signed_mm": 0.0332,
+     "analytic_offset_mm": 0.0319
+    },
+    {
+     "object": "PLUG_FLOOR_R4_L_015",
+     "shell": 0,
+     "patch": "floor",
+     "top_centre_mm": [
+      -800.019,
+      5480.0,
+      -1.47
+     ],
+     "nearest_surface_dist_mm": 0.032,
+     "signed_mm": 0.0319,
+     "analytic_offset_mm": 0.0305
+    },
+    {
+     "object": "PLUG_FLOOR_R4_L_045",
+     "shell": 0,
+     "patch": "floor",
+     "top_centre_mm": [
+      -200.019,
+      5480.0,
+      -1.47
+     ],
+     "nearest_surface_dist_mm": 0.032,
+     "signed_mm": 0.0319,
+     "analytic_offset_mm": 0.0305
+    },
+    {
+     "object": "PLUG_FLOOR_R4_R_060",
+     "shell": 0,
+     "patch": "floor",
+     "top_centre_mm": [
+      199.981,
+      5480.0,
+      -1.47
+     ],
+     "nearest_surface_dist_mm": 0.032,
+     "signed_mm": 0.0319,
+     "analytic_offset_mm": 0.0305
+    },
+    {
+     "object": "PLUG_FLOOR_R4_R_090",
+     "shell": 0,
+     "patch": "floor",
+     "top_centre_mm": [
+      799.981,
+      5480.0,
+      -1.47
+     ],
+     "nearest_surface_dist_mm": 0.032,
+     "signed_mm": 0.0319,
+     "analytic_offset_mm": 0.0305
+    },
+    {
+     "object": "PLUG_FLOOR_R4_L_030",
+     "shell": 0,
+     "patch": "floor",
+     "top_centre_mm": [
+      -500.019,
+      5520.0,
+      -1.47
+     ],
+     "nearest_surface_dist_mm": 0.0318,
+     "signed_mm": 0.0317,
+     "analytic_offset_mm": 0.0303
+    },
+    {
+     "object": "PLUG_FLOOR_R4_R_075",
+     "shell": 0,
+     "patch": "floor",
+     "top_centre_mm": [
+      499.981,
+      5520.0,
+      -1.47
+     ],
+     "nearest_surface_dist_mm": 0.0318,
+     "signed_mm": 0.0317,
+     "analytic_offset_mm": 0.0303
+    },
+    {
+     "object": "PLUG_FLOOR_R2_L_020",
+     "shell": 0,
+     "patch": "floor",
+     "top_centre_mm": [
+      -500.009,
+      2000.0,
+      0.531
+     ],
+     "nearest_surface_dist_mm": 0.0311,
+     "signed_mm": 0.0311,
+     "analytic_offset_mm": 0.0308
+    },
+    {
+     "object": "PLUG_FLOOR_R2_R_065",
+     "shell": 0,
+     "patch": "floor",
+     "top_centre_mm": [
+      499.991,
+      2000.0,
+      0.531
+     ],
+     "nearest_surface_dist_mm": 0.0311,
+     "signed_mm": 0.0311,
+     "analytic_offset_mm": 0.0308
+    },
+    {
+     "object": "PLUG_FLOOR_R2_L_005",
+     "shell": 0,
+     "patch": "floor",
+     "top_centre_mm": [
+      -800.009,
+      2040.0,
+      0.531
+     ],
+     "nearest_surface_dist_mm": 0.031,
+     "signed_mm": 0.031,
+     "analytic_offset_mm": 0.0307
+    },
+    {
+     "object": "PLUG_FLOOR_R2_L_035",
+     "shell": 0,
+     "patch": "floor",
+     "top_centre_mm": [
+      -200.009,
+      2040.0,
+      0.531
+     ],
+     "nearest_surface_dist_mm": 0.031,
+     "signed_mm": 0.031,
+     "analytic_offset_mm": 0.0307
+    }
+   ],
+   "max_nearest_surface_dist_mm": 0.05,
+   "max_abs_analytic_offset_mm": 0.05,
+   "per_plug_note": "40 worst shown"
+  },
+  "summary": {
+   "all_watertight": true,
+   "bbox_ok": true,
+   "panels_complete": true,
+   "seam_edge_pass": true,
+   "seam_edge_max_error_mm": 0.0427,
+   "seam_interior_pass": true,
+   "seam_interior_max_error_mm": 0.1612,
+   "plugs": 104,
+   "plug_flush_max_mm": 0.05,
+   "plug_flush_ok": true,
+   "mass_total_kg": 462.64
+  },
+  "seconds": 9.39
+ }
+}

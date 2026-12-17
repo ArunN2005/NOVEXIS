@@ -1,0 +1,54 @@
+== channels_only m15
+{"surface": "channels_only", "moisture": "m15", "n": 17510, "start_fraction": 1.0, "angle_10pct_released": 25.125600000000006, "angle_50pct_released": 33.50880000000001, "angle_90pct_released": 37.70040000000001, "carryback_fraction_end": 0.0, "wall_seconds": 95.7}
+== crowned_channels m15
+{"surface": "crowned_channels", "moisture": "m15", "n": 17510, "start_fraction": 1.0, "angle_10pct_released": 25.125600000000006, "angle_50pct_released": 33.50880000000001, "angle_90pct_released": 37.70040000000001, "carryback_fraction_end": 0.0, "wall_seconds": 100.8}
+== domes_only m15
+{"surface": "domes_only", "moisture": "m15", "n": 17510, "start_fraction": 1.0, "angle_10pct_released": 25.724400000000003, "angle_50pct_released": 34.107600000000005, "angle_90pct_released": 38.299200000000006, "carryback_fraction_end": 0.0, "wall_seconds": 109.5}
+== shallow_hs m15
+{"surface": "shallow_hs", "moisture": "m15", "n": 17510, "start_fraction": 1.0, "angle_10pct_released": 25.724400000000003, "angle_50pct_released": 34.7064, "angle_90pct_released": 38.299200000000006, "carryback_fraction_end": 0.0, "wall_seconds": 110.6}
+== chevron m15
+{"surface": "chevron", "moisture": "m15", "n": 17510, "start_fraction": 1.0, "angle_10pct_released": 28.7184, "angle_50pct_released": 40.6944, "angle_90pct_released": 46.68240000000001, "carryback_fraction_end": 0.0, "wall_seconds": 111.4}
+== channels_only m22
+{"surface": "channels_only", "moisture": "m22", "n": 17510, "start_fraction": 1.0, "angle_10pct_released": 27.5208, "angle_50pct_released": 35.90400000000001, "angle_90pct_released": 39.49680000000001, "carryback_fraction_end": 0.0, "wall_seconds": 100.6}
+== crowned_channels m22
+{"surface": "crowned_channels", "moisture": "m22", "n": 17510, "start_fraction": 1.0, "angle_10pct_released": 27.5208, "angle_50pct_released": 35.90400000000001, "angle_90pct_released": 39.49680000000001, "carryback_fraction_end": 0.0, "wall_seconds": 88.1}
+== domes_only m22
+{"surface": "domes_only", "moisture": "m22", "n": 17510, "start_fraction": 1.0, "angle_10pct_released": 28.119600000000002, "angle_50pct_released": 36.50280000000001, "angle_90pct_released": 40.6944, "carryback_fraction_end": 0.0, "wall_seconds": 88.1}
+== shallow_hs m22
+{"surface": "shallow_hs", "moisture": "m22", "n": 17510, "start_fraction": 1.0, "angle_10pct_released": 28.119600000000002, "angle_50pct_released": 37.101600000000005, "angle_90pct_released": 40.6944, "carryback_fraction_end": 0.0, "wall_seconds": 95.1}
+== chevron m22
+{"surface": "chevron", "moisture": "m22", "n": 17510, "start_fraction": 1.0, "angle_10pct_released": 32.31120000000001, "angle_50pct_released": 43.68840000000001, "angle_90pct_released": 48.47880000000001, "carryback_fraction_end": 0.0, "wall_seconds": 112.0}
+== channels_only m30
+{"surface": "channels_only", "moisture": "m30", "n": 17510, "start_fraction": 1.0, "angle_10pct_released": 29.916000000000007, "angle_50pct_released": 37.70040000000001, "angle_90pct_released": 41.29320000000001, "carryback_fraction_end": 0.0, "wall_seconds": 98.3}
+== crowned_channels m30
+{"surface": "crowned_channels", "moisture": "m30", "n": 17510, "start_fraction": 1.0, "angle_10pct_released": 29.916000000000007, "angle_50pct_released": 37.70040000000001, "angle_90pct_released": 41.29320000000001, "carryback_fraction_end": 0.0, "wall_seconds": 97.0}
+== domes_only m30
+{"surface": "domes_only", "moisture": "m30", "n": 17510, "start_fraction": 1.0, "angle_10pct_released": 29.916000000000007, "angle_50pct_released": 38.299200000000006, "angle_90pct_released": 41.89200000000001, "carryback_fraction_end": 0.0, "wall_seconds": 100.4}
+== shallow_hs m30
+{"surface": "shallow_hs", "moisture": "m30", "n": 17510, "start_fraction": 1.0, "angle_10pct_released": 30.514800000000008, "angle_50pct_released": 38.898, "angle_90pct_released": 42.49080000000001, "carryback_fraction_end": 0.0, "wall_seconds": 96.6}
+== chevron m30
+{"surface": "chevron", "moisture": "m30", "n": 17510, "start_fraction": 1.0, "angle_10pct_released": 34.7064, "angle_50pct_released": 45.48480000000001, "angle_90pct_released": 49.67640000000001, "carryback_fraction_end": 0.0, "wall_seconds": 109.6}
+== vib_steel_flat_m30_0hz
+{"surface": "steel_flat", "moisture": "m30", "freq_hz": 0, "accel_g": 3.0, "theta": 35.0, "duration_s": 4.0, "retained_before_shake": 0.9098, "retained_end": 0.6736, "released_by_shake": 0.2363, "wall_seconds": 401.5}
+== vib_steel_flat_m30_40hz
+{"surface": "steel_flat", "moisture": "m30", "freq_hz": 40, "accel_g": 3.0, "theta": 35.0, "duration_s": 4.0, "retained_before_shake": 0.9097, "retained_end": 0.0027, "released_by_shake": 0.907, "wall_seconds": 171.4}
+== vib_steel_flat_m30_55hz
+{"surface": "steel_flat", "moisture": "m30", "freq_hz": 55, "accel_g": 3.0, "theta": 35.0, "duration_s": 4.0, "retained_before_shake": 0.9096, "retained_end": 0.0003, "released_by_shake": 0.9093, "wall_seconds": 182.1}
+== vib_steel_flat_m30_70hz
+{"surface": "steel_flat", "moisture": "m30", "freq_hz": 70, "accel_g": 3.0, "theta": 35.0, "duration_s": 4.0, "retained_before_shake": 0.9096, "retained_end": 0.0006, "released_by_shake": 0.909, "wall_seconds": 188.2}
+== vib_uhmwpe_flat_m30_0hz
+{"surface": "uhmwpe_flat", "moisture": "m30", "freq_hz": 0, "accel_g": 3.0, "theta": 35.0, "duration_s": 4.0, "retained_before_shake": 0.0, "retained_end": 0.0, "released_by_shake": 0.0, "wall_seconds": 107.4}
+== vib_uhmwpe_flat_m30_40hz
+{"surface": "uhmwpe_flat", "moisture": "m30", "freq_hz": 40, "accel_g": 3.0, "theta": 35.0, "duration_s": 4.0, "retained_before_shake": 0.0, "retained_end": 0.0, "released_by_shake": 0.0, "wall_seconds": 101.4}
+== vib_uhmwpe_flat_m30_55hz
+{"surface": "uhmwpe_flat", "moisture": "m30", "freq_hz": 55, "accel_g": 3.0, "theta": 35.0, "duration_s": 4.0, "retained_before_shake": 0.0, "retained_end": 0.0, "released_by_shake": 0.0, "wall_seconds": 103.3}
+== vib_uhmwpe_flat_m30_70hz
+{"surface": "uhmwpe_flat", "moisture": "m30", "freq_hz": 70, "accel_g": 3.0, "theta": 35.0, "duration_s": 4.0, "retained_before_shake": 0.0, "retained_end": 0.0, "released_by_shake": 0.0, "wall_seconds": 101.6}
+== vib_hydroshed_m30_0hz
+{"surface": "hydroshed", "moisture": "m30", "freq_hz": 0, "accel_g": 3.0, "theta": 35.0, "duration_s": 4.0, "retained_before_shake": 0.0001, "retained_end": 0.0001, "released_by_shake": 0.0, "wall_seconds": 110.7}
+== vib_hydroshed_m30_40hz
+{"surface": "hydroshed", "moisture": "m30", "freq_hz": 40, "accel_g": 3.0, "theta": 35.0, "duration_s": 4.0, "retained_before_shake": 0.0001, "retained_end": 0.0001, "released_by_shake": 0.0, "wall_seconds": 110.5}
+== vib_hydroshed_m30_55hz
+{"surface": "hydroshed", "moisture": "m30", "freq_hz": 55, "accel_g": 3.0, "theta": 35.0, "duration_s": 4.0, "retained_before_shake": 0.0001, "retained_end": 0.0001, "released_by_shake": 0.0, "wall_seconds": 125.9}
+== vib_hydroshed_m30_70hz
+{"surface": "hydroshed", "moisture": "m30", "freq_hz": 70, "accel_g": 3.0, "theta": 35.0, "duration_s": 4.0, "retained_before_shake": 0.0001, "retained_end": 0.0001, "released_by_shake": 0.0, "wall_seconds": 104.5}

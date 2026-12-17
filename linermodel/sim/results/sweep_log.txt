@@ -1,0 +1,171 @@
+== steel_flat m15
+  t= 0.00s th=  0.0 retained=1.000 wall=   0.6s
+  t= 0.50s th=  3.0 retained=1.000 wall=  28.7s
+  t= 1.00s th= 17.9 retained=0.981 wall=  58.3s
+  t= 1.50s th= 32.9 retained=0.940 wall=  90.2s
+  t= 2.00s th= 47.9 retained=0.278 wall= 114.3s
+  t= 2.50s th= 60.0 retained=0.000 wall= 117.0s
+  t= 2.99s th= 60.0 retained=0.000 wall= 118.8s
+{
+  "surface": "steel_flat",
+  "moisture": "m15",
+  "n": 17510,
+  "start_fraction": 1.0,
+  "angle_10pct_released": 37.101600000000005,
+  "angle_50pct_released": 46.083600000000004,
+  "angle_90pct_released": 49.67640000000001,
+  "carryback_fraction_end": 0.0,
+  "wall_seconds": 119.5
+}
+== uhmwpe_flat m15
+  t= 0.00s th=  0.0 retained=1.000 wall=   0.0s
+  t= 0.50s th=  3.0 retained=1.000 wall=  26.0s
+  t= 1.00s th= 17.9 retained=0.968 wall=  54.1s
+  t= 1.50s th= 32.9 retained=0.468 wall=  78.9s
+  t= 2.00s th= 47.9 retained=0.000 wall=  83.3s
+  t= 2.50s th= 60.0 retained=0.000 wall=  85.0s
+  t= 2.99s th= 60.0 retained=0.000 wall=  86.8s
+{
+  "surface": "uhmwpe_flat",
+  "moisture": "m15",
+  "n": 17510,
+  "start_fraction": 1.0,
+  "angle_10pct_released": 24.526800000000005,
+  "angle_50pct_released": 32.910000000000004,
+  "angle_90pct_released": 36.50280000000001,
+  "carryback_fraction_end": 0.0,
+  "wall_seconds": 87.5
+}
+== hydroshed m15
+  t= 0.00s th=  0.0 retained=1.000 wall=   0.0s
+  t= 0.50s th=  3.0 retained=1.000 wall=  25.1s
+  t= 1.00s th= 17.9 retained=0.972 wall=  52.7s
+  t= 1.50s th= 32.9 retained=0.619 wall=  79.0s
+  t= 2.00s th= 47.9 retained=0.000 wall=  85.9s
+  t= 2.50s th= 60.0 retained=0.000 wall=  87.6s
+  t= 2.99s th= 60.0 retained=0.000 wall=  89.3s
+{
+  "surface": "hydroshed",
+  "moisture": "m15",
+  "n": 17510,
+  "start_fraction": 1.0,
+  "angle_10pct_released": 26.323200000000003,
+  "angle_50pct_released": 34.7064,
+  "angle_90pct_released": 38.898,
+  "carryback_fraction_end": 0.0,
+  "wall_seconds": 90.0
+}
+== steel_flat m22
+  t= 0.00s th=  0.0 retained=1.000 wall=   0.0s
+  t= 0.50s th=  3.0 retained=1.000 wall=  25.1s
+  t= 1.00s th= 17.9 retained=0.985 wall=  51.8s
+  t= 1.50s th= 32.9 retained=0.955 wall=  79.2s
+  t= 2.00s th= 47.9 retained=0.723 wall= 106.8s
+  t= 2.50s th= 60.0 retained=0.000 wall= 115.4s
+  t= 2.99s th= 60.0 retained=0.000 wall= 117.0s
+{
+  "surface": "steel_flat",
+  "moisture": "m22",
+  "n": 17510,
+  "start_fraction": 1.0,
+  "angle_10pct_released": 42.49080000000001,
+  "angle_50pct_released": 51.472800000000014,
+  "angle_90pct_released": 55.06560000000001,
+  "carryback_fraction_end": 0.0,
+  "wall_seconds": 117.7
+}
+== uhmwpe_flat m22
+  t= 0.00s th=  0.0 retained=1.000 wall=   0.0s
+  t= 0.50s th=  3.0 retained=1.000 wall=  23.0s
+  t= 1.00s th= 17.9 retained=0.975 wall=  49.8s
+  t= 1.50s th= 32.9 retained=0.628 wall=  76.1s
+  t= 2.00s th= 47.9 retained=0.000 wall=  82.8s
+  t= 2.50s th= 60.0 retained=0.000 wall=  84.4s
+  t= 2.99s th= 60.0 retained=0.000 wall=  86.0s
+{
+  "surface": "uhmwpe_flat",
+  "moisture": "m22",
+  "n": 17510,
+  "start_fraction": 1.0,
+  "angle_10pct_released": 26.922000000000004,
+  "angle_50pct_released": 34.7064,
+  "angle_90pct_released": 38.299200000000006,
+  "carryback_fraction_end": 0.0,
+  "wall_seconds": 86.7
+}
+== hydroshed m22
+  t= 0.00s th=  0.0 retained=1.000 wall=   0.0s
+  t= 0.50s th=  3.0 retained=1.000 wall=  28.3s
+  t= 1.00s th= 17.9 retained=0.978 wall=  59.5s
+  t= 1.50s th= 32.9 retained=0.762 wall=  90.3s
+  t= 2.00s th= 47.9 retained=0.000 wall= 101.7s
+  t= 2.50s th= 60.0 retained=0.000 wall= 103.4s
+  t= 2.99s th= 60.0 retained=0.000 wall= 105.3s
+{
+  "surface": "hydroshed",
+  "moisture": "m22",
+  "n": 17510,
+  "start_fraction": 1.0,
+  "angle_10pct_released": 28.7184,
+  "angle_50pct_released": 37.101600000000005,
+  "angle_90pct_released": 41.29320000000001,
+  "carryback_fraction_end": 0.0,
+  "wall_seconds": 106.3
+}
+== steel_flat m30
+  t= 0.00s th=  0.0 retained=1.000 wall=   0.0s
+  t= 0.50s th=  3.0 retained=1.000 wall=  25.2s
+  t= 1.00s th= 17.9 retained=0.985 wall=  54.1s
+  t= 1.50s th= 32.9 retained=0.956 wall=  83.6s
+  t= 2.00s th= 47.9 retained=0.885 wall= 115.6s
+  t= 2.50s th= 60.0 retained=0.000 wall= 135.7s
+  t= 2.99s th= 60.0 retained=0.000 wall= 137.4s
+{
+  "surface": "steel_flat",
+  "moisture": "m30",
+  "n": 17510,
+  "start_fraction": 1.0,
+  "angle_10pct_released": 46.68240000000001,
+  "angle_50pct_released": 56.86200000000001,
+  "angle_90pct_released": 60.0,
+  "carryback_fraction_end": 0.0002,
+  "wall_seconds": 138.1
+}
+== uhmwpe_flat m30
+  t= 0.00s th=  0.0 retained=1.000 wall=   0.0s
+  t= 0.50s th=  3.0 retained=1.000 wall=  24.9s
+  t= 1.00s th= 17.9 retained=0.978 wall=  54.4s
+  t= 1.50s th= 32.9 retained=0.741 wall=  82.3s
+  t= 2.00s th= 47.9 retained=0.000 wall=  92.2s
+  t= 2.50s th= 60.0 retained=0.000 wall=  93.8s
+  t= 2.99s th= 60.0 retained=0.000 wall=  95.6s
+{
+  "surface": "uhmwpe_flat",
+  "moisture": "m30",
+  "n": 17510,
+  "start_fraction": 1.0,
+  "angle_10pct_released": 28.7184,
+  "angle_50pct_released": 36.50280000000001,
+  "angle_90pct_released": 40.095600000000005,
+  "carryback_fraction_end": 0.0,
+  "wall_seconds": 96.3
+}
+== hydroshed m30
+  t= 0.00s th=  0.0 retained=1.000 wall=   0.0s
+  t= 0.50s th=  3.0 retained=1.000 wall=  26.9s
+  t= 1.00s th= 17.9 retained=0.978 wall=  58.0s
+  t= 1.50s th= 32.9 retained=0.847 wall=  88.3s
+  t= 2.00s th= 47.9 retained=0.000 wall= 103.9s
+  t= 2.50s th= 60.0 retained=0.000 wall= 105.9s
+  t= 2.99s th= 60.0 retained=0.000 wall= 107.8s
+{
+  "surface": "hydroshed",
+  "moisture": "m30",
+  "n": 17510,
+  "start_fraction": 1.0,
+  "angle_10pct_released": 31.11360000000001,
+  "angle_50pct_released": 39.49680000000001,
+  "angle_90pct_released": 43.089600000000004,
+  "carryback_fraction_end": 0.0001,
+  "wall_seconds": 108.6
+}

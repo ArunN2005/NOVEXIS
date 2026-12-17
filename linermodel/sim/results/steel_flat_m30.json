@@ -1,0 +1,11 @@
+{
+  "surface": "steel_flat",
+  "moisture": "m30",
+  "n": 17510,
+  "start_fraction": 1.0,
+  "angle_10pct_released": 46.68240000000001,
+  "angle_50pct_released": 56.86200000000001,
+  "angle_90pct_released": 60.0,
+  "carryback_fraction_end": 0.0002,
+  "wall_seconds": 138.1
+}

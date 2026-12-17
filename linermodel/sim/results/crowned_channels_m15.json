@@ -1,0 +1,11 @@
+{
+  "surface": "crowned_channels",
+  "moisture": "m15",
+  "n": 17510,
+  "start_fraction": 1.0,
+  "angle_10pct_released": 25.125600000000006,
+  "angle_50pct_released": 33.50880000000001,
+  "angle_90pct_released": 37.70040000000001,
+  "carryback_fraction_end": 0.0,
+  "wall_seconds": 100.8
+}

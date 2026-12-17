@@ -1,0 +1,12 @@
+{
+  "surface": "uhmwpe_flat",
+  "moisture": "m30",
+  "freq_hz": 0,
+  "accel_g": 3.0,
+  "theta": 25.0,
+  "duration_s": 4.0,
+  "retained_before_shake": 0.4531,
+  "retained_end": 0.0,
+  "released_by_shake": 0.4531,
+  "wall_seconds": 107.3
+}

@@ -1,0 +1,11 @@
+{
+  "surface": "shallow_hs",
+  "moisture": "m30",
+  "n": 17510,
+  "start_fraction": 1.0,
+  "angle_10pct_released": 30.514800000000008,
+  "angle_50pct_released": 38.898,
+  "angle_90pct_released": 42.49080000000001,
+  "carryback_fraction_end": 0.0,
+  "wall_seconds": 96.6
+}

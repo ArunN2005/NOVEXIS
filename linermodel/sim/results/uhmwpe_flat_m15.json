@@ -1,0 +1,11 @@
+{
+  "surface": "uhmwpe_flat",
+  "moisture": "m15",
+  "n": 17510,
+  "start_fraction": 1.0,
+  "angle_10pct_released": 24.526800000000005,
+  "angle_50pct_released": 32.910000000000004,
+  "angle_90pct_released": 36.50280000000001,
+  "carryback_fraction_end": 0.0,
+  "wall_seconds": 87.5
+}

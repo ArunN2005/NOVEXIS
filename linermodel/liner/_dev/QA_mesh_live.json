@@ -1,0 +1,6908 @@
+{
+ "collection": "NOVEXIS_Liner",
+ "objects": {
+  "FLOOR_R1_L": {
+   "verts": 103055,
+   "edges": 305691,
+   "faces": 202638,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 2.86177,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 0.0294197,
+   "volume_m3_bmesh_signed": 0.0294197,
+   "materials": {
+    "M_UHMWPE": {
+     "kind": "uhmwpe",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 0.0294197,
+     "mass_kg": 27.655,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_UHMWPE",
+    "M_AR_STEEL"
+   ],
+   "evaluated_modifiers": false,
+   "role": "panel",
+   "ok": true
+  },
+  "FLOOR_R1_R": {
+   "verts": 103051,
+   "edges": 305679,
+   "faces": 202630,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 2.86177,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 0.0294198,
+   "volume_m3_bmesh_signed": 0.0294198,
+   "materials": {
+    "M_UHMWPE": {
+     "kind": "uhmwpe",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 0.0294198,
+     "mass_kg": 27.655,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_UHMWPE",
+    "M_AR_STEEL"
+   ],
+   "evaluated_modifiers": false,
+   "role": "panel",
+   "ok": true
+  },
+  "FLOOR_R2_L": {
+   "verts": 111920,
+   "edges": 331106,
+   "faces": 219188,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 2.97789,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 0.028429,
+   "volume_m3_bmesh_signed": 0.028429,
+   "materials": {
+    "M_UHMWPE": {
+     "kind": "uhmwpe",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 0.028429,
+     "mass_kg": 26.723,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_UHMWPE",
+    "M_AR_STEEL"
+   ],
+   "evaluated_modifiers": false,
+   "role": "panel",
+   "ok": true
+  },
+  "FLOOR_R2_R": {
+   "verts": 111925,
+   "edges": 331121,
+   "faces": 219198,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 2.97789,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 0.028429,
+   "volume_m3_bmesh_signed": 0.028429,
+   "materials": {
+    "M_UHMWPE": {
+     "kind": "uhmwpe",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 0.028429,
+     "mass_kg": 26.723,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_UHMWPE",
+    "M_AR_STEEL"
+   ],
+   "evaluated_modifiers": false,
+   "role": "panel",
+   "ok": true
+  },
+  "FLOOR_R3_L": {
+   "verts": 111653,
+   "edges": 330305,
+   "faces": 218654,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 2.96533,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 0.0266175,
+   "volume_m3_bmesh_signed": 0.0266175,
+   "materials": {
+    "M_UHMWPE": {
+     "kind": "uhmwpe",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 0.0266175,
+     "mass_kg": 25.02,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_UHMWPE",
+    "M_AR_STEEL"
+   ],
+   "evaluated_modifiers": false,
+   "role": "panel",
+   "ok": true
+  },
+  "FLOOR_R3_R": {
+   "verts": 111652,
+   "edges": 330302,
+   "faces": 218652,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 2.96533,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 0.0266175,
+   "volume_m3_bmesh_signed": 0.0266175,
+   "materials": {
+    "M_UHMWPE": {
+     "kind": "uhmwpe",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 0.0266175,
+     "mass_kg": 25.02,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_UHMWPE",
+    "M_AR_STEEL"
+   ],
+   "evaluated_modifiers": false,
+   "role": "panel",
+   "ok": true
+  },
+  "FLOOR_R4_L": {
+   "verts": 102574,
+   "edges": 304294,
+   "faces": 201722,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 2.74239,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 0.0231939,
+   "volume_m3_bmesh_signed": 0.0231939,
+   "materials": {
+    "M_UHMWPE": {
+     "kind": "uhmwpe",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 0.0231939,
+     "mass_kg": 21.802,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_UHMWPE",
+    "M_AR_STEEL"
+   ],
+   "evaluated_modifiers": false,
+   "role": "panel",
+   "ok": true
+  },
+  "FLOOR_R4_R": {
+   "verts": 102574,
+   "edges": 304294,
+   "faces": 201722,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 2.74239,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 0.0231939,
+   "volume_m3_bmesh_signed": 0.0231939,
+   "materials": {
+    "M_UHMWPE": {
+     "kind": "uhmwpe",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 0.0231939,
+     "mass_kg": 21.802,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_UHMWPE",
+    "M_AR_STEEL"
+   ],
+   "evaluated_modifiers": false,
+   "role": "panel",
+   "ok": true
+  },
+  "FRONT_COVE": {
+   "verts": 20898,
+   "edges": 58900,
+   "faces": 38004,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 1.97956,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 0.0222429,
+   "volume_m3_bmesh_signed": 0.0222429,
+   "materials": {
+    "M_UHMWPE": {
+     "kind": "uhmwpe",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 0.0222429,
+     "mass_kg": 20.908,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_UHMWPE",
+    "M_AR_STEEL"
+   ],
+   "evaluated_modifiers": false,
+   "role": "panel",
+   "ok": true
+  },
+  "FRONT_HEAD": {
+   "verts": 89466,
+   "edges": 265750,
+   "faces": 176286,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 2.73474,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 0.0301108,
+   "volume_m3_bmesh_signed": 0.0301108,
+   "materials": {
+    "M_UHMWPE": {
+     "kind": "uhmwpe",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 0.0301108,
+     "mass_kg": 28.304,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_UHMWPE",
+    "M_AR_STEEL"
+   ],
+   "evaluated_modifiers": false,
+   "role": "panel",
+   "ok": true
+  },
+  "PLUG_FLOOR_R1_L_001": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.0012,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 1.9e-06,
+   "volume_m3_bmesh_signed": 1.9e-06,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 1.9e-06,
+     "mass_kg": 0.002,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FLOOR_R1_L_002": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.0012,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 1.9e-06,
+   "volume_m3_bmesh_signed": 1.9e-06,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 1.9e-06,
+     "mass_kg": 0.002,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FLOOR_R1_L_003": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.00119,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 1.9e-06,
+   "volume_m3_bmesh_signed": 1.9e-06,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 1.9e-06,
+     "mass_kg": 0.002,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FLOOR_R1_L_016": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.0012,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 1.9e-06,
+   "volume_m3_bmesh_signed": 1.9e-06,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 1.9e-06,
+     "mass_kg": 0.002,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FLOOR_R1_L_017": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.0012,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 1.9e-06,
+   "volume_m3_bmesh_signed": 1.9e-06,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 1.9e-06,
+     "mass_kg": 0.002,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FLOOR_R1_L_018": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.00119,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 1.9e-06,
+   "volume_m3_bmesh_signed": 1.9e-06,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 1.9e-06,
+     "mass_kg": 0.002,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FLOOR_R1_L_031": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.0012,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 1.9e-06,
+   "volume_m3_bmesh_signed": 1.9e-06,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 1.9e-06,
+     "mass_kg": 0.002,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FLOOR_R1_L_032": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.0012,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 1.9e-06,
+   "volume_m3_bmesh_signed": 1.9e-06,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 1.9e-06,
+     "mass_kg": 0.002,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FLOOR_R1_L_033": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.00119,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 1.9e-06,
+   "volume_m3_bmesh_signed": 1.9e-06,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 1.9e-06,
+     "mass_kg": 0.002,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FLOOR_R1_R_046": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.0012,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 1.9e-06,
+   "volume_m3_bmesh_signed": 1.9e-06,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 1.9e-06,
+     "mass_kg": 0.002,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FLOOR_R1_R_047": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.0012,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 1.9e-06,
+   "volume_m3_bmesh_signed": 1.9e-06,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 1.9e-06,
+     "mass_kg": 0.002,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FLOOR_R1_R_048": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.00119,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 1.9e-06,
+   "volume_m3_bmesh_signed": 1.9e-06,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 1.9e-06,
+     "mass_kg": 0.002,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FLOOR_R1_R_061": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.0012,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 1.9e-06,
+   "volume_m3_bmesh_signed": 1.9e-06,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 1.9e-06,
+     "mass_kg": 0.002,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FLOOR_R1_R_062": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.0012,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 1.9e-06,
+   "volume_m3_bmesh_signed": 1.9e-06,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 1.9e-06,
+     "mass_kg": 0.002,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FLOOR_R1_R_063": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.00119,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 1.9e-06,
+   "volume_m3_bmesh_signed": 1.9e-06,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 1.9e-06,
+     "mass_kg": 0.002,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FLOOR_R1_R_076": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.0012,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 1.9e-06,
+   "volume_m3_bmesh_signed": 1.9e-06,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 1.9e-06,
+     "mass_kg": 0.002,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FLOOR_R1_R_077": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.0012,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 1.9e-06,
+   "volume_m3_bmesh_signed": 1.9e-06,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 1.9e-06,
+     "mass_kg": 0.002,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FLOOR_R1_R_078": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.00119,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 1.9e-06,
+   "volume_m3_bmesh_signed": 1.9e-06,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 1.9e-06,
+     "mass_kg": 0.002,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FLOOR_R2_L_004": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.00119,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 1.9e-06,
+   "volume_m3_bmesh_signed": 1.9e-06,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 1.9e-06,
+     "mass_kg": 0.002,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FLOOR_R2_L_005": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.00119,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 1.9e-06,
+   "volume_m3_bmesh_signed": 1.9e-06,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 1.9e-06,
+     "mass_kg": 0.002,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FLOOR_R2_L_006": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.00119,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 1.9e-06,
+   "volume_m3_bmesh_signed": 1.9e-06,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 1.9e-06,
+     "mass_kg": 0.002,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FLOOR_R2_L_007": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.00118,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 1.8e-06,
+   "volume_m3_bmesh_signed": 1.8e-06,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 1.8e-06,
+     "mass_kg": 0.002,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FLOOR_R2_L_019": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.00119,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 1.9e-06,
+   "volume_m3_bmesh_signed": 1.9e-06,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 1.9e-06,
+     "mass_kg": 0.002,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FLOOR_R2_L_020": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.00119,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 1.9e-06,
+   "volume_m3_bmesh_signed": 1.9e-06,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 1.9e-06,
+     "mass_kg": 0.002,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FLOOR_R2_L_021": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.00119,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 1.9e-06,
+   "volume_m3_bmesh_signed": 1.9e-06,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 1.9e-06,
+     "mass_kg": 0.002,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FLOOR_R2_L_022": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.00118,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 1.8e-06,
+   "volume_m3_bmesh_signed": 1.8e-06,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 1.8e-06,
+     "mass_kg": 0.002,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FLOOR_R2_L_034": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.00119,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 1.9e-06,
+   "volume_m3_bmesh_signed": 1.9e-06,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 1.9e-06,
+     "mass_kg": 0.002,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FLOOR_R2_L_035": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.00119,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 1.9e-06,
+   "volume_m3_bmesh_signed": 1.9e-06,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 1.9e-06,
+     "mass_kg": 0.002,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FLOOR_R2_L_036": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.00119,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 1.9e-06,
+   "volume_m3_bmesh_signed": 1.9e-06,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 1.9e-06,
+     "mass_kg": 0.002,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FLOOR_R2_L_037": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.00118,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 1.8e-06,
+   "volume_m3_bmesh_signed": 1.8e-06,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 1.8e-06,
+     "mass_kg": 0.002,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FLOOR_R2_R_049": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.00119,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 1.9e-06,
+   "volume_m3_bmesh_signed": 1.9e-06,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 1.9e-06,
+     "mass_kg": 0.002,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FLOOR_R2_R_050": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.00119,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 1.9e-06,
+   "volume_m3_bmesh_signed": 1.9e-06,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 1.9e-06,
+     "mass_kg": 0.002,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FLOOR_R2_R_051": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.00119,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 1.9e-06,
+   "volume_m3_bmesh_signed": 1.9e-06,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 1.9e-06,
+     "mass_kg": 0.002,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FLOOR_R2_R_052": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.00118,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 1.8e-06,
+   "volume_m3_bmesh_signed": 1.8e-06,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 1.8e-06,
+     "mass_kg": 0.002,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FLOOR_R2_R_064": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.00119,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 1.9e-06,
+   "volume_m3_bmesh_signed": 1.9e-06,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 1.9e-06,
+     "mass_kg": 0.002,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FLOOR_R2_R_065": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.00119,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 1.9e-06,
+   "volume_m3_bmesh_signed": 1.9e-06,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 1.9e-06,
+     "mass_kg": 0.002,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FLOOR_R2_R_066": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.00119,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 1.9e-06,
+   "volume_m3_bmesh_signed": 1.9e-06,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 1.9e-06,
+     "mass_kg": 0.002,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FLOOR_R2_R_067": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.00118,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 1.8e-06,
+   "volume_m3_bmesh_signed": 1.8e-06,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 1.8e-06,
+     "mass_kg": 0.002,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FLOOR_R2_R_079": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.00119,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 1.9e-06,
+   "volume_m3_bmesh_signed": 1.9e-06,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 1.9e-06,
+     "mass_kg": 0.002,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FLOOR_R2_R_080": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.00119,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 1.9e-06,
+   "volume_m3_bmesh_signed": 1.9e-06,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 1.9e-06,
+     "mass_kg": 0.002,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FLOOR_R2_R_081": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.00119,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 1.9e-06,
+   "volume_m3_bmesh_signed": 1.9e-06,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 1.9e-06,
+     "mass_kg": 0.002,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FLOOR_R2_R_082": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.00118,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 1.8e-06,
+   "volume_m3_bmesh_signed": 1.8e-06,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 1.8e-06,
+     "mass_kg": 0.002,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FLOOR_R3_L_008": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.00118,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 1.8e-06,
+   "volume_m3_bmesh_signed": 1.8e-06,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 1.8e-06,
+     "mass_kg": 0.002,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FLOOR_R3_L_009": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.00118,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 1.8e-06,
+   "volume_m3_bmesh_signed": 1.8e-06,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 1.8e-06,
+     "mass_kg": 0.002,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FLOOR_R3_L_010": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.00117,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 1.8e-06,
+   "volume_m3_bmesh_signed": 1.8e-06,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 1.8e-06,
+     "mass_kg": 0.002,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FLOOR_R3_L_011": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.00117,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 1.8e-06,
+   "volume_m3_bmesh_signed": 1.8e-06,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 1.8e-06,
+     "mass_kg": 0.002,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FLOOR_R3_L_023": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.00118,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 1.8e-06,
+   "volume_m3_bmesh_signed": 1.8e-06,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 1.8e-06,
+     "mass_kg": 0.002,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FLOOR_R3_L_024": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.00118,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 1.8e-06,
+   "volume_m3_bmesh_signed": 1.8e-06,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 1.8e-06,
+     "mass_kg": 0.002,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FLOOR_R3_L_025": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.00117,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 1.8e-06,
+   "volume_m3_bmesh_signed": 1.8e-06,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 1.8e-06,
+     "mass_kg": 0.002,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FLOOR_R3_L_026": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.00117,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 1.8e-06,
+   "volume_m3_bmesh_signed": 1.8e-06,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 1.8e-06,
+     "mass_kg": 0.002,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FLOOR_R3_L_038": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.00118,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 1.8e-06,
+   "volume_m3_bmesh_signed": 1.8e-06,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 1.8e-06,
+     "mass_kg": 0.002,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FLOOR_R3_L_039": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.00118,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 1.8e-06,
+   "volume_m3_bmesh_signed": 1.8e-06,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 1.8e-06,
+     "mass_kg": 0.002,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FLOOR_R3_L_040": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.00117,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 1.8e-06,
+   "volume_m3_bmesh_signed": 1.8e-06,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 1.8e-06,
+     "mass_kg": 0.002,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FLOOR_R3_L_041": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.00117,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 1.8e-06,
+   "volume_m3_bmesh_signed": 1.8e-06,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 1.8e-06,
+     "mass_kg": 0.002,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FLOOR_R3_R_053": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.00118,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 1.8e-06,
+   "volume_m3_bmesh_signed": 1.8e-06,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 1.8e-06,
+     "mass_kg": 0.002,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FLOOR_R3_R_054": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.00118,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 1.8e-06,
+   "volume_m3_bmesh_signed": 1.8e-06,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 1.8e-06,
+     "mass_kg": 0.002,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FLOOR_R3_R_055": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.00117,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 1.8e-06,
+   "volume_m3_bmesh_signed": 1.8e-06,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 1.8e-06,
+     "mass_kg": 0.002,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FLOOR_R3_R_056": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.00117,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 1.8e-06,
+   "volume_m3_bmesh_signed": 1.8e-06,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 1.8e-06,
+     "mass_kg": 0.002,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FLOOR_R3_R_068": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.00118,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 1.8e-06,
+   "volume_m3_bmesh_signed": 1.8e-06,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 1.8e-06,
+     "mass_kg": 0.002,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FLOOR_R3_R_069": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.00118,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 1.8e-06,
+   "volume_m3_bmesh_signed": 1.8e-06,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 1.8e-06,
+     "mass_kg": 0.002,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FLOOR_R3_R_070": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.00117,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 1.8e-06,
+   "volume_m3_bmesh_signed": 1.8e-06,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 1.8e-06,
+     "mass_kg": 0.002,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FLOOR_R3_R_071": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.00117,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 1.8e-06,
+   "volume_m3_bmesh_signed": 1.8e-06,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 1.8e-06,
+     "mass_kg": 0.002,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FLOOR_R3_R_083": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.00118,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 1.8e-06,
+   "volume_m3_bmesh_signed": 1.8e-06,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 1.8e-06,
+     "mass_kg": 0.002,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FLOOR_R3_R_084": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.00118,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 1.8e-06,
+   "volume_m3_bmesh_signed": 1.8e-06,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 1.8e-06,
+     "mass_kg": 0.002,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FLOOR_R3_R_085": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.00117,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 1.8e-06,
+   "volume_m3_bmesh_signed": 1.8e-06,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 1.8e-06,
+     "mass_kg": 0.002,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FLOOR_R3_R_086": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.00117,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 1.8e-06,
+   "volume_m3_bmesh_signed": 1.8e-06,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 1.8e-06,
+     "mass_kg": 0.002,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FLOOR_R4_L_012": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.00117,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 1.8e-06,
+   "volume_m3_bmesh_signed": 1.8e-06,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 1.8e-06,
+     "mass_kg": 0.002,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FLOOR_R4_L_013": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.00116,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 1.8e-06,
+   "volume_m3_bmesh_signed": 1.8e-06,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 1.8e-06,
+     "mass_kg": 0.002,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FLOOR_R4_L_014": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.00116,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 1.7e-06,
+   "volume_m3_bmesh_signed": 1.7e-06,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 1.7e-06,
+     "mass_kg": 0.002,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FLOOR_R4_L_015": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.00116,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 1.7e-06,
+   "volume_m3_bmesh_signed": 1.7e-06,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 1.7e-06,
+     "mass_kg": 0.002,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FLOOR_R4_L_027": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.00117,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 1.8e-06,
+   "volume_m3_bmesh_signed": 1.8e-06,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 1.8e-06,
+     "mass_kg": 0.002,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FLOOR_R4_L_028": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.00116,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 1.8e-06,
+   "volume_m3_bmesh_signed": 1.8e-06,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 1.8e-06,
+     "mass_kg": 0.002,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FLOOR_R4_L_029": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.00116,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 1.7e-06,
+   "volume_m3_bmesh_signed": 1.7e-06,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 1.7e-06,
+     "mass_kg": 0.002,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FLOOR_R4_L_030": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.00116,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 1.7e-06,
+   "volume_m3_bmesh_signed": 1.7e-06,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 1.7e-06,
+     "mass_kg": 0.002,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FLOOR_R4_L_042": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.00117,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 1.8e-06,
+   "volume_m3_bmesh_signed": 1.8e-06,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 1.8e-06,
+     "mass_kg": 0.002,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FLOOR_R4_L_043": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.00116,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 1.8e-06,
+   "volume_m3_bmesh_signed": 1.8e-06,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 1.8e-06,
+     "mass_kg": 0.002,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FLOOR_R4_L_044": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.00116,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 1.7e-06,
+   "volume_m3_bmesh_signed": 1.7e-06,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 1.7e-06,
+     "mass_kg": 0.002,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FLOOR_R4_L_045": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.00116,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 1.7e-06,
+   "volume_m3_bmesh_signed": 1.7e-06,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 1.7e-06,
+     "mass_kg": 0.002,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FLOOR_R4_R_057": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.00117,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 1.8e-06,
+   "volume_m3_bmesh_signed": 1.8e-06,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 1.8e-06,
+     "mass_kg": 0.002,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FLOOR_R4_R_058": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.00116,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 1.8e-06,
+   "volume_m3_bmesh_signed": 1.8e-06,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 1.8e-06,
+     "mass_kg": 0.002,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FLOOR_R4_R_059": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.00116,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 1.7e-06,
+   "volume_m3_bmesh_signed": 1.7e-06,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 1.7e-06,
+     "mass_kg": 0.002,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FLOOR_R4_R_060": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.00116,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 1.7e-06,
+   "volume_m3_bmesh_signed": 1.7e-06,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 1.7e-06,
+     "mass_kg": 0.002,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FLOOR_R4_R_072": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.00117,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 1.8e-06,
+   "volume_m3_bmesh_signed": 1.8e-06,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 1.8e-06,
+     "mass_kg": 0.002,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FLOOR_R4_R_073": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.00116,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 1.8e-06,
+   "volume_m3_bmesh_signed": 1.8e-06,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 1.8e-06,
+     "mass_kg": 0.002,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FLOOR_R4_R_074": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.00116,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 1.7e-06,
+   "volume_m3_bmesh_signed": 1.7e-06,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 1.7e-06,
+     "mass_kg": 0.002,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FLOOR_R4_R_075": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.00116,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 1.7e-06,
+   "volume_m3_bmesh_signed": 1.7e-06,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 1.7e-06,
+     "mass_kg": 0.002,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FLOOR_R4_R_087": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.00117,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 1.8e-06,
+   "volume_m3_bmesh_signed": 1.8e-06,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 1.8e-06,
+     "mass_kg": 0.002,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FLOOR_R4_R_088": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.00116,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 1.8e-06,
+   "volume_m3_bmesh_signed": 1.8e-06,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 1.8e-06,
+     "mass_kg": 0.002,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FLOOR_R4_R_089": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.00116,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 1.7e-06,
+   "volume_m3_bmesh_signed": 1.7e-06,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 1.7e-06,
+     "mass_kg": 0.002,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FLOOR_R4_R_090": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.00116,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 1.7e-06,
+   "volume_m3_bmesh_signed": 1.7e-06,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 1.7e-06,
+     "mass_kg": 0.002,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FRONT_HEAD_091": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.00106,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 9e-07,
+   "volume_m3_bmesh_signed": 9e-07,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 9e-07,
+     "mass_kg": 0.001,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FRONT_HEAD_092": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.00106,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 9e-07,
+   "volume_m3_bmesh_signed": 9e-07,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 9e-07,
+     "mass_kg": 0.001,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FRONT_HEAD_093": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.00106,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 9e-07,
+   "volume_m3_bmesh_signed": 9e-07,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 9e-07,
+     "mass_kg": 0.001,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FRONT_HEAD_094": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.00106,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 9e-07,
+   "volume_m3_bmesh_signed": 9e-07,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 9e-07,
+     "mass_kg": 0.001,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FRONT_HEAD_095": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.00106,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 9e-07,
+   "volume_m3_bmesh_signed": 9e-07,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 9e-07,
+     "mass_kg": 0.001,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FRONT_HEAD_096": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.00106,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 9e-07,
+   "volume_m3_bmesh_signed": 9e-07,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 9e-07,
+     "mass_kg": 0.001,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FRONT_HEAD_097": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.00106,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 9e-07,
+   "volume_m3_bmesh_signed": 9e-07,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 9e-07,
+     "mass_kg": 0.001,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FRONT_HEAD_098": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.00106,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 9e-07,
+   "volume_m3_bmesh_signed": 9e-07,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 9e-07,
+     "mass_kg": 0.001,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FRONT_HEAD_099": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.00106,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 9e-07,
+   "volume_m3_bmesh_signed": 9e-07,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 9e-07,
+     "mass_kg": 0.001,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FRONT_HEAD_100": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.00106,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 9e-07,
+   "volume_m3_bmesh_signed": 9e-07,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 9e-07,
+     "mass_kg": 0.001,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FRONT_HEAD_101": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.00106,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 9e-07,
+   "volume_m3_bmesh_signed": 9e-07,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 9e-07,
+     "mass_kg": 0.001,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FRONT_HEAD_102": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.00106,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 9e-07,
+   "volume_m3_bmesh_signed": 9e-07,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 9e-07,
+     "mass_kg": 0.001,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FRONT_HEAD_103": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.00106,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 9e-07,
+   "volume_m3_bmesh_signed": 9e-07,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 9e-07,
+     "mass_kg": 0.001,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "PLUG_FRONT_HEAD_104": {
+   "verts": 379,
+   "edges": 1080,
+   "faces": 703,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.00106,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 9e-07,
+   "volume_m3_bmesh_signed": 9e-07,
+   "materials": {
+    "M_PLUG": {
+     "kind": "plug",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 9e-07,
+     "mass_kg": 0.001,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_PLUG"
+   ],
+   "evaluated_modifiers": false,
+   "role": "plug",
+   "ok": true
+  },
+  "SEAL_F_MAIN": {
+   "verts": 7556,
+   "edges": 18884,
+   "faces": 11330,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.21743,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 0.0003735,
+   "volume_m3_bmesh_signed": 0.0003735,
+   "materials": {
+    "M_SEAL": {
+     "kind": "seal",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 0.0003735,
+     "mass_kg": 0.43,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_SEAL"
+   ],
+   "evaluated_modifiers": false,
+   "role": "seal",
+   "ok": true
+  },
+  "SEAL_F_ROLL": {
+   "verts": 7556,
+   "edges": 18884,
+   "faces": 11330,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.22007,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 0.0004053,
+   "volume_m3_bmesh_signed": 0.0004053,
+   "materials": {
+    "M_SEAL": {
+     "kind": "seal",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 0.0004053,
+     "mass_kg": 0.466,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_SEAL"
+   ],
+   "evaluated_modifiers": false,
+   "role": "seal",
+   "ok": true
+  },
+  "SEAL_H_BOTTOM": {
+   "verts": 4016,
+   "edges": 10034,
+   "faces": 6020,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.11619,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 0.0002,
+   "volume_m3_bmesh_signed": 0.0002,
+   "materials": {
+    "M_SEAL": {
+     "kind": "seal",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 0.0002,
+     "mass_kg": 0.23,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_SEAL"
+   ],
+   "evaluated_modifiers": false,
+   "role": "seal",
+   "ok": true
+  },
+  "SEAL_H_ROLL": {
+   "verts": 6660,
+   "edges": 16644,
+   "faces": 9986,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.19101,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 0.000318,
+   "volume_m3_bmesh_signed": 0.000318,
+   "materials": {
+    "M_SEAL": {
+     "kind": "seal",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 0.000318,
+     "mass_kg": 0.366,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_SEAL"
+   ],
+   "evaluated_modifiers": false,
+   "role": "seal",
+   "ok": true
+  },
+  "SEAL_H_SIDE_L": {
+   "verts": 1308,
+   "edges": 3264,
+   "faces": 1958,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.03767,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 6.46e-05,
+   "volume_m3_bmesh_signed": 6.46e-05,
+   "materials": {
+    "M_SEAL": {
+     "kind": "seal",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 6.46e-05,
+     "mass_kg": 0.074,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_SEAL"
+   ],
+   "evaluated_modifiers": false,
+   "role": "seal",
+   "ok": true
+  },
+  "SEAL_H_SIDE_R": {
+   "verts": 1308,
+   "edges": 3264,
+   "faces": 1958,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.03767,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 6.46e-05,
+   "volume_m3_bmesh_signed": 6.46e-05,
+   "materials": {
+    "M_SEAL": {
+     "kind": "seal",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 6.46e-05,
+     "mass_kg": 0.074,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_SEAL"
+   ],
+   "evaluated_modifiers": false,
+   "role": "seal",
+   "ok": true
+  },
+  "SEAL_L_C_R1": {
+   "verts": 3043,
+   "edges": 7769,
+   "faces": 4728,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.09075,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 0.0002764,
+   "volume_m3_bmesh_signed": 0.0002764,
+   "materials": {
+    "M_SEAL": {
+     "kind": "seal",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 0.0002764,
+     "mass_kg": 0.318,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_SEAL"
+   ],
+   "evaluated_modifiers": false,
+   "role": "seal",
+   "ok": true
+  },
+  "SEAL_L_C_R2": {
+   "verts": 3156,
+   "edges": 8058,
+   "faces": 4904,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.09169,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 0.0002772,
+   "volume_m3_bmesh_signed": 0.0002772,
+   "materials": {
+    "M_SEAL": {
+     "kind": "seal",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 0.0002772,
+     "mass_kg": 0.319,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_SEAL"
+   ],
+   "evaluated_modifiers": false,
+   "role": "seal",
+   "ok": true
+  },
+  "SEAL_L_C_R3": {
+   "verts": 3156,
+   "edges": 8058,
+   "faces": 4904,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.08873,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 0.0002657,
+   "volume_m3_bmesh_signed": 0.0002657,
+   "materials": {
+    "M_SEAL": {
+     "kind": "seal",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 0.0002657,
+     "mass_kg": 0.306,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_SEAL"
+   ],
+   "evaluated_modifiers": false,
+   "role": "seal",
+   "ok": true
+  },
+  "SEAL_L_C_R4": {
+   "verts": 2940,
+   "edges": 7506,
+   "faces": 4568,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.07983,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 0.0002366,
+   "volume_m3_bmesh_signed": 0.0002366,
+   "materials": {
+    "M_SEAL": {
+     "kind": "seal",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 0.0002366,
+     "mass_kg": 0.272,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_SEAL"
+   ],
+   "evaluated_modifiers": false,
+   "role": "seal",
+   "ok": true
+  },
+  "SEAL_L_SL_R1": {
+   "verts": 3043,
+   "edges": 7769,
+   "faces": 4728,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.08589,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 0.0002633,
+   "volume_m3_bmesh_signed": 0.0002633,
+   "materials": {
+    "M_SEAL": {
+     "kind": "seal",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 0.0002633,
+     "mass_kg": 0.303,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_SEAL"
+   ],
+   "evaluated_modifiers": false,
+   "role": "seal",
+   "ok": true
+  },
+  "SEAL_L_SL_R2": {
+   "verts": 3156,
+   "edges": 8058,
+   "faces": 4904,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.08631,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 0.0002619,
+   "volume_m3_bmesh_signed": 0.0002619,
+   "materials": {
+    "M_SEAL": {
+     "kind": "seal",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 0.0002619,
+     "mass_kg": 0.301,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_SEAL"
+   ],
+   "evaluated_modifiers": false,
+   "role": "seal",
+   "ok": true
+  },
+  "SEAL_L_SL_R3": {
+   "verts": 3330,
+   "edges": 8580,
+   "faces": 5252,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.08355,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 0.0002506,
+   "volume_m3_bmesh_signed": 0.0002506,
+   "materials": {
+    "M_SEAL": {
+     "kind": "seal",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 0.0002506,
+     "mass_kg": 0.288,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_SEAL"
+   ],
+   "evaluated_modifiers": false,
+   "role": "seal",
+   "ok": true
+  },
+  "SEAL_L_SL_R4": {
+   "verts": 3264,
+   "edges": 8478,
+   "faces": 5216,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.07524,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 0.0002228,
+   "volume_m3_bmesh_signed": 0.0002228,
+   "materials": {
+    "M_SEAL": {
+     "kind": "seal",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 0.0002228,
+     "mass_kg": 0.256,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_SEAL"
+   ],
+   "evaluated_modifiers": false,
+   "role": "seal",
+   "ok": true
+  },
+  "SEAL_L_SR_R1": {
+   "verts": 3043,
+   "edges": 7769,
+   "faces": 4728,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.08589,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 0.0002633,
+   "volume_m3_bmesh_signed": 0.0002633,
+   "materials": {
+    "M_SEAL": {
+     "kind": "seal",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 0.0002633,
+     "mass_kg": 0.303,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_SEAL"
+   ],
+   "evaluated_modifiers": false,
+   "role": "seal",
+   "ok": true
+  },
+  "SEAL_L_SR_R2": {
+   "verts": 3156,
+   "edges": 8058,
+   "faces": 4904,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.08631,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 0.0002619,
+   "volume_m3_bmesh_signed": 0.0002619,
+   "materials": {
+    "M_SEAL": {
+     "kind": "seal",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 0.0002619,
+     "mass_kg": 0.301,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_SEAL"
+   ],
+   "evaluated_modifiers": false,
+   "role": "seal",
+   "ok": true
+  },
+  "SEAL_L_SR_R3": {
+   "verts": 3330,
+   "edges": 8580,
+   "faces": 5252,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.08355,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 0.0002506,
+   "volume_m3_bmesh_signed": 0.0002506,
+   "materials": {
+    "M_SEAL": {
+     "kind": "seal",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 0.0002506,
+     "mass_kg": 0.288,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_SEAL"
+   ],
+   "evaluated_modifiers": false,
+   "role": "seal",
+   "ok": true
+  },
+  "SEAL_L_SR_R4": {
+   "verts": 3264,
+   "edges": 8478,
+   "faces": 5216,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.07524,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 0.0002228,
+   "volume_m3_bmesh_signed": 0.0002228,
+   "materials": {
+    "M_SEAL": {
+     "kind": "seal",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 0.0002228,
+     "mass_kg": 0.256,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_SEAL"
+   ],
+   "evaluated_modifiers": false,
+   "role": "seal",
+   "ok": true
+  },
+  "SEAL_T_R1R2": {
+   "verts": 25988,
+   "edges": 66042,
+   "faces": 40056,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.53265,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 0.0015642,
+   "volume_m3_bmesh_signed": 0.0015642,
+   "materials": {
+    "M_SEAL": {
+     "kind": "seal",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 0.0015642,
+     "mass_kg": 1.799,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_SEAL"
+   ],
+   "evaluated_modifiers": false,
+   "role": "seal",
+   "ok": true
+  },
+  "SEAL_T_R2R3": {
+   "verts": 25906,
+   "edges": 65796,
+   "faces": 39892,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.51108,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 0.001477,
+   "volume_m3_bmesh_signed": 0.001477,
+   "materials": {
+    "M_SEAL": {
+     "kind": "seal",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 0.001477,
+     "mass_kg": 1.699,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_SEAL"
+   ],
+   "evaluated_modifiers": false,
+   "role": "seal",
+   "ok": true
+  },
+  "SEAL_T_R3R4": {
+   "verts": 25906,
+   "edges": 65796,
+   "faces": 39892,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 0.48869,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 0.0013861,
+   "volume_m3_bmesh_signed": 0.0013861,
+   "materials": {
+    "M_SEAL": {
+     "kind": "seal",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 0.0013861,
+     "mass_kg": 1.594,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_SEAL"
+   ],
+   "evaluated_modifiers": false,
+   "role": "seal",
+   "ok": true
+  },
+  "SIDE_R1_L": {
+   "verts": 63423,
+   "edges": 187133,
+   "faces": 123712,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 2.55415,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 0.0282631,
+   "volume_m3_bmesh_signed": 0.028263,
+   "materials": {
+    "M_UHMWPE": {
+     "kind": "uhmwpe",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 0.0282631,
+     "mass_kg": 26.567,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_UHMWPE",
+    "M_AR_STEEL"
+   ],
+   "evaluated_modifiers": false,
+   "role": "panel",
+   "ok": true
+  },
+  "SIDE_R1_R": {
+   "verts": 63381,
+   "edges": 187007,
+   "faces": 123628,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 2.55455,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 0.0282756,
+   "volume_m3_bmesh_signed": 0.0282756,
+   "materials": {
+    "M_UHMWPE": {
+     "kind": "uhmwpe",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 0.0282756,
+     "mass_kg": 26.579,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_UHMWPE",
+    "M_AR_STEEL"
+   ],
+   "evaluated_modifiers": false,
+   "role": "panel",
+   "ok": true
+  },
+  "SIDE_R2_L": {
+   "verts": 67183,
+   "edges": 197459,
+   "faces": 130278,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 2.65962,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 0.0279689,
+   "volume_m3_bmesh_signed": 0.0279689,
+   "materials": {
+    "M_UHMWPE": {
+     "kind": "uhmwpe",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 0.0279689,
+     "mass_kg": 26.291,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_UHMWPE",
+    "M_AR_STEEL"
+   ],
+   "evaluated_modifiers": false,
+   "role": "panel",
+   "ok": true
+  },
+  "SIDE_R2_R": {
+   "verts": 67183,
+   "edges": 197459,
+   "faces": 130278,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 2.65998,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 0.0279493,
+   "volume_m3_bmesh_signed": 0.0279493,
+   "materials": {
+    "M_UHMWPE": {
+     "kind": "uhmwpe",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 0.0279493,
+     "mass_kg": 26.272,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_UHMWPE",
+    "M_AR_STEEL"
+   ],
+   "evaluated_modifiers": false,
+   "role": "panel",
+   "ok": true
+  },
+  "SIDE_R3_L": {
+   "verts": 67183,
+   "edges": 197459,
+   "faces": 130278,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 2.65543,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 0.0267343,
+   "volume_m3_bmesh_signed": 0.0267343,
+   "materials": {
+    "M_UHMWPE": {
+     "kind": "uhmwpe",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 0.0267343,
+     "mass_kg": 25.13,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_UHMWPE",
+    "M_AR_STEEL"
+   ],
+   "evaluated_modifiers": false,
+   "role": "panel",
+   "ok": true
+  },
+  "SIDE_R3_R": {
+   "verts": 67183,
+   "edges": 197459,
+   "faces": 130278,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 2.65486,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 0.0267412,
+   "volume_m3_bmesh_signed": 0.0267412,
+   "materials": {
+    "M_UHMWPE": {
+     "kind": "uhmwpe",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 0.0267412,
+     "mass_kg": 25.137,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_UHMWPE",
+    "M_AR_STEEL"
+   ],
+   "evaluated_modifiers": false,
+   "role": "panel",
+   "ok": true
+  },
+  "SIDE_R4_L": {
+   "verts": 61409,
+   "edges": 181137,
+   "faces": 119730,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 2.45871,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 0.0238333,
+   "volume_m3_bmesh_signed": 0.0238333,
+   "materials": {
+    "M_UHMWPE": {
+     "kind": "uhmwpe",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 0.0238333,
+     "mass_kg": 22.403,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_UHMWPE",
+    "M_AR_STEEL"
+   ],
+   "evaluated_modifiers": false,
+   "role": "panel",
+   "ok": true
+  },
+  "SIDE_R4_R": {
+   "verts": 61450,
+   "edges": 181260,
+   "faces": 119812,
+   "boundary_edges": 0,
+   "wire_edges": 0,
+   "multi_face_edges": 0,
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "area_m2": 2.45849,
+   "shells": 1,
+   "shells_closed": 1,
+   "volume_m3_signed_sum": 0.0238332,
+   "volume_m3_bmesh_signed": 0.0238332,
+   "materials": {
+    "M_UHMWPE": {
+     "kind": "uhmwpe",
+     "shells": 1,
+     "closed": 1,
+     "volume_m3": 0.0238332,
+     "mass_kg": 22.403,
+     "open_shells": 0
+    }
+   },
+   "slot_materials": [
+    "M_UHMWPE",
+    "M_AR_STEEL"
+   ],
+   "evaluated_modifiers": false,
+   "role": "panel",
+   "ok": true
+  }
+ },
+ "warnings": [],
+ "errors": {},
+ "object_count": 143,
+ "counts_by_role": {
+  "panel": 18,
+  "plug": 104,
+  "seal": 21
+ },
+ "objects_failing": 0,
+ "failing_objects": [],
+ "all_watertight": true,
+ "seal_overlap_note": "SEAL_* strips are checked individually (each must be closed/manifold); their mutual overlap at seam crossings is expected and not flagged; seal mass double-counts it",
+ "panels": {
+  "expected": 18,
+  "found": 18,
+  "missing": [],
+  "slot0_not_uhmwpe": []
+ },
+ "bbox_mm": {
+  "min": [
+   -1175.0,
+   -25.0,
+   -25.0
+  ],
+  "max": [
+   1175.0,
+   5600.0,
+   800.0
+  ],
+  "x_within_+-1175": true,
+  "y_within_[-25,5600]": true,
+  "z_max_<=_800": true,
+  "ok": true
+ },
+ "mass_kg": {
+  "uhmwpe": 452.4,
+  "steel": 0.0,
+  "pu_sealant": 10.242,
+  "total": 462.64,
+  "plugs_excluded": 0.166,
+  "unknown_material_volume_m3": 0.0,
+  "rho_pu": 1150.0,
+  "carryback_t_per_cycle": 0.4,
+  "liner_mass_over_carryback_per_cycle": 1.157,
+  "note": "closed shells only; plugs excluded (embedded in the panel volume)"
+ },
+ "seam_continuity": {
+  "offset_from_edge_mm": 1.0,
+  "spacing_mm": 10.0,
+  "field_corrected": true,
+  "per_seam": [
+   {
+    "seam": "Y1500 FLOOR_L",
+    "a": "FLOOR_R1_L",
+    "b": "FLOOR_R2_L",
+    "samples": 237,
+    "expected_step_down_mm": 1.0,
+    "hits_both": 237,
+    "step_down_mm": [
+     0.8229,
+     0.999,
+     1.1813
+    ],
+    "max_error_mm": 0.1813,
+    "p95_error_mm": 0.1725,
+    "systematic_error_mm": 0.001,
+    "steps_up": 0,
+    "max_dev_from_field_a_mm": 0.1087,
+    "max_dev_from_field_b_mm": 0.1094,
+    "worst_at_xyz_mm": [
+     -764.2,
+     1510.0,
+     0.0
+    ],
+    "status": "PASS"
+   },
+   {
+    "seam": "Y1500 FLOOR_R",
+    "a": "FLOOR_R1_R",
+    "b": "FLOOR_R2_R",
+    "samples": 237,
+    "expected_step_down_mm": 1.0,
+    "hits_both": 237,
+    "step_down_mm": [
+     0.8228,
+     0.9976,
+     1.1813
+    ],
+    "max_error_mm": 0.1813,
+    "p95_error_mm": 0.1725,
+    "systematic_error_mm": 0.0024,
+    "steps_up": 0,
+    "max_dev_from_field_a_mm": 0.1087,
+    "max_dev_from_field_b_mm": 0.1094,
+    "worst_at_xyz_mm": [
+     264.2,
+     1510.0,
+     0.0
+    ],
+    "status": "PASS"
+   },
+   {
+    "seam": "Y1500 SIDE_L",
+    "a": "SIDE_R1_L",
+    "b": "SIDE_R2_L",
+    "samples": 198,
+    "expected_step_down_mm": 1.0,
+    "hits_both": 198,
+    "step_down_mm": [
+     0.8089,
+     1.0011,
+     1.1621
+    ],
+    "max_error_mm": 0.1911,
+    "p95_error_mm": 0.0866,
+    "systematic_error_mm": 0.0011,
+    "steps_up": 0,
+    "max_dev_from_field_a_mm": 0.1573,
+    "max_dev_from_field_b_mm": 0.1116,
+    "worst_at_xyz_mm": [
+     -1150.0,
+     1451.7,
+     538.6
+    ],
+    "status": "PASS"
+   },
+   {
+    "seam": "Y1500 SIDE_R",
+    "a": "SIDE_R1_R",
+    "b": "SIDE_R2_R",
+    "samples": 198,
+    "expected_step_down_mm": 1.0,
+    "hits_both": 198,
+    "step_down_mm": [
+     0.7988,
+     0.9966,
+     1.1615
+    ],
+    "max_error_mm": 0.2012,
+    "p95_error_mm": 0.089,
+    "systematic_error_mm": 0.0034,
+    "steps_up": 0,
+    "max_dev_from_field_a_mm": 0.1409,
+    "max_dev_from_field_b_mm": 0.1472,
+    "worst_at_xyz_mm": [
+     1150.0,
+     1519.1,
+     548.2
+    ],
+    "status": "FAIL (tessellation; mean step OK)"
+   },
+   {
+    "seam": "Y2900 FLOOR_L",
+    "a": "FLOOR_R2_L",
+    "b": "FLOOR_R3_L",
+    "samples": 237,
+    "expected_step_down_mm": 1.0,
+    "hits_both": 237,
+    "step_down_mm": [
+     0.8268,
+     0.9992,
+     1.1728
+    ],
+    "max_error_mm": 0.1732,
+    "p95_error_mm": 0.1664,
+    "systematic_error_mm": 0.0008,
+    "steps_up": 0,
+    "max_dev_from_field_a_mm": 0.1092,
+    "max_dev_from_field_b_mm": 0.1099,
+    "worst_at_xyz_mm": [
+     -835.4,
+     2891.6,
+     0.0
+    ],
+    "status": "PASS"
+   },
+   {
+    "seam": "Y2900 FLOOR_R",
+    "a": "FLOOR_R2_R",
+    "b": "FLOOR_R3_R",
+    "samples": 237,
+    "expected_step_down_mm": 1.0,
+    "hits_both": 237,
+    "step_down_mm": [
+     0.8268,
+     0.9982,
+     1.1728
+    ],
+    "max_error_mm": 0.1732,
+    "p95_error_mm": 0.1664,
+    "systematic_error_mm": 0.0018,
+    "steps_up": 0,
+    "max_dev_from_field_a_mm": 0.1092,
+    "max_dev_from_field_b_mm": 0.1099,
+    "worst_at_xyz_mm": [
+     964.6,
+     2891.6,
+     0.0
+    ],
+    "status": "PASS"
+   },
+   {
+    "seam": "Y2900 SIDE_L",
+    "a": "SIDE_R2_L",
+    "b": "SIDE_R3_L",
+    "samples": 198,
+    "expected_step_down_mm": 1.0,
+    "hits_both": 198,
+    "step_down_mm": [
+     0.8397,
+     0.9991,
+     1.1901
+    ],
+    "max_error_mm": 0.1901,
+    "p95_error_mm": 0.0636,
+    "systematic_error_mm": 0.0009,
+    "steps_up": 0,
+    "max_dev_from_field_a_mm": 0.0955,
+    "max_dev_from_field_b_mm": 0.1326,
+    "worst_at_xyz_mm": [
+     -1150.0,
+     2954.9,
+     488.4
+    ],
+    "status": "PASS"
+   },
+   {
+    "seam": "Y2900 SIDE_R",
+    "a": "SIDE_R2_R",
+    "b": "SIDE_R3_R",
+    "samples": 198,
+    "expected_step_down_mm": 1.0,
+    "hits_both": 198,
+    "step_down_mm": [
+     0.8031,
+     1.0002,
+     1.1851
+    ],
+    "max_error_mm": 0.1969,
+    "p95_error_mm": 0.092,
+    "systematic_error_mm": 0.0002,
+    "steps_up": 0,
+    "max_dev_from_field_a_mm": 0.1355,
+    "max_dev_from_field_b_mm": 0.1219,
+    "worst_at_xyz_mm": [
+     1150.0,
+     2953.3,
+     589.0
+    ],
+    "status": "PASS"
+   },
+   {
+    "seam": "Y4300 FLOOR_L",
+    "a": "FLOOR_R3_L",
+    "b": "FLOOR_R4_L",
+    "samples": 237,
+    "expected_step_down_mm": 1.0,
+    "hits_both": 237,
+    "step_down_mm": [
+     0.906,
+     1.0005,
+     1.0964
+    ],
+    "max_error_mm": 0.0964,
+    "p95_error_mm": 0.086,
+    "systematic_error_mm": 0.0005,
+    "steps_up": 0,
+    "max_dev_from_field_a_mm": 0.1041,
+    "max_dev_from_field_b_mm": 0.1059,
+    "worst_at_xyz_mm": [
+     -126.7,
+     4333.4,
+     0.0
+    ],
+    "status": "PASS"
+   },
+   {
+    "seam": "Y4300 FLOOR_R",
+    "a": "FLOOR_R3_R",
+    "b": "FLOOR_R4_R",
+    "samples": 237,
+    "expected_step_down_mm": 1.0,
+    "hits_both": 237,
+    "step_down_mm": [
+     0.906,
+     1.0001,
+     1.0879
+    ],
+    "max_error_mm": 0.094,
+    "p95_error_mm": 0.0861,
+    "systematic_error_mm": 0.0001,
+    "steps_up": 0,
+    "max_dev_from_field_a_mm": 0.1041,
+    "max_dev_from_field_b_mm": 0.0919,
+    "worst_at_xyz_mm": [
+     126.7,
+     4266.6,
+     0.0
+    ],
+    "status": "PASS"
+   },
+   {
+    "seam": "Y4300 SIDE_L",
+    "a": "SIDE_R3_L",
+    "b": "SIDE_R4_L",
+    "samples": 198,
+    "expected_step_down_mm": 1.0,
+    "hits_both": 198,
+    "step_down_mm": [
+     0.832,
+     1.0002,
+     1.1395
+    ],
+    "max_error_mm": 0.168,
+    "p95_error_mm": 0.0819,
+    "systematic_error_mm": 0.0002,
+    "steps_up": 0,
+    "max_dev_from_field_a_mm": 0.1248,
+    "max_dev_from_field_b_mm": 0.1395,
+    "worst_at_xyz_mm": [
+     -1150.0,
+     4348.3,
+     290.2
+    ],
+    "status": "PASS"
+   },
+   {
+    "seam": "Y4300 SIDE_R",
+    "a": "SIDE_R3_R",
+    "b": "SIDE_R4_R",
+    "samples": 198,
+    "expected_step_down_mm": 1.0,
+    "hits_both": 198,
+    "step_down_mm": [
+     0.8577,
+     1.0046,
+     1.1815
+    ],
+    "max_error_mm": 0.1815,
+    "p95_error_mm": 0.1099,
+    "systematic_error_mm": 0.0046,
+    "steps_up": 0,
+    "max_dev_from_field_a_mm": 0.1656,
+    "max_dev_from_field_b_mm": 0.1358,
+    "worst_at_xyz_mm": [
+     1150.0,
+     4319.1,
+     548.2
+    ],
+    "status": "PASS"
+   },
+   {
+    "seam": "S0 row1",
+    "a": "FLOOR_R1_L",
+    "b": "FLOOR_R1_R",
+    "samples": 123,
+    "expected_step_down_mm": 0.0,
+    "hits_both": 123,
+    "step_down_mm": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "max_error_mm": 0.0,
+    "p95_error_mm": 0.0,
+    "systematic_error_mm": 0.0,
+    "steps_up": null,
+    "max_dev_from_field_a_mm": 0.015,
+    "max_dev_from_field_b_mm": 0.015,
+    "worst_at_xyz_mm": [
+     0.0,
+     210.0,
+     0.0
+    ],
+    "status": "PASS"
+   },
+   {
+    "seam": "S-1000 row1",
+    "a": "SIDE_R1_L",
+    "b": "FLOOR_R1_L",
+    "samples": 123,
+    "expected_step_down_mm": 0.0,
+    "hits_both": 123,
+    "step_down_mm": [
+     0.0359,
+     0.0359,
+     0.0359
+    ],
+    "max_error_mm": 0.0359,
+    "p95_error_mm": 0.0359,
+    "systematic_error_mm": 0.0359,
+    "steps_up": null,
+    "max_dev_from_field_a_mm": 0.0359,
+    "max_dev_from_field_b_mm": 0.0,
+    "worst_at_xyz_mm": [
+     -1000.0,
+     1270.0,
+     0.0
+    ],
+    "status": "PASS"
+   },
+   {
+    "seam": "S1000 row1",
+    "a": "FLOOR_R1_R",
+    "b": "SIDE_R1_R",
+    "samples": 123,
+    "expected_step_down_mm": 0.0,
+    "hits_both": 123,
+    "step_down_mm": [
+     -0.0359,
+     -0.0359,
+     -0.0359
+    ],
+    "max_error_mm": 0.0359,
+    "p95_error_mm": 0.0359,
+    "systematic_error_mm": 0.0359,
+    "steps_up": null,
+    "max_dev_from_field_a_mm": 0.0,
+    "max_dev_from_field_b_mm": 0.0359,
+    "worst_at_xyz_mm": [
+     1000.0,
+     1270.0,
+     0.0
+    ],
+    "status": "PASS"
+   },
+   {
+    "seam": "S0 row2",
+    "a": "FLOOR_R2_L",
+    "b": "FLOOR_R2_R",
+    "samples": 128,
+    "expected_step_down_mm": 0.0,
+    "hits_both": 128,
+    "step_down_mm": [
+     -0.0001,
+     -0.0,
+     0.0
+    ],
+    "max_error_mm": 0.0001,
+    "p95_error_mm": 0.0,
+    "systematic_error_mm": 0.0,
+    "steps_up": null,
+    "max_dev_from_field_a_mm": 0.0174,
+    "max_dev_from_field_b_mm": 0.0174,
+    "worst_at_xyz_mm": [
+     0.0,
+     2200.0,
+     0.0
+    ],
+    "status": "PASS"
+   },
+   {
+    "seam": "S-1000 row2",
+    "a": "SIDE_R2_L",
+    "b": "FLOOR_R2_L",
+    "samples": 128,
+    "expected_step_down_mm": 0.0,
+    "hits_both": 128,
+    "step_down_mm": [
+     0.0362,
+     0.0362,
+     0.0362
+    ],
+    "max_error_mm": 0.0362,
+    "p95_error_mm": 0.0362,
+    "systematic_error_mm": 0.0362,
+    "steps_up": null,
+    "max_dev_from_field_a_mm": 0.0362,
+    "max_dev_from_field_b_mm": 0.0,
+    "worst_at_xyz_mm": [
+     -1000.0,
+     1700.0,
+     0.0
+    ],
+    "status": "PASS"
+   },
+   {
+    "seam": "S1000 row2",
+    "a": "FLOOR_R2_R",
+    "b": "SIDE_R2_R",
+    "samples": 128,
+    "expected_step_down_mm": 0.0,
+    "hits_both": 128,
+    "step_down_mm": [
+     -0.0526,
+     -0.0363,
+     -0.0362
+    ],
+    "max_error_mm": 0.0526,
+    "p95_error_mm": 0.0362,
+    "systematic_error_mm": 0.0363,
+    "steps_up": null,
+    "max_dev_from_field_a_mm": 0.0,
+    "max_dev_from_field_b_mm": 0.0526,
+    "worst_at_xyz_mm": [
+     1000.0,
+     1560.0,
+     0.0
+    ],
+    "status": "PASS"
+   },
+   {
+    "seam": "S0 row3",
+    "a": "FLOOR_R3_L",
+    "b": "FLOOR_R3_R",
+    "samples": 128,
+    "expected_step_down_mm": 0.0,
+    "hits_both": 128,
+    "step_down_mm": [
+     -0.0001,
+     -0.0,
+     0.0
+    ],
+    "max_error_mm": 0.0001,
+    "p95_error_mm": 0.0,
+    "systematic_error_mm": 0.0,
+    "steps_up": null,
+    "max_dev_from_field_a_mm": 0.0198,
+    "max_dev_from_field_b_mm": 0.0198,
+    "worst_at_xyz_mm": [
+     0.0,
+     3600.0,
+     0.0
+    ],
+    "status": "PASS"
+   },
+   {
+    "seam": "S-1000 row3",
+    "a": "SIDE_R3_L",
+    "b": "FLOOR_R3_L",
+    "samples": 128,
+    "expected_step_down_mm": 0.0,
+    "hits_both": 128,
+    "step_down_mm": [
+     0.0364,
+     0.0364,
+     0.0364
+    ],
+    "max_error_mm": 0.0364,
+    "p95_error_mm": 0.0364,
+    "systematic_error_mm": 0.0364,
+    "steps_up": null,
+    "max_dev_from_field_a_mm": 0.0364,
+    "max_dev_from_field_b_mm": 0.0,
+    "worst_at_xyz_mm": [
+     -1000.0,
+     2960.0,
+     0.0
+    ],
+    "status": "PASS"
+   },
+   {
+    "seam": "S1000 row3",
+    "a": "FLOOR_R3_R",
+    "b": "SIDE_R3_R",
+    "samples": 128,
+    "expected_step_down_mm": 0.0,
+    "hits_both": 128,
+    "step_down_mm": [
+     -0.0529,
+     -0.0365,
+     -0.0364
+    ],
+    "max_error_mm": 0.0529,
+    "p95_error_mm": 0.0364,
+    "systematic_error_mm": 0.0365,
+    "steps_up": null,
+    "max_dev_from_field_a_mm": 0.0,
+    "max_dev_from_field_b_mm": 0.0529,
+    "worst_at_xyz_mm": [
+     1000.0,
+     2960.0,
+     0.0
+    ],
+    "status": "PASS"
+   },
+   {
+    "seam": "S0 row4",
+    "a": "FLOOR_R4_L",
+    "b": "FLOOR_R4_R",
+    "samples": 118,
+    "expected_step_down_mm": 0.0,
+    "hits_both": 118,
+    "step_down_mm": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "max_error_mm": 0.0,
+    "p95_error_mm": 0.0,
+    "systematic_error_mm": 0.0,
+    "steps_up": null,
+    "max_dev_from_field_a_mm": 0.0209,
+    "max_dev_from_field_b_mm": 0.0209,
+    "worst_at_xyz_mm": [
+     0.0,
+     4360.0,
+     0.0
+    ],
+    "status": "PASS"
+   },
+   {
+    "seam": "S-1000 row4",
+    "a": "SIDE_R4_L",
+    "b": "FLOOR_R4_L",
+    "samples": 118,
+    "expected_step_down_mm": 0.0,
+    "hits_both": 118,
+    "step_down_mm": [
+     0.0366,
+     0.0366,
+     0.0366
+    ],
+    "max_error_mm": 0.0366,
+    "p95_error_mm": 0.0366,
+    "systematic_error_mm": 0.0366,
+    "steps_up": null,
+    "max_dev_from_field_a_mm": 0.0366,
+    "max_dev_from_field_b_mm": 0.0,
+    "worst_at_xyz_mm": [
+     -1000.0,
+     4420.0,
+     0.0
+    ],
+    "status": "PASS"
+   },
+   {
+    "seam": "S1000 row4",
+    "a": "FLOOR_R4_R",
+    "b": "SIDE_R4_R",
+    "samples": 118,
+    "expected_step_down_mm": 0.0,
+    "hits_both": 118,
+    "step_down_mm": [
+     -0.0531,
+     -0.0368,
+     -0.0366
+    ],
+    "max_error_mm": 0.0531,
+    "p95_error_mm": 0.0366,
+    "systematic_error_mm": 0.0368,
+    "steps_up": null,
+    "max_dev_from_field_a_mm": 0.0,
+    "max_dev_from_field_b_mm": 0.0531,
+    "worst_at_xyz_mm": [
+     1000.0,
+     4360.0,
+     0.0
+    ],
+    "status": "PASS"
+   },
+   {
+    "seam": "Yfront FLOOR_L",
+    "a": "FRONT_COVE",
+    "b": "FLOOR_R1_L",
+    "samples": 99,
+    "expected_step_down_mm": 1.0,
+    "hits_both": 99,
+    "step_down_mm": [
+     1.0352,
+     1.036,
+     1.0376
+    ],
+    "max_error_mm": 0.0376,
+    "p95_error_mm": 0.0376,
+    "systematic_error_mm": 0.036,
+    "steps_up": 0,
+    "max_dev_from_field_a_mm": 0.0357,
+    "max_dev_from_field_b_mm": 0.0019,
+    "worst_at_xyz_mm": [
+     -660.0,
+     150.0,
+     0.0
+    ],
+    "status": "PASS"
+   },
+   {
+    "seam": "Yfront FLOOR_R",
+    "a": "FRONT_COVE",
+    "b": "FLOOR_R1_R",
+    "samples": 99,
+    "expected_step_down_mm": 1.0,
+    "hits_both": 99,
+    "step_down_mm": [
+     1.0352,
+     1.036,
+     1.0376
+    ],
+    "max_error_mm": 0.0376,
+    "p95_error_mm": 0.0376,
+    "systematic_error_mm": 0.036,
+    "steps_up": 0,
+    "max_dev_from_field_a_mm": 0.0357,
+    "max_dev_from_field_b_mm": 0.0019,
+    "worst_at_xyz_mm": [
+     660.0,
+     150.0,
+     0.0
+    ],
+    "status": "PASS"
+   },
+   {
+    "seam": "Yfront SIDE_L",
+    "a": "FRONT_COVE",
+    "b": "SIDE_R1_L",
+    "samples": 87,
+    "expected_step_down_mm": 1.0,
+    "hits_both": 87,
+    "step_down_mm": [
+     1.0356,
+     1.0371,
+     1.0416
+    ],
+    "max_error_mm": 0.0416,
+    "p95_error_mm": 0.0415,
+    "systematic_error_mm": 0.0371,
+    "steps_up": 0,
+    "max_dev_from_field_a_mm": 0.0434,
+    "max_dev_from_field_b_mm": 0.0045,
+    "worst_at_xyz_mm": [
+     -1054.3,
+     150.0,
+     10.2
+    ],
+    "status": "PASS"
+   },
+   {
+    "seam": "Yfront SIDE_R",
+    "a": "FRONT_COVE",
+    "b": "SIDE_R1_R",
+    "samples": 87,
+    "expected_step_down_mm": 1.0,
+    "hits_both": 87,
+    "step_down_mm": [
+     1.0166,
+     1.0353,
+     1.0376
+    ],
+    "max_error_mm": 0.0376,
+    "p95_error_mm": 0.0373,
+    "systematic_error_mm": 0.0353,
+    "steps_up": 0,
+    "max_dev_from_field_a_mm": 0.0371,
+    "max_dev_from_field_b_mm": 0.0202,
+    "worst_at_xyz_mm": [
+     1150.0,
+     150.0,
+     694.4
+    ],
+    "status": "PASS"
+   },
+   {
+    "seam": "Head bottom",
+    "a": "FRONT_HEAD",
+    "b": "FRONT_COVE",
+    "samples": 199,
+    "expected_step_down_mm": 0.0,
+    "hits_both": 199,
+    "step_down_mm": [
+     -0.0381,
+     -0.0363,
+     -0.0356
+    ],
+    "max_error_mm": 0.0381,
+    "p95_error_mm": 0.0381,
+    "systematic_error_mm": 0.0363,
+    "steps_up": null,
+    "max_dev_from_field_a_mm": 0.0024,
+    "max_dev_from_field_b_mm": 0.0357,
+    "worst_at_xyz_mm": [
+     -950.0,
+     0.0,
+     150.0
+    ],
+    "status": "PASS"
+   },
+   {
+    "seam": "Head side L",
+    "a": "FRONT_HEAD",
+    "b": "FRONT_COVE",
+    "samples": 64,
+    "expected_step_down_mm": 0.0,
+    "hits_both": 64,
+    "step_down_mm": [
+     -0.0357,
+     -0.0356,
+     -0.0287
+    ],
+    "max_error_mm": 0.0357,
+    "p95_error_mm": 0.0357,
+    "systematic_error_mm": 0.0356,
+    "steps_up": null,
+    "max_dev_from_field_a_mm": 0.0,
+    "max_dev_from_field_b_mm": 0.0357,
+    "worst_at_xyz_mm": [
+     -1000.0,
+     0.0,
+     290.0
+    ],
+    "status": "PASS"
+   },
+   {
+    "seam": "Head side R",
+    "a": "FRONT_HEAD",
+    "b": "FRONT_COVE",
+    "samples": 64,
+    "expected_step_down_mm": 0.0,
+    "hits_both": 64,
+    "step_down_mm": [
+     -0.0357,
+     -0.0357,
+     -0.0357
+    ],
+    "max_error_mm": 0.0357,
+    "p95_error_mm": 0.0357,
+    "systematic_error_mm": 0.0357,
+    "steps_up": null,
+    "max_dev_from_field_a_mm": 0.0,
+    "max_dev_from_field_b_mm": 0.0357,
+    "worst_at_xyz_mm": [
+     1000.0,
+     0.0,
+     300.0
+    ],
+    "status": "PASS"
+   }
+  ],
+  "suture_curve_used": true,
+  "seam_step_mm": 1.0,
+  "tolerance_mm": 0.2,
+  "seams_tested": 31,
+  "seams_total": 31,
+  "max_error_mm": 0.2012,
+  "pass": false
+ },
+ "seam_continuity_interior": {
+  "offset_from_edge_mm": 4.0,
+  "spacing_mm": 10.0,
+  "field_corrected": true,
+  "per_seam": [
+   {
+    "seam": "Y1500 FLOOR_L",
+    "a": "FLOOR_R1_L",
+    "b": "FLOOR_R2_L",
+    "samples": 237,
+    "expected_step_down_mm": 1.0,
+    "hits_both": 237,
+    "step_down_mm": [
+     0.7264,
+     0.9975,
+     1.2407
+    ],
+    "max_error_mm": 0.2736,
+    "p95_error_mm": 0.2292,
+    "systematic_error_mm": 0.0025,
+    "steps_up": 0,
+    "max_dev_from_field_a_mm": 0.1643,
+    "max_dev_from_field_b_mm": 0.2038,
+    "worst_at_xyz_mm": [
+     -864.6,
+     1491.6,
+     0.0
+    ],
+    "status": "FAIL (tessellation; mean step OK)"
+   },
+   {
+    "seam": "Y1500 FLOOR_R",
+    "a": "FLOOR_R1_R",
+    "b": "FLOOR_R2_R",
+    "samples": 237,
+    "expected_step_down_mm": 1.0,
+    "hits_both": 237,
+    "step_down_mm": [
+     0.7264,
+     0.9936,
+     1.2407
+    ],
+    "max_error_mm": 0.2736,
+    "p95_error_mm": 0.2292,
+    "systematic_error_mm": 0.0064,
+    "steps_up": 0,
+    "max_dev_from_field_a_mm": 0.1628,
+    "max_dev_from_field_b_mm": 0.2038,
+    "worst_at_xyz_mm": [
+     935.4,
+     1491.6,
+     0.0
+    ],
+    "status": "FAIL (tessellation; mean step OK)"
+   },
+   {
+    "seam": "Y1500 SIDE_L",
+    "a": "SIDE_R1_L",
+    "b": "SIDE_R2_L",
+    "samples": 198,
+    "expected_step_down_mm": 1.0,
+    "hits_both": 198,
+    "step_down_mm": [
+     0.6727,
+     1.0052,
+     1.3934
+    ],
+    "max_error_mm": 0.3934,
+    "p95_error_mm": 0.131,
+    "systematic_error_mm": 0.0052,
+    "steps_up": 0,
+    "max_dev_from_field_a_mm": 0.2397,
+    "max_dev_from_field_b_mm": 0.2206,
+    "worst_at_xyz_mm": [
+     -1150.0,
+     1512.5,
+     650.4
+    ],
+    "status": "FAIL (tessellation; mean step OK)"
+   },
+   {
+    "seam": "Y1500 SIDE_R",
+    "a": "SIDE_R1_R",
+    "b": "SIDE_R2_R",
+    "samples": 198,
+    "expected_step_down_mm": 1.0,
+    "hits_both": 198,
+    "step_down_mm": [
+     0.667,
+     0.9921,
+     1.2461
+    ],
+    "max_error_mm": 0.333,
+    "p95_error_mm": 0.1325,
+    "systematic_error_mm": 0.0079,
+    "steps_up": 0,
+    "max_dev_from_field_a_mm": 0.1548,
+    "max_dev_from_field_b_mm": 0.2178,
+    "worst_at_xyz_mm": [
+     1150.0,
+     1546.6,
+     538.4
+    ],
+    "status": "FAIL (tessellation; mean step OK)"
+   },
+   {
+    "seam": "Y2900 FLOOR_L",
+    "a": "FLOOR_R2_L",
+    "b": "FLOOR_R3_L",
+    "samples": 237,
+    "expected_step_down_mm": 1.0,
+    "hits_both": 237,
+    "step_down_mm": [
+     0.642,
+     0.999,
+     1.3348
+    ],
+    "max_error_mm": 0.358,
+    "p95_error_mm": 0.3156,
+    "systematic_error_mm": 0.001,
+    "steps_up": 0,
+    "max_dev_from_field_a_mm": 0.2097,
+    "max_dev_from_field_b_mm": 0.211,
+    "worst_at_xyz_mm": [
+     -235.4,
+     2891.6,
+     0.0
+    ],
+    "status": "FAIL (tessellation; mean step OK)"
+   },
+   {
+    "seam": "Y2900 FLOOR_R",
+    "a": "FLOOR_R2_R",
+    "b": "FLOOR_R3_R",
+    "samples": 237,
+    "expected_step_down_mm": 1.0,
+    "hits_both": 237,
+    "step_down_mm": [
+     0.642,
+     0.9967,
+     1.3348
+    ],
+    "max_error_mm": 0.358,
+    "p95_error_mm": 0.3156,
+    "systematic_error_mm": 0.0033,
+    "steps_up": 0,
+    "max_dev_from_field_a_mm": 0.2097,
+    "max_dev_from_field_b_mm": 0.211,
+    "worst_at_xyz_mm": [
+     964.6,
+     2891.6,
+     0.0
+    ],
+    "status": "FAIL (tessellation; mean step OK)"
+   },
+   {
+    "seam": "Y2900 SIDE_L",
+    "a": "SIDE_R2_L",
+    "b": "SIDE_R3_L",
+    "samples": 198,
+    "expected_step_down_mm": 1.0,
+    "hits_both": 198,
+    "step_down_mm": [
+     0.7215,
+     1.0007,
+     1.1964
+    ],
+    "max_error_mm": 0.2785,
+    "p95_error_mm": 0.105,
+    "systematic_error_mm": 0.0007,
+    "steps_up": 0,
+    "max_dev_from_field_a_mm": 0.1909,
+    "max_dev_from_field_b_mm": 0.1772,
+    "worst_at_xyz_mm": [
+     -1150.0,
+     2843.6,
+     387.7
+    ],
+    "status": "FAIL (tessellation; mean step OK)"
+   },
+   {
+    "seam": "Y2900 SIDE_R",
+    "a": "SIDE_R2_R",
+    "b": "SIDE_R3_R",
+    "samples": 198,
+    "expected_step_down_mm": 1.0,
+    "hits_both": 198,
+    "step_down_mm": [
+     0.7166,
+     0.9989,
+     1.256
+    ],
+    "max_error_mm": 0.2834,
+    "p95_error_mm": 0.1197,
+    "systematic_error_mm": 0.0011,
+    "steps_up": 0,
+    "max_dev_from_field_a_mm": 0.1844,
+    "max_dev_from_field_b_mm": 0.1699,
+    "worst_at_xyz_mm": [
+     1150.0,
+     2944.9,
+     590.4
+    ],
+    "status": "FAIL (tessellation; mean step OK)"
+   },
+   {
+    "seam": "Y4300 FLOOR_L",
+    "a": "FLOOR_R3_L",
+    "b": "FLOOR_R4_L",
+    "samples": 237,
+    "expected_step_down_mm": 1.0,
+    "hits_both": 237,
+    "step_down_mm": [
+     0.7868,
+     1.0005,
+     1.2238
+    ],
+    "max_error_mm": 0.2238,
+    "p95_error_mm": 0.1988,
+    "systematic_error_mm": 0.0005,
+    "steps_up": 0,
+    "max_dev_from_field_a_mm": 0.2084,
+    "max_dev_from_field_b_mm": 0.2175,
+    "worst_at_xyz_mm": [
+     -726.7,
+     4333.4,
+     0.0
+    ],
+    "status": "FAIL (tessellation; mean step OK)"
+   },
+   {
+    "seam": "Y4300 FLOOR_R",
+    "a": "FLOOR_R3_R",
+    "b": "FLOOR_R4_R",
+    "samples": 237,
+    "expected_step_down_mm": 1.0,
+    "hits_both": 237,
+    "step_down_mm": [
+     0.7868,
+     0.9981,
+     1.2083
+    ],
+    "max_error_mm": 0.2132,
+    "p95_error_mm": 0.1965,
+    "systematic_error_mm": 0.0019,
+    "steps_up": 0,
+    "max_dev_from_field_a_mm": 0.2084,
+    "max_dev_from_field_b_mm": 0.1731,
+    "worst_at_xyz_mm": [
+     573.3,
+     4266.6,
+     0.0
+    ],
+    "status": "FAIL (tessellation; mean step OK)"
+   },
+   {
+    "seam": "Y4300 SIDE_L",
+    "a": "SIDE_R3_L",
+    "b": "SIDE_R4_L",
+    "samples": 198,
+    "expected_step_down_mm": 1.0,
+    "hits_both": 198,
+    "step_down_mm": [
+     0.6739,
+     1.0028,
+     1.1814
+    ],
+    "max_error_mm": 0.3261,
+    "p95_error_mm": 0.1343,
+    "systematic_error_mm": 0.0028,
+    "steps_up": 0,
+    "max_dev_from_field_a_mm": 0.1972,
+    "max_dev_from_field_b_mm": 0.178,
+    "worst_at_xyz_mm": [
+     -1150.0,
+     4289.2,
+     550.3
+    ],
+    "status": "FAIL (tessellation; mean step OK)"
+   },
+   {
+    "seam": "Y4300 SIDE_R",
+    "a": "SIDE_R3_R",
+    "b": "SIDE_R4_R",
+    "samples": 198,
+    "expected_step_down_mm": 1.0,
+    "hits_both": 198,
+    "step_down_mm": [
+     0.7742,
+     1.0032,
+     1.326
+    ],
+    "max_error_mm": 0.326,
+    "p95_error_mm": 0.1513,
+    "systematic_error_mm": 0.0032,
+    "steps_up": 0,
+    "max_dev_from_field_a_mm": 0.2084,
+    "max_dev_from_field_b_mm": 0.1911,
+    "worst_at_xyz_mm": [
+     1150.0,
+     4346.6,
+     538.4
+    ],
+    "status": "FAIL (tessellation; mean step OK)"
+   },
+   {
+    "seam": "S0 row1",
+    "a": "FLOOR_R1_L",
+    "b": "FLOOR_R1_R",
+    "samples": 123,
+    "expected_step_down_mm": 0.0,
+    "hits_both": 123,
+    "step_down_mm": [
+     -0.0057,
+     -0.0003,
+     0.0
+    ],
+    "max_error_mm": 0.0057,
+    "p95_error_mm": 0.0009,
+    "systematic_error_mm": 0.0003,
+    "steps_up": null,
+    "max_dev_from_field_a_mm": 0.0145,
+    "max_dev_from_field_b_mm": 0.0135,
+    "worst_at_xyz_mm": [
+     0.0,
+     260.0,
+     0.0
+    ],
+    "status": "PASS"
+   },
+   {
+    "seam": "S-1000 row1",
+    "a": "SIDE_R1_L",
+    "b": "FLOOR_R1_L",
+    "samples": 123,
+    "expected_step_down_mm": 0.0,
+    "hits_both": 123,
+    "step_down_mm": [
+     0.1034,
+     0.1035,
+     0.1035
+    ],
+    "max_error_mm": 0.1035,
+    "p95_error_mm": 0.1035,
+    "systematic_error_mm": 0.1035,
+    "steps_up": null,
+    "max_dev_from_field_a_mm": 0.1035,
+    "max_dev_from_field_b_mm": 0.0,
+    "worst_at_xyz_mm": [
+     -1000.0,
+     1210.0,
+     0.1
+    ],
+    "status": "PASS"
+   },
+   {
+    "seam": "S1000 row1",
+    "a": "FLOOR_R1_R",
+    "b": "SIDE_R1_R",
+    "samples": 123,
+    "expected_step_down_mm": 0.0,
+    "hits_both": 123,
+    "step_down_mm": [
+     -0.1035,
+     -0.1035,
+     -0.1034
+    ],
+    "max_error_mm": 0.1035,
+    "p95_error_mm": 0.1035,
+    "systematic_error_mm": 0.1035,
+    "steps_up": null,
+    "max_dev_from_field_a_mm": 0.0,
+    "max_dev_from_field_b_mm": 0.1035,
+    "worst_at_xyz_mm": [
+     1000.0,
+     1210.0,
+     0.1
+    ],
+    "status": "PASS"
+   },
+   {
+    "seam": "S0 row2",
+    "a": "FLOOR_R2_L",
+    "b": "FLOOR_R2_R",
+    "samples": 128,
+    "expected_step_down_mm": 0.0,
+    "hits_both": 128,
+    "step_down_mm": [
+     -0.0001,
+     -0.0001,
+     0.0
+    ],
+    "max_error_mm": 0.0001,
+    "p95_error_mm": 0.0001,
+    "systematic_error_mm": 0.0001,
+    "steps_up": null,
+    "max_dev_from_field_a_mm": 0.0133,
+    "max_dev_from_field_b_mm": 0.0132,
+    "worst_at_xyz_mm": [
+     0.0,
+     2820.0,
+     0.0
+    ],
+    "status": "PASS"
+   },
+   {
+    "seam": "S-1000 row2",
+    "a": "SIDE_R2_L",
+    "b": "FLOOR_R2_L",
+    "samples": 128,
+    "expected_step_down_mm": 0.0,
+    "hits_both": 128,
+    "step_down_mm": [
+     0.1041,
+     0.1041,
+     0.1041
+    ],
+    "max_error_mm": 0.1041,
+    "p95_error_mm": 0.1041,
+    "systematic_error_mm": 0.1041,
+    "steps_up": null,
+    "max_dev_from_field_a_mm": 0.1041,
+    "max_dev_from_field_b_mm": 0.0,
+    "worst_at_xyz_mm": [
+     -1000.0,
+     1720.0,
+     0.1
+    ],
+    "status": "PASS"
+   },
+   {
+    "seam": "S1000 row2",
+    "a": "FLOOR_R2_R",
+    "b": "SIDE_R2_R",
+    "samples": 128,
+    "expected_step_down_mm": 0.0,
+    "hits_both": 128,
+    "step_down_mm": [
+     -0.1747,
+     -0.1047,
+     -0.1041
+    ],
+    "max_error_mm": 0.1747,
+    "p95_error_mm": 0.1041,
+    "systematic_error_mm": 0.1047,
+    "steps_up": null,
+    "max_dev_from_field_a_mm": 0.0,
+    "max_dev_from_field_b_mm": 0.1747,
+    "worst_at_xyz_mm": [
+     1000.0,
+     1560.0,
+     0.1
+    ],
+    "status": "PASS"
+   },
+   {
+    "seam": "S0 row3",
+    "a": "FLOOR_R3_L",
+    "b": "FLOOR_R3_R",
+    "samples": 128,
+    "expected_step_down_mm": 0.0,
+    "hits_both": 128,
+    "step_down_mm": [
+     -0.0001,
+     -0.0001,
+     0.0
+    ],
+    "max_error_mm": 0.0001,
+    "p95_error_mm": 0.0001,
+    "systematic_error_mm": 0.0001,
+    "steps_up": null,
+    "max_dev_from_field_a_mm": 0.0111,
+    "max_dev_from_field_b_mm": 0.011,
+    "worst_at_xyz_mm": [
+     0.0,
+     4180.0,
+     0.0
+    ],
+    "status": "PASS"
+   },
+   {
+    "seam": "S-1000 row3",
+    "a": "SIDE_R3_L",
+    "b": "FLOOR_R3_L",
+    "samples": 128,
+    "expected_step_down_mm": 0.0,
+    "hits_both": 128,
+    "step_down_mm": [
+     0.1048,
+     0.1048,
+     0.1048
+    ],
+    "max_error_mm": 0.1048,
+    "p95_error_mm": 0.1048,
+    "systematic_error_mm": 0.1048,
+    "steps_up": null,
+    "max_dev_from_field_a_mm": 0.1048,
+    "max_dev_from_field_b_mm": 0.0,
+    "worst_at_xyz_mm": [
+     -1000.0,
+     3250.0,
+     0.1
+    ],
+    "status": "PASS"
+   },
+   {
+    "seam": "S1000 row3",
+    "a": "FLOOR_R3_R",
+    "b": "SIDE_R3_R",
+    "samples": 128,
+    "expected_step_down_mm": 0.0,
+    "hits_both": 128,
+    "step_down_mm": [
+     -0.1759,
+     -0.1054,
+     -0.1048
+    ],
+    "max_error_mm": 0.1759,
+    "p95_error_mm": 0.1048,
+    "systematic_error_mm": 0.1054,
+    "steps_up": null,
+    "max_dev_from_field_a_mm": 0.0,
+    "max_dev_from_field_b_mm": 0.1759,
+    "worst_at_xyz_mm": [
+     1000.0,
+     2960.0,
+     0.1
+    ],
+    "status": "PASS"
+   },
+   {
+    "seam": "S0 row4",
+    "a": "FLOOR_R4_L",
+    "b": "FLOOR_R4_R",
+    "samples": 118,
+    "expected_step_down_mm": 0.0,
+    "hits_both": 118,
+    "step_down_mm": [
+     -0.0001,
+     -0.0001,
+     0.0
+    ],
+    "max_error_mm": 0.0001,
+    "p95_error_mm": 0.0001,
+    "systematic_error_mm": 0.0001,
+    "steps_up": null,
+    "max_dev_from_field_a_mm": 0.0097,
+    "max_dev_from_field_b_mm": 0.0097,
+    "worst_at_xyz_mm": [
+     0.0,
+     4400.0,
+     0.0
+    ],
+    "status": "PASS"
+   },
+   {
+    "seam": "S-1000 row4",
+    "a": "SIDE_R4_L",
+    "b": "FLOOR_R4_L",
+    "samples": 118,
+    "expected_step_down_mm": 0.0,
+    "hits_both": 118,
+    "step_down_mm": [
+     0.1055,
+     0.1055,
+     0.1055
+    ],
+    "max_error_mm": 0.1055,
+    "p95_error_mm": 0.1055,
+    "systematic_error_mm": 0.1055,
+    "steps_up": null,
+    "max_dev_from_field_a_mm": 0.1055,
+    "max_dev_from_field_b_mm": 0.0,
+    "worst_at_xyz_mm": [
+     -1000.0,
+     4720.0,
+     0.1
+    ],
+    "status": "PASS"
+   },
+   {
+    "seam": "S1000 row4",
+    "a": "FLOOR_R4_R",
+    "b": "SIDE_R4_R",
+    "samples": 118,
+    "expected_step_down_mm": 0.0,
+    "hits_both": 118,
+    "step_down_mm": [
+     -0.1769,
+     -0.1061,
+     -0.1055
+    ],
+    "max_error_mm": 0.1769,
+    "p95_error_mm": 0.1055,
+    "systematic_error_mm": 0.1061,
+    "steps_up": null,
+    "max_dev_from_field_a_mm": 0.0,
+    "max_dev_from_field_b_mm": 0.1769,
+    "worst_at_xyz_mm": [
+     1000.0,
+     4360.0,
+     0.1
+    ],
+    "status": "PASS"
+   },
+   {
+    "seam": "Yfront FLOOR_L",
+    "a": "FRONT_COVE",
+    "b": "FLOOR_R1_L",
+    "samples": 99,
+    "expected_step_down_mm": 1.0,
+    "hits_both": 99,
+    "step_down_mm": [
+     1.1023,
+     1.1027,
+     1.1031
+    ],
+    "max_error_mm": 0.1031,
+    "p95_error_mm": 0.1031,
+    "systematic_error_mm": 0.1027,
+    "steps_up": 0,
+    "max_dev_from_field_a_mm": 0.1028,
+    "max_dev_from_field_b_mm": 0.0004,
+    "worst_at_xyz_mm": [
+     -770.0,
+     150.0,
+     0.1
+    ],
+    "status": "PASS"
+   },
+   {
+    "seam": "Yfront FLOOR_R",
+    "a": "FRONT_COVE",
+    "b": "FLOOR_R1_R",
+    "samples": 99,
+    "expected_step_down_mm": 1.0,
+    "hits_both": 99,
+    "step_down_mm": [
+     1.1023,
+     1.1027,
+     1.1031
+    ],
+    "max_error_mm": 0.1031,
+    "p95_error_mm": 0.1031,
+    "systematic_error_mm": 0.1027,
+    "steps_up": 0,
+    "max_dev_from_field_a_mm": 0.1028,
+    "max_dev_from_field_b_mm": 0.0004,
+    "worst_at_xyz_mm": [
+     570.0,
+     150.0,
+     0.1
+    ],
+    "status": "PASS"
+   },
+   {
+    "seam": "Yfront SIDE_L",
+    "a": "FRONT_COVE",
+    "b": "SIDE_R1_L",
+    "samples": 87,
+    "expected_step_down_mm": 1.0,
+    "hits_both": 87,
+    "step_down_mm": [
+     1.1021,
+     1.1084,
+     1.1301
+    ],
+    "max_error_mm": 0.1301,
+    "p95_error_mm": 0.1284,
+    "systematic_error_mm": 0.1084,
+    "steps_up": 0,
+    "max_dev_from_field_a_mm": 0.1312,
+    "max_dev_from_field_b_mm": 0.0137,
+    "worst_at_xyz_mm": [
+     -1133.9,
+     150.0,
+     82.6
+    ],
+    "status": "PASS"
+   },
+   {
+    "seam": "Yfront SIDE_R",
+    "a": "FRONT_COVE",
+    "b": "SIDE_R1_R",
+    "samples": 87,
+    "expected_step_down_mm": 1.0,
+    "hits_both": 87,
+    "step_down_mm": [
+     1.0485,
+     1.1003,
+     1.1036
+    ],
+    "max_error_mm": 0.1036,
+    "p95_error_mm": 0.1032,
+    "systematic_error_mm": 0.1003,
+    "steps_up": 0,
+    "max_dev_from_field_a_mm": 0.1038,
+    "max_dev_from_field_b_mm": 0.055,
+    "worst_at_xyz_mm": [
+     1149.9,
+     150.0,
+     474.4
+    ],
+    "status": "PASS"
+   },
+   {
+    "seam": "Head bottom",
+    "a": "FRONT_HEAD",
+    "b": "FRONT_COVE",
+    "samples": 199,
+    "expected_step_down_mm": 0.0,
+    "hits_both": 199,
+    "step_down_mm": [
+     -0.1033,
+     -0.1028,
+     -0.1019
+    ],
+    "max_error_mm": 0.1033,
+    "p95_error_mm": 0.1033,
+    "systematic_error_mm": 0.1028,
+    "steps_up": null,
+    "max_dev_from_field_a_mm": 0.0008,
+    "max_dev_from_field_b_mm": 0.1028,
+    "worst_at_xyz_mm": [
+     -570.0,
+     0.1,
+     150.0
+    ],
+    "status": "PASS"
+   },
+   {
+    "seam": "Head side L",
+    "a": "FRONT_HEAD",
+    "b": "FRONT_COVE",
+    "samples": 64,
+    "expected_step_down_mm": 0.0,
+    "hits_both": 64,
+    "step_down_mm": [
+     -0.1028,
+     -0.1024,
+     -0.0804
+    ],
+    "max_error_mm": 0.1028,
+    "p95_error_mm": 0.1028,
+    "systematic_error_mm": 0.1024,
+    "steps_up": null,
+    "max_dev_from_field_a_mm": 0.0,
+    "max_dev_from_field_b_mm": 0.1028,
+    "worst_at_xyz_mm": [
+     -1000.0,
+     0.1,
+     180.0
+    ],
+    "status": "PASS"
+   },
+   {
+    "seam": "Head side R",
+    "a": "FRONT_HEAD",
+    "b": "FRONT_COVE",
+    "samples": 64,
+    "expected_step_down_mm": 0.0,
+    "hits_both": 64,
+    "step_down_mm": [
+     -0.1028,
+     -0.1028,
+     -0.1028
+    ],
+    "max_error_mm": 0.1028,
+    "p95_error_mm": 0.1028,
+    "systematic_error_mm": 0.1028,
+    "steps_up": null,
+    "max_dev_from_field_a_mm": 0.0,
+    "max_dev_from_field_b_mm": 0.1028,
+    "worst_at_xyz_mm": [
+     1000.0,
+     0.1,
+     300.0
+    ],
+    "status": "PASS"
+   }
+  ],
+  "suture_curve_used": true,
+  "seam_step_mm": 1.0,
+  "tolerance_mm": 0.2,
+  "seams_tested": 31,
+  "seams_total": 31,
+  "max_error_mm": 0.3934,
+  "pass": false
+ },
+ "plugs": {
+  "count": 104,
+  "per_plug": [
+   {
+    "object": "PLUG_FRONT_HEAD_091",
+    "shell": 0,
+    "patch": "head",
+    "top_centre_mm": [
+     -900.0,
+     0.05,
+     400.0
+    ],
+    "nearest_surface_dist_mm": 0.05,
+    "signed_mm": 0.05,
+    "analytic_offset_mm": 0.05
+   },
+   {
+    "object": "PLUG_FRONT_HEAD_092",
+    "shell": 0,
+    "patch": "head",
+    "top_centre_mm": [
+     -900.0,
+     0.05,
+     650.0
+    ],
+    "nearest_surface_dist_mm": 0.05,
+    "signed_mm": 0.05,
+    "analytic_offset_mm": 0.05
+   },
+   {
+    "object": "PLUG_FRONT_HEAD_093",
+    "shell": 0,
+    "patch": "head",
+    "top_centre_mm": [
+     -600.0,
+     0.05,
+     400.0
+    ],
+    "nearest_surface_dist_mm": 0.05,
+    "signed_mm": 0.05,
+    "analytic_offset_mm": 0.05
+   },
+   {
+    "object": "PLUG_FRONT_HEAD_094",
+    "shell": 0,
+    "patch": "head",
+    "top_centre_mm": [
+     -600.0,
+     0.05,
+     650.0
+    ],
+    "nearest_surface_dist_mm": 0.05,
+    "signed_mm": 0.05,
+    "analytic_offset_mm": 0.05
+   },
+   {
+    "object": "PLUG_FRONT_HEAD_095",
+    "shell": 0,
+    "patch": "head",
+    "top_centre_mm": [
+     -300.0,
+     0.05,
+     400.0
+    ],
+    "nearest_surface_dist_mm": 0.05,
+    "signed_mm": 0.05,
+    "analytic_offset_mm": 0.05
+   },
+   {
+    "object": "PLUG_FRONT_HEAD_096",
+    "shell": 0,
+    "patch": "head",
+    "top_centre_mm": [
+     -300.0,
+     0.05,
+     650.0
+    ],
+    "nearest_surface_dist_mm": 0.05,
+    "signed_mm": 0.05,
+    "analytic_offset_mm": 0.05
+   },
+   {
+    "object": "PLUG_FRONT_HEAD_097",
+    "shell": 0,
+    "patch": "head",
+    "top_centre_mm": [
+     0.0,
+     0.05,
+     400.0
+    ],
+    "nearest_surface_dist_mm": 0.05,
+    "signed_mm": 0.05,
+    "analytic_offset_mm": 0.05
+   },
+   {
+    "object": "PLUG_FRONT_HEAD_098",
+    "shell": 0,
+    "patch": "head",
+    "top_centre_mm": [
+     -0.0,
+     0.05,
+     650.0
+    ],
+    "nearest_surface_dist_mm": 0.05,
+    "signed_mm": 0.05,
+    "analytic_offset_mm": 0.05
+   },
+   {
+    "object": "PLUG_FRONT_HEAD_099",
+    "shell": 0,
+    "patch": "head",
+    "top_centre_mm": [
+     300.0,
+     0.05,
+     400.0
+    ],
+    "nearest_surface_dist_mm": 0.05,
+    "signed_mm": 0.05,
+    "analytic_offset_mm": 0.05
+   },
+   {
+    "object": "PLUG_FRONT_HEAD_100",
+    "shell": 0,
+    "patch": "head",
+    "top_centre_mm": [
+     300.0,
+     0.05,
+     650.0
+    ],
+    "nearest_surface_dist_mm": 0.05,
+    "signed_mm": 0.05,
+    "analytic_offset_mm": 0.05
+   },
+   {
+    "object": "PLUG_FRONT_HEAD_101",
+    "shell": 0,
+    "patch": "head",
+    "top_centre_mm": [
+     600.0,
+     0.05,
+     400.0
+    ],
+    "nearest_surface_dist_mm": 0.05,
+    "signed_mm": 0.05,
+    "analytic_offset_mm": 0.05
+   },
+   {
+    "object": "PLUG_FRONT_HEAD_102",
+    "shell": 0,
+    "patch": "head",
+    "top_centre_mm": [
+     600.0,
+     0.05,
+     650.0
+    ],
+    "nearest_surface_dist_mm": 0.05,
+    "signed_mm": 0.05,
+    "analytic_offset_mm": 0.05
+   },
+   {
+    "object": "PLUG_FRONT_HEAD_103",
+    "shell": 0,
+    "patch": "head",
+    "top_centre_mm": [
+     900.0,
+     0.05,
+     400.0
+    ],
+    "nearest_surface_dist_mm": 0.05,
+    "signed_mm": 0.05,
+    "analytic_offset_mm": 0.05
+   },
+   {
+    "object": "PLUG_FRONT_HEAD_104",
+    "shell": 0,
+    "patch": "head",
+    "top_centre_mm": [
+     900.0,
+     0.05,
+     650.0
+    ],
+    "nearest_surface_dist_mm": 0.05,
+    "signed_mm": 0.05,
+    "analytic_offset_mm": 0.05
+   },
+   {
+    "object": "PLUG_FLOOR_R4_L_012",
+    "shell": 0,
+    "patch": "floor",
+    "top_centre_mm": [
+     -800.019,
+     4440.0,
+     -1.465
+    ],
+    "nearest_surface_dist_mm": 0.0358,
+    "signed_mm": 0.0357,
+    "analytic_offset_mm": 0.0346
+   },
+   {
+    "object": "PLUG_FLOOR_R4_L_042",
+    "shell": 0,
+    "patch": "floor",
+    "top_centre_mm": [
+     -200.019,
+     4440.0,
+     -1.465
+    ],
+    "nearest_surface_dist_mm": 0.0358,
+    "signed_mm": 0.0357,
+    "analytic_offset_mm": 0.0346
+   },
+   {
+    "object": "PLUG_FLOOR_R4_R_057",
+    "shell": 0,
+    "patch": "floor",
+    "top_centre_mm": [
+     199.981,
+     4440.0,
+     -1.465
+    ],
+    "nearest_surface_dist_mm": 0.0358,
+    "signed_mm": 0.0357,
+    "analytic_offset_mm": 0.0346
+   },
+   {
+    "object": "PLUG_FLOOR_R4_R_087",
+    "shell": 0,
+    "patch": "floor",
+    "top_centre_mm": [
+     799.981,
+     4440.0,
+     -1.465
+    ],
+    "nearest_surface_dist_mm": 0.0358,
+    "signed_mm": 0.0357,
+    "analytic_offset_mm": 0.0346
+   },
+   {
+    "object": "PLUG_FLOOR_R4_L_013",
+    "shell": 0,
+    "patch": "floor",
+    "top_centre_mm": [
+     -800.019,
+     4760.0,
+     -1.467
+    ],
+    "nearest_surface_dist_mm": 0.0348,
+    "signed_mm": 0.0347,
+    "analytic_offset_mm": 0.0334
+   },
+   {
+    "object": "PLUG_FLOOR_R4_L_043",
+    "shell": 0,
+    "patch": "floor",
+    "top_centre_mm": [
+     -200.019,
+     4760.0,
+     -1.467
+    ],
+    "nearest_surface_dist_mm": 0.0348,
+    "signed_mm": 0.0347,
+    "analytic_offset_mm": 0.0334
+   },
+   {
+    "object": "PLUG_FLOOR_R4_R_058",
+    "shell": 0,
+    "patch": "floor",
+    "top_centre_mm": [
+     199.981,
+     4760.0,
+     -1.467
+    ],
+    "nearest_surface_dist_mm": 0.0348,
+    "signed_mm": 0.0347,
+    "analytic_offset_mm": 0.0334
+   },
+   {
+    "object": "PLUG_FLOOR_R4_R_088",
+    "shell": 0,
+    "patch": "floor",
+    "top_centre_mm": [
+     799.981,
+     4760.0,
+     -1.467
+    ],
+    "nearest_surface_dist_mm": 0.0348,
+    "signed_mm": 0.0347,
+    "analytic_offset_mm": 0.0334
+   },
+   {
+    "object": "PLUG_FLOOR_R4_L_028",
+    "shell": 0,
+    "patch": "floor",
+    "top_centre_mm": [
+     -500.019,
+     4800.0,
+     -1.467
+    ],
+    "nearest_surface_dist_mm": 0.0346,
+    "signed_mm": 0.0345,
+    "analytic_offset_mm": 0.0333
+   },
+   {
+    "object": "PLUG_FLOOR_R4_R_073",
+    "shell": 0,
+    "patch": "floor",
+    "top_centre_mm": [
+     499.981,
+     4800.0,
+     -1.467
+    ],
+    "nearest_surface_dist_mm": 0.0346,
+    "signed_mm": 0.0345,
+    "analytic_offset_mm": 0.0333
+   },
+   {
+    "object": "PLUG_FLOOR_R4_L_029",
+    "shell": 0,
+    "patch": "floor",
+    "top_centre_mm": [
+     -500.019,
+     5120.0,
+     -1.468
+    ],
+    "nearest_surface_dist_mm": 0.0335,
+    "signed_mm": 0.0334,
+    "analytic_offset_mm": 0.032
+   },
+   {
+    "object": "PLUG_FLOOR_R4_R_074",
+    "shell": 0,
+    "patch": "floor",
+    "top_centre_mm": [
+     499.981,
+     5120.0,
+     -1.468
+    ],
+    "nearest_surface_dist_mm": 0.0335,
+    "signed_mm": 0.0334,
+    "analytic_offset_mm": 0.032
+   },
+   {
+    "object": "PLUG_FLOOR_R4_L_014",
+    "shell": 0,
+    "patch": "floor",
+    "top_centre_mm": [
+     -800.019,
+     5160.0,
+     -1.468
+    ],
+    "nearest_surface_dist_mm": 0.0333,
+    "signed_mm": 0.0332,
+    "analytic_offset_mm": 0.0319
+   },
+   {
+    "object": "PLUG_FLOOR_R4_L_044",
+    "shell": 0,
+    "patch": "floor",
+    "top_centre_mm": [
+     -200.019,
+     5160.0,
+     -1.468
+    ],
+    "nearest_surface_dist_mm": 0.0333,
+    "signed_mm": 0.0332,
+    "analytic_offset_mm": 0.0319
+   },
+   {
+    "object": "PLUG_FLOOR_R4_R_059",
+    "shell": 0,
+    "patch": "floor",
+    "top_centre_mm": [
+     199.981,
+     5160.0,
+     -1.468
+    ],
+    "nearest_surface_dist_mm": 0.0333,
+    "signed_mm": 0.0332,
+    "analytic_offset_mm": 0.0319
+   },
+   {
+    "object": "PLUG_FLOOR_R4_R_089",
+    "shell": 0,
+    "patch": "floor",
+    "top_centre_mm": [
+     799.981,
+     5160.0,
+     -1.468
+    ],
+    "nearest_surface_dist_mm": 0.0333,
+    "signed_mm": 0.0332,
+    "analytic_offset_mm": 0.0319
+   },
+   {
+    "object": "PLUG_FLOOR_R4_L_015",
+    "shell": 0,
+    "patch": "floor",
+    "top_centre_mm": [
+     -800.019,
+     5480.0,
+     -1.47
+    ],
+    "nearest_surface_dist_mm": 0.032,
+    "signed_mm": 0.0319,
+    "analytic_offset_mm": 0.0305
+   },
+   {
+    "object": "PLUG_FLOOR_R4_L_045",
+    "shell": 0,
+    "patch": "floor",
+    "top_centre_mm": [
+     -200.019,
+     5480.0,
+     -1.47
+    ],
+    "nearest_surface_dist_mm": 0.032,
+    "signed_mm": 0.0319,
+    "analytic_offset_mm": 0.0305
+   },
+   {
+    "object": "PLUG_FLOOR_R4_R_060",
+    "shell": 0,
+    "patch": "floor",
+    "top_centre_mm": [
+     199.981,
+     5480.0,
+     -1.47
+    ],
+    "nearest_surface_dist_mm": 0.032,
+    "signed_mm": 0.0319,
+    "analytic_offset_mm": 0.0305
+   },
+   {
+    "object": "PLUG_FLOOR_R4_R_090",
+    "shell": 0,
+    "patch": "floor",
+    "top_centre_mm": [
+     799.981,
+     5480.0,
+     -1.47
+    ],
+    "nearest_surface_dist_mm": 0.032,
+    "signed_mm": 0.0319,
+    "analytic_offset_mm": 0.0305
+   },
+   {
+    "object": "PLUG_FLOOR_R4_L_030",
+    "shell": 0,
+    "patch": "floor",
+    "top_centre_mm": [
+     -500.019,
+     5520.0,
+     -1.47
+    ],
+    "nearest_surface_dist_mm": 0.0318,
+    "signed_mm": 0.0317,
+    "analytic_offset_mm": 0.0303
+   },
+   {
+    "object": "PLUG_FLOOR_R4_R_075",
+    "shell": 0,
+    "patch": "floor",
+    "top_centre_mm": [
+     499.981,
+     5520.0,
+     -1.47
+    ],
+    "nearest_surface_dist_mm": 0.0318,
+    "signed_mm": 0.0317,
+    "analytic_offset_mm": 0.0303
+   },
+   {
+    "object": "PLUG_FLOOR_R2_L_020",
+    "shell": 0,
+    "patch": "floor",
+    "top_centre_mm": [
+     -500.009,
+     2000.0,
+     0.531
+    ],
+    "nearest_surface_dist_mm": 0.0311,
+    "signed_mm": 0.0311,
+    "analytic_offset_mm": 0.0308
+   },
+   {
+    "object": "PLUG_FLOOR_R2_R_065",
+    "shell": 0,
+    "patch": "floor",
+    "top_centre_mm": [
+     499.991,
+     2000.0,
+     0.531
+    ],
+    "nearest_surface_dist_mm": 0.0311,
+    "signed_mm": 0.0311,
+    "analytic_offset_mm": 0.0308
+   },
+   {
+    "object": "PLUG_FLOOR_R2_L_005",
+    "shell": 0,
+    "patch": "floor",
+    "top_centre_mm": [
+     -800.009,
+     2040.0,
+     0.531
+    ],
+    "nearest_surface_dist_mm": 0.031,
+    "signed_mm": 0.031,
+    "analytic_offset_mm": 0.0307
+   },
+   {
+    "object": "PLUG_FLOOR_R2_L_035",
+    "shell": 0,
+    "patch": "floor",
+    "top_centre_mm": [
+     -200.009,
+     2040.0,
+     0.531
+    ],
+    "nearest_surface_dist_mm": 0.031,
+    "signed_mm": 0.031,
+    "analytic_offset_mm": 0.0307
+   }
+  ],
+  "max_nearest_surface_dist_mm": 0.05,
+  "max_abs_analytic_offset_mm": 0.05,
+  "per_plug_note": "40 worst shown"
+ },
+ "summary": {
+  "all_watertight": true,
+  "bbox_ok": true,
+  "panels_complete": true,
+  "seam_edge_pass": false,
+  "seam_edge_max_error_mm": 0.2012,
+  "seam_interior_pass": false,
+  "seam_interior_max_error_mm": 0.3934,
+  "plugs": 104,
+  "plug_flush_max_mm": 0.05,
+  "plug_flush_ok": true,
+  "mass_total_kg": 462.64
+ },
+ "seconds": 7.16
+}
