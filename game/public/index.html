@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,user-scalable=no,viewport-fit=cover"
+    />
+    <title>Dump Rush · NOVEXIS</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <svg style="display: none" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <symbol id="cup" viewBox="0 0 24 24">
+          <path
+            d="M6 3h12v5c0 10-12 10-12 0zM6 5H2q0 7 5 7m11-7h4q0 7-5 7m-5 4v5m-5 0h10"
+          />
+        </symbol>
+        <symbol id="arrow" viewBox="0 0 24 24">
+          <path d="M2 12h19m-8-8 8 8-8 8" />
+        </symbol>
+        <symbol id="audio" viewBox="0 0 24 24">
+          <path d="M3 9h4l5-5v16l-5-5H3Z M16 8q4 4 0 8m3-11q7 7 0 14" />
+        </symbol>
+        <symbol id="expand" viewBox="0 0 24 24">
+          <path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5" />
+        </symbol>
+        <symbol id="clock" viewBox="0 0 24 24">
+          <circle cx="12" cy="14" r="8.5" />
+          <path d="M12 14V9M10 1h4m-2 0v4m6 2 2-2" />
+        </symbol>
+        <symbol id="truckbed" viewBox="0 0 64 48">
+          <path d="M2 7h11l7 30h34l8-22H15" stroke-width="4" />
+          <path d="m25 21 2 10m10-10v10m12-10-3 10" stroke-width="3" />
+        </symbol>
+      </defs>
+    </svg>
+    <header>
+      <div class="brand">
+        <svg viewBox="0 0 42 32">
+          <path
+            fill="#ff611e"
+            d="M0 31 10 1h10L14 19l-4 12zM22 1l7 13 4-13h9L32 31h-8L17 17z"
+          /></svg
+        >NOVEXIS
+      </div>
+      <nav>
+        <button id="board">
+          <svg><use href="#cup" /></svg>Leaderboard</button
+        ><button id="sound" aria-label="Toggle sound">
+          <svg><use href="#audio" /></svg></button
+        ><button id="full" aria-label="Toggle full screen">
+          <svg><use href="#expand" /></svg>
+        </button>
+      </nav>
+    </header>
+    <main>
+      <div id="intro">
+        <div class="badge">
+          <svg><use href="#clock" /></svg>15 SECOND CHALLENGE
+        </div>
+        <h1>DUMP<br /><span>RUSH</span></h1>
+        <p>Tap fast to tip the bed. <br />Dump more dirt. Score more points.</p>
+      </div>
+      <canvas
+        aria-label="Truck. Drag to orbit, pinch or scroll to zoom."
+      ></canvas>
+      <button id="view" aria-label="Reset truck camera">
+        <svg viewBox="0 0 24 24"><path d="M3 11a9 9 0 1 1 3 8M3 4v7h7" /></svg
+        ><span>Reset view</span>
+      </button>
+      <span id="hint">Drag to rotate · Pinch to zoom</span>
+      <div id="hud" hidden>
+        <small id="modeLabel"></small>
+        <div id="time">15.0s</div>
+        <small>POINTS</small><strong id="points">0</strong
+        ><small id="loads">0 taps</small>
+      </div>
+    </main>
+    <footer>
+      <section id="setup">
+        <div class="label"><i></i>CHOOSE YOUR TRUCK BED</div>
+        <div class="options">
+          <button data-mode="standard" aria-pressed="true">
+            <svg class="bed"><use href="#truckbed" /></svg
+            ><span>Standard bed<small>Without liner</small></span
+            ><b></b>
+          </button>
+          <button data-mode="novexis" aria-pressed="false">
+            <svg class="bed" viewBox="0 0 64 48">
+              <use href="#truckbed" />
+              <path stroke="#60dacc" stroke-width="4" d="M19 9H61" /></svg
+            ><span>NOVEXIS<small>Biomimetic liner</small></span
+            ><b></b>
+          </button>
+          <button class="action" id="start" disabled>LOADING…</button>
+        </div>
+      </section>
+      <section id="controls" hidden>
+        <div><small>BED ANGLE</small><strong id="angle">0°</strong></div>
+        <button class="action" id="tap">TAP TO TIP</button>
+        <div><small>DIRT LEFT</small><strong id="left">100%</strong></div>
+      </section>
+    </footer>
+    <dialog id="modal">
+      <button id="close" aria-label="Close">×</button>
+      <div id="content"></div>
+    </dialog>
+    <script type="module" src="game.js"></script>
+  </body>
+</html>

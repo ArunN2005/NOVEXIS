@@ -1,0 +1,7 @@
+node_modules/
+*.sqlite*
+*.glb
+standard.jpg
+novexis.jpg
+result.jpg
+.env*
